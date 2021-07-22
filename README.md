@@ -43,7 +43,7 @@ $ git checkout main
 
 $ git merge dev-yourName
 
-$ git checkout dev-yourName
+$ git pull origin main
 
 $ git push origin main
 
