@@ -1,8 +1,6 @@
 # SOS-Racisme
-first test
 
-
-guide to using github in this project
+guide to using github in this project and some rules for good practices
 
 first of all clone the project with:
 
@@ -26,7 +24,7 @@ $ git branch
 
 
 
-identify your brach (it has this formar: dev-yourName) and work in this branch, *only in this branch*
+identify your brach (it has this formart: dev-yourName) and work in this branch, *only in this branch*
 
 
 $ git checkout dev-yourName
@@ -47,7 +45,18 @@ $ git pull origin main
 
 $ git push origin main
 
+$ git chechout dev-yourName
+
 
 if you are asking why that much commands is because you have to do the command from main branch and then
-come back to your brack for your future contributions
+come back to your branch for your future contributions
 
+
+
+RULES ABOUT CODING
+- not too long lines of code
+- a good identation
+- globals comments about a component, endpoint, long functions, etc
+- meanful names variables
+- not push if it doesn't work or doesn't work very well
+- keep good practices
