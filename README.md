@@ -30,6 +30,19 @@ identify your brach (it has this formart: dev-yourName) and work in this branch,
 $ git checkout dev-yourName
 
 
+
+if you work and you want to see post it on the remote repository you can use:
+
+$ git pull origin dev-yourName
+
+$ git add *
+
+$ git commit -m "message"
+
+$ git push origin dev-yourName
+
+
+
 finally if you already code your tasks and you want to post them so everybody can see them use:
 
 
