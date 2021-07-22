@@ -43,6 +43,10 @@ $ git merge dev-yourName
 
 $ git pull origin main
 
+$ git add * 
+
+$ git commit -m "message to save the update verison"
+
 $ git push origin main
 
 $ git chechout dev-yourName
