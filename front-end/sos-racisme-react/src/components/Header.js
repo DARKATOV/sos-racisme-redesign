@@ -1,0 +1,15 @@
+import React from 'react';
+import './Header.css';
+const Header = () => {
+    return (
+        <div className="header1">
+        <img id="logo" alt="sos-logo" src="http://www.sosracisme.org/wp-content/uploads/2021/01/sin-mano_negro-transparente.png" ></img>
+            <div className="nav-btn-container">
+              <button className="SAID-btn">SERVEI D’ATENCIÓ I DENÚNCIA (SAID)</button> 
+              <button className="">Subscriu-te</button> 
+            </div>
+        </div>
+        )
+}
+export default Header;
+

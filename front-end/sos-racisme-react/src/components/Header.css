@@ -1,0 +1,23 @@
+.header1 {
+    /* background-color: rgb(23, 23, 23); */
+    background-color: rgb(255, 255, 255);
+    height: 60px;
+  }
+  
+  .header1 {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  }
+  
+  .nav-btn-container {
+    width: 40%;
+    /* border-style: solid;
+    border-width: 1px;
+    border-color: rosybrown; */
+  }
+  
+  #logo {
+   height: 95%;
+   
+  }
