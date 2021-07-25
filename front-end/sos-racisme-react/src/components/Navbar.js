@@ -10,26 +10,29 @@ const Navbar = () => {
 
     const handleClick = () => setClick(!click);
     const closeMobileMenu = () => setClick(false);
-//theres is an error here 
+
+    //theres is an error here 
     const onMouseEnter = () => {
-        if(window.innerWidth < 960) {
-            setDropdown(false)
+        console.log('youre on the item')
+        if (window.innerWidth < 960) {
+            setDropdown(false);
         } else {
-            setDropdown(true)
+            setDropdown(true);
         }
     };
 
     const onMouseLeave = () => {
-        if(window.innerWidth < 960) {
-            setDropdown(false)
+        if (window.innerWidth < 960) {
+            setDropdown(false);
         } else {
-            setDropdown(false)
+            setDropdown(false);
         }
     };
 
     return (
         <nav className="navbar">
-            <Link to='/'></Link>
+            <Link to='/'>
+            </Link>
             <div className="menu-icon" onClick={handleClick}>
                 <i className={click ? 'fas fa-times' : 'fas fa-bars'}></i>
             </div>
@@ -38,8 +41,8 @@ const Navbar = () => {
                     <Link to="/Racisme" className='nav-links' onClick={closeMobileMenu}>EL RACISME</Link>
                 </li>
                 <li className='nav-item'
-                // onMouseEnter={onMouseEnter}
-                // onMouseLeave={onMouseLeave}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
                 >
                     <Link to="/about-us" className='nav-links' onClick={closeMobileMenu}>QUI SOM <i className='fas fa-caret-down'></i></Link>
                     {dropdown && <Dropdown />}

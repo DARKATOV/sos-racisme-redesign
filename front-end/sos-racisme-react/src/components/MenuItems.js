@@ -1,11 +1,11 @@
 export const MenuItems = [
     {
-        tittle: 'qui som',
+        tittle: 'qui-som',
         path: '/about-us',
         cName: 'dropdown-link'
     },
     {
-        tittle: 'que fem',
+        tittle: 'que-fem',
         path: '/what-we-do',
         cName: 'dropdown-link'
     },
