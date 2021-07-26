@@ -14,7 +14,17 @@ const storage = multer.diskStorage({
 });
 const upload = multer({storage: storage});
 
-router.get('/get', (request, response)=>{})
+router.get('/get_last_news', (request, response)=>{
+    pool.query('select * from noticias order by fecha limit 10', (error, result)=>{
+        response.json(result.rows);
+    })
+})
+
+router.get('/get_last_news', (request, response)=>{
+    pool.query('select * from noticias where ', (error, result)=>{
+        response.json(result.rows);
+    })
+})
 
 router.post('/insertNew', upload.single('image'), (request, response)=>{
     pool.query(`insert into noticias (url, headline, paragraph`, (error, result)=>{
