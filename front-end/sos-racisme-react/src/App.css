@@ -3,9 +3,9 @@
     box-sizing: border-box;
     margin: 0;
     padding: 0;
-    font-family: 'Roboto', sans-serif;
+
 } */
 .fake-content {
     height: 900px;
-    
+    width: 100%;
 }

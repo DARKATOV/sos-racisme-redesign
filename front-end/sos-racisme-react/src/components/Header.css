@@ -25,12 +25,12 @@
   }
 
   @media all and (max-width: 768px) {
-    /* For mobile phones: */
+    
     .header1 {
     display: flex;
     
      background-color: royalblue;
-     width: 100%;
+     
      
     }
   }

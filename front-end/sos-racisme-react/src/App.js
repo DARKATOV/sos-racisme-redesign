@@ -1,4 +1,5 @@
 import './App.css';
+import Footer from './components/Footer';
 import Header from './components/Header';
 // import  { BrowserRouter as Router } from 'react-router-dom'
 // import Navbar from './components/Navbar';
@@ -14,7 +15,7 @@ function App() {
       <Header />
       <NavbarComp />
       <div className="fake-content"></div>
-      
+      <Footer />
     </div>
   );
 }
