@@ -1,12 +1,6 @@
 import React from 'react';
-import './Footer.css';
-// import {
-//     BrowserRouter as Router,
-//     Switch,
-//     Route,
-//     Link
-//   } from "react-router-dom";
-// import Racisme from './pages/Racisme';
+import './css/Footer.css';
+
 
 const Footer = () => {
     return (

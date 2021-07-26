@@ -1,30 +1,14 @@
 import React from 'react';
 import { Navbar, Nav, NavDropdown, Container, Form, FormControl, Button } from 'react-bootstrap';
 import 'bootstrap/dist/css/bootstrap.min.css';
-import "./NavbarComp.css";
-
-import Home from './pages/Home'
-import Racisme from './pages/Racisme';
-import Quisom from './pages/Quisom'
-import Quefem from './pages/Quefem';
-import Informat from './pages/Informat';
-import Actua from './pages/Actua';
-import Contacte from './pages/Contacte';
+import "./css/NavbarComp.css";
 
 
-
-import {
-  BrowserRouter as Router,
-  Switch,
-  Route,
-  Link
-} from "react-router-dom";
 
 const NavbarComp = () => {
 
     return (
-
-<Router>  
+ 
         
 <Navbar bg="dark" variant="dark" expand="lg">
   <Container>
@@ -32,7 +16,7 @@ const NavbarComp = () => {
     <Navbar.Toggle aria-controls="basic-navbar-nav" />
     <Navbar.Collapse id="basic-navbar-nav">
       <Nav className="me-auto">
-        <Nav.Link as={Link} to={"/racisme"}>EL RACISME</Nav.Link>
+        <Nav>EL RACISME</Nav>
 
         <NavDropdown title="QUI SOM" id="basic-nav-dropdown">
           <NavDropdown.Item href="/Quisom">Qui som</NavDropdown.Item>
@@ -71,7 +55,7 @@ const NavbarComp = () => {
           <NavDropdown.Item href="#action/3.2">Associa't</NavDropdown.Item>
           <NavDropdown.Item href="#action/3.3">col·labora</NavDropdown.Item>
         </NavDropdown>
-        <Nav.Link as={Link} to={"/contacte"}>CONTACTE</Nav.Link>
+        <Nav>CONTACTE</Nav>
         <Form className="d-flex">
       <FormControl
         type="search"
@@ -87,19 +71,7 @@ const NavbarComp = () => {
 </Navbar>
 
 
-<Switch>
-    <Route exact path="/" component={Home}/>
-    <Route exact path="/racisme" component={Racisme}/>
-    <Route exact path="/Quisom" component={Quisom}/>
-    <Route exact path="/que-fem" component={Quefem}/>
-    <Route exact path="/informat" component={Informat}/>
-    <Route exact path="/actua" component={Actua}/>
-    <Route exact path="/contacte" component={Contacte}/>
 
-
- </Switch>
-
-</Router>
     )
 }
 
