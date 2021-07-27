@@ -5,7 +5,7 @@ import Racisme from './pages/Racisme';
 import Quisom from './pages/Quisom'
 import Quefem from './pages/Quefem';
 import Noticies from './pages/Noticies';
-import Actua from './pages/Actua';
+import Participa from './pages/Participa';
 import Contacte from './pages/Contacte';
 import Vision from './pages/Vision';
 
@@ -35,6 +35,10 @@ import Informes from './pages/Informes';
 import Memories from './pages/Memories';
 import Relats from './pages/Relats';
 import AltresPublicacions from './pages/AltresPublicacions';
+import Multimedia from './pages/Multimedia';
+import Butlleti from './pages/Butlleti';
+import Associat from './pages/Associat';
+import Collabora from './pages/Collabora';
 
 
 
@@ -50,7 +54,7 @@ const AppRouter = () => {
             <Route exact path="/que-es-sos-racism" component={Quisom}/>
             <Route exact path="/historic-de-campanyes" component={Quefem}/>
             <Route exact path="/informat/noticies" component={Noticies}/>
-            <Route exact path="/actua" component={Actua}/>
+            <Route exact path="/participa" component={Participa}/>
             <Route exact path="/contacte" component={Contacte}/>
 
             <Route exact path="/que-es-sos-racism/historia" component={Historia}/>
@@ -69,7 +73,11 @@ const AppRouter = () => {
             <Route exact path="/informat/publicacions/memories" component={Memories}/>
             <Route exact path="/informat/publicacions/relats-reals" component={Relats}/>
             <Route exact path="/informat/publicacions/altres-publicacions" component={AltresPublicacions}/>
-
+            <Route exact path="/multimedia" component={Multimedia}/>
+            <Route exact path="/butlleti-electronic" component={Butlleti}/>
+            <Route exact path="/associat" component={Associat}/>
+            <Route exact path="/fes-un-donatiu" component={Collabora}/>
+            
 
 
             </Switch>

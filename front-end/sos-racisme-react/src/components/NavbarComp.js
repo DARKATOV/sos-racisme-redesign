@@ -89,16 +89,28 @@ const NavbarComp = () => {
               <NavDropdown.Item>Altres publicacions</NavDropdown.Item>
               </LinkContainer>
               <NavDropdown.Divider />
-              <NavDropdown.Item href="#action/3.3">Multimedia</NavDropdown.Item>
-              <NavDropdown.Item href="#action/3.2">Butlletí</NavDropdown.Item>
+              <LinkContainer to="/multimedia">
+              <NavDropdown.Item>Multimedia</NavDropdown.Item>
+              </LinkContainer>
+              <LinkContainer to="/butlleti-electronic">
+              <NavDropdown.Item>Butlletí</NavDropdown.Item>
+              </LinkContainer>
             </NavDropdown>
 
             <NavDropdown title="ACTUA" id="basic-nav-dropdown">
-              <NavDropdown.Item href="/Actua">Participa</NavDropdown.Item>
-              <NavDropdown.Item href="#action/3.2">Associa't</NavDropdown.Item>
-              <NavDropdown.Item href="#action/3.3">col·labora</NavDropdown.Item>
+              <LinkContainer to="/participa">
+              <NavDropdown.Item>Participa</NavDropdown.Item>
+              </LinkContainer>
+              <LinkContainer to="/associat">
+              <NavDropdown.Item>Associa't</NavDropdown.Item>
+              </LinkContainer>
+              <LinkContainer to="/fes-un-donatiu">
+              <NavDropdown.Item>col·labora</NavDropdown.Item>
+              </LinkContainer>
             </NavDropdown>
-            <Nav.Link href="#">CONTACTE</Nav.Link>
+            <LinkContainer to="/contacte">
+            <Nav.Link>CONTACTE</Nav.Link>
+            </LinkContainer>
             <Form className="d-flex">
               <FormControl
                 type="search"
