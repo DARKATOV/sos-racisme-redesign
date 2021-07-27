@@ -2,7 +2,7 @@ import React from 'react';
 
 const Quefem = () => {
     return (
-        <h1>que fem</h1>
+        <h1>Històric de campanyes</h1>
     )
 }
 
