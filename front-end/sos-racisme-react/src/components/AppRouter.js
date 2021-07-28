@@ -39,6 +39,7 @@ import Multimedia from './pages/Multimedia';
 import Butlleti from './pages/Butlleti';
 import Associat from './pages/Associat';
 import Collabora from './pages/Collabora';
+import SAID from './pages/SAID';
 
 
 
@@ -77,6 +78,9 @@ const AppRouter = () => {
             <Route exact path="/butlleti-electronic" component={Butlleti}/>
             <Route exact path="/associat" component={Associat}/>
             <Route exact path="/fes-un-donatiu" component={Collabora}/>
+
+            <Route exact path="/said" component={SAID}/>
+
             
 
 

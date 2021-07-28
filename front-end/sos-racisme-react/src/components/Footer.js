@@ -1,6 +1,9 @@
 import React from 'react';
 import './css/Footer.css';
 
+import {
+    Link
+  } from "react-router-dom";
 
 const Footer = () => {
     return (
@@ -22,6 +25,11 @@ const Footer = () => {
                 Tel: 93 301 05 97 – 93 412 60 12
                 Fax: 93 268 16 37<br></br>
                 sosracisme@sosracisme.org</p>
+                <div className="footer-contact-btn">
+                <Link to="/contacte">
+                    <button>Contacte</button>
+                </Link>
+                </div>
             
             </div>
 

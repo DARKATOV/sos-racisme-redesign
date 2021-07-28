@@ -24,6 +24,11 @@ h3 {
     
 }
 
+.footer-contact-btn {
+    display: flex;
+    justify-content: center;
+}
+
 .footer-line {
 background-color: rgb(58, 58, 58);
 height: 1px;
