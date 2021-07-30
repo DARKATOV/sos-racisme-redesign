@@ -1,9 +1,9 @@
 // ---------- CSS ------------ 
 import "../App.css";
-import "../styles/ContactModal.css";
-import "../styles/PopUp.css";
-import "../styles/ParticipatesModal.css"
-import "../styles/CollaborateModal.css"
+import "./css/ContactModal.css";
+import "./css/PopUp.css";
+import "./css/ParticipatesModal.css"
+import "./css/CollaborateModal.css"
 
 // ---------- COMPONENTS ------------
 import ContactUsBtn from "./ContactUsBtn";
