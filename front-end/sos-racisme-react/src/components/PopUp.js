@@ -15,7 +15,7 @@ import CollaborateModal from "./CollaborateModal"
 import React, {useState} from "react";
 
 
-function App() {
+function PopUp() {
   const [isOpenContact, setIsOpenContact] = useState(false);
   const [isOpenParticipates, setIsOpenParticipates] = useState(false);
   const [isOpenCollaborate, setIsOpenCollaborate] = useState(false);
@@ -35,4 +35,4 @@ function App() {
   );
 }
 
-export default App;
+export default PopUp;
