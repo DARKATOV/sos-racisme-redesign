@@ -3,11 +3,13 @@ require('dotenv').config();
 const express = require('express');
 const app = express();
 const {Pool} = require('pg');
-const contactResponses = require("./formResponses/contactResponses");
-const denunciasResponses = require("./formResponses/denunciasResponses");
-const informartion = require('./routes/information')
+const collaborateBackUp = require("./formsBackups/collaborateRoute");
+const contactBackUp = require("./formsBackups/contactRoute");
+const denunciasBackUp = require("./formsBackups/denunciasRoute");
+const participatesBackUp = require("./formsBackups/participatesRoute");
+const informartion = require('./routes/information');
 
-export const pool = new Pool({
+const pool = new Pool({
     user: process.env.PGUSER,
     host: process.env.PGHOST,
     database: process.env.PGDATABASE,
@@ -25,30 +27,64 @@ app.get('/', (req, res) => {
 
 app.use("/information", informartion); /*middle ware*/
 
-
-app.listen(3000, () => console.log("Server is up and running"))
-
-
 app.use(express.json());   /*middle ware*/
 
-app.post("/contact", (request,response) => {
-    const newUser = req.body;
+app.post("/form/collaborate", (req,res) => {
+    const newanswer = req.body;
     console.log(req.body); 
-    let newId = contactResponses.length;
-    newUser.id = newId;
-    console.log(`ID asigned : ${newId}`);
-    contactResponses.push(newUser);
-    response.send(users);
+    let newId = collaborateBackUp.length;
+    newanswer.id = newId;
+    console.log(`Answer safe. Request number ${newId}`);
+    collaborateBackUp.push(newUser);
+    if ( collaborateBackUp.length <= newId) {
+        res.status(409).send(false);
+    } else {
+        res.status(200).send(true);
+    }
 });
 
-app.post("/denuncia", (req,res) => {
-    const newUser = req.body;
+app.post("/form/contact", (req,res) => {
+    const newanswer = req.body;
     console.log(req.body); 
-    let newId = denunciasResponses.length;
-    newUser.id = newId;
-    console.log(`ID asigned : ${newId}`);    
-    denunciasResponses.push(newUser);
-    response.send(users);
+    let newId = contactBackUp.length;
+    newanswer.id = newId;
+    console.log(`Answer safe. Request number ${newId}`);
+    contactBackUp.push(newUser);
+    if ( contactBackUp.length <= newId) {
+        res.status(409).send(false);
+    } else {
+        res.status(200).send(true);
+    }
 });
+
+app.post("/form/denuncias", (req,res) => {
+    const newanswer = req.body;
+    console.log(req.body); 
+    let newId = denunciasBackUp.length;
+    newanswer.id = newId;
+    console.log(`Answer safe. Request number ${newId}`);
+    denunciasBackUp.push(newUser);
+    if ( denunciasBackUp.length <= newId) {
+        res.status(409).send(false);
+    } else {
+        res.status(200).send(true);
+    }
+});
+
+app.post("/form/participates", (req,res) => {
+    const newanswer = req.body;
+    console.log(req.body); 
+    let newId = participatesBackUp.length;
+    newanswer.id = newId;
+    console.log(`Answer safe. Request number ${newId}`);
+    participatesBackUp.push(newUser);
+    if ( participatesBackUp.length <= newId) {
+        res.status(409).send(false);
+    } else {
+        res.status(200).send(true);
+    }
+});
+
+app.listen(3000, () => console.log("Server is up and running"))
 
 
