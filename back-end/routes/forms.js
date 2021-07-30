@@ -46,3 +46,5 @@ router.post("/form/collaborate", (req,res) => {
 //         res.status(200).send(true);
 //     }
 // });
+
+module.exports = router;
