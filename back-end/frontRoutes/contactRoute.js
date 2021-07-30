@@ -1,10 +1,13 @@
+import {name,email,message} from './say.js';
+
+let exe = function () {
 var myHeaders = new Headers();
 myHeaders.append("Content-Type", "application/json");
 
 var raw = JSON.stringify({
-  "name": "name",
-  "email": "email",
-  "message": "message"
+  "name": name,
+  "email": email,
+  "message": message
 });
 
 var requestOptions = {
@@ -18,3 +21,6 @@ fetch("localhost:3000/form/contact", requestOptions)
   .then(response => response.text())
   .then(result => console.log(result))
   .catch(error => console.log('error', error));
+};
+
+export let exe;
