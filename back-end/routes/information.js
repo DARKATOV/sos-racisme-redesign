@@ -1,16 +1,9 @@
-const { response } = require('express');
 const express = require('express');
 const { memoryStorage } = require('multer');
 const router = express.Router();
 const multer = require('multer');
-const {Pool} = require('pg');
-const pool = new Pool({
-    user: process.env.PGUSER,
-    host: process.env.PGHOST,
-    database: process.env.PGDATABASE,
-    password: process.env.PGPASSWORD,
-    port: process.env.PGPORT
-});
+const pool = require('../db');
+const informationControllers = require('../controllers/information');
 const storage = multer.diskStorage({
     destination: (request, file, callback)=>{
         callback(null, 'uploads/')
@@ -25,14 +18,7 @@ router.get('/', (request, response)=>{
     response.send("everything ok");
 });
 
-router.get('/get_news', (request, response)=>{
-    pool.query('select * from noticias order by fecha limit 10', (error, result)=>{
-        if(error){
-            response.status(500)
-        }
-        response.json(result.rows);
-    });
-});
+router.get('/get_news', informationControllers.give_items);
 
 router.get('/get_news/:id', (request, response)=>{
     const id = parseInt(request.params.id);
@@ -79,7 +65,6 @@ router.get('/get_media/:id', (request, response)=>{
         response.status(400);
     }
 });
-
 
 router.get('/get_publications', async (request, response)=>{
     const tables = ['info_informes', 'info_otras_publicaciones', 'info_memorias', 'info_relatos_reales'];
