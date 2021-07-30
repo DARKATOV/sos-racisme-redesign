@@ -1,6 +1,4 @@
-import {name,email,message} from './say.js';
-
-let exe = function () {
+const executeFech = function  (name,email,message) {
 var myHeaders = new Headers();
 myHeaders.append("Content-Type", "application/json");
 
@@ -23,4 +21,4 @@ fetch("localhost:3000/form/contact", requestOptions)
   .catch(error => console.log('error', error));
 };
 
-export let exe;
+module.exports = {executeFech}

@@ -1,6 +1,4 @@
-import {handlerInput,nameAndSurname,DNIorNIE,city,email,phoneNumber} from './say.js';
-
-let exe = function () {
+const executeFech = function (handlerInput,nameAndSurname,DNIorNIE,city,email,phoneNumber) {
 var myHeaders = new Headers();
 myHeaders.append("Content-Type", "application/json");
 
@@ -26,4 +24,4 @@ fetch("localhost:3000/form/collaborate", requestOptions)
   .catch(error => console.log('error', error));
 };
 
-export let exe;
+module.exports = {executeFech}

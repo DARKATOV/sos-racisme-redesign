@@ -1,6 +1,4 @@
-import {nameAndSurname,DNIorNIE,email,phoneNumber,commentary} from './say.js';
-
-let exe = function () {
+const executeFech = function (nameAndSurname,DNIorNIE,email,phoneNumber,commentary) {
   var myHeaders = new Headers();
   myHeaders.append("Content-Type", "application/json");
 
@@ -25,4 +23,4 @@ return fetch("localhost:3000/form/participates", requestOptions)
     .catch(error => console.log('error', error));
 };
 
-export let exe;
+module.exports = {executeFech}
