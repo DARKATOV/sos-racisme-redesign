@@ -1,4 +1,4 @@
-const executeFech = function (nameAndSurname,DNIorNIE,email,phoneNumber,commentary) {
+function executeFech (nameAndSurname,DNIorNIE,email,phoneNumber,commentary) {
   var myHeaders = new Headers();
   myHeaders.append("Content-Type", "application/json");
 
@@ -17,7 +17,7 @@ const executeFech = function (nameAndSurname,DNIorNIE,email,phoneNumber,commenta
     redirect: 'follow'
   };
 
-return fetch("localhost:3000/form/participates", requestOptions)
+return fetch("localhost:3000/forms/participates", requestOptions)
     .then(response => response.text())
     .then(result => console.log(result))
     .catch(error => console.log('error', error));

@@ -1,10 +1,8 @@
-const give_items = (request, response)=>{
-    pool.query('select * from noticias order by fecha limit 10', (error, result)=>{
-        if(error){
-            response.status(500)
-        }
-        response.json(result.rows);
-    });
-}
+const pool = require("../dataBase/dbForms");
 
-module.exports = {give_items}
+function contactAdd (body) {
+    console.log(body);
+    pool.query(`insert into collaborated_peoples (handlerInput, nameAndSurname, DNIorNIE, city, email, phoneNumber) values ('${body.handlerInput}','${body.nameAndSurname}','${body.DNIorNIE}','${body.city}','${body.email}','${body.phoneNumber}'`);
+    };
+
+module.exports = {contactAdd}

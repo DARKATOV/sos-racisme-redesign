@@ -1,4 +1,4 @@
-const executeFech = function (handlerInput,nameAndSurname,DNIorNIE,city,email,phoneNumber) {
+function executeFech (handlerInput,nameAndSurname,DNIorNIE,city,email,phoneNumber) {
 var myHeaders = new Headers();
 myHeaders.append("Content-Type", "application/json");
 
@@ -18,7 +18,7 @@ var requestOptions = {
   redirect: 'follow'
 };
 
-fetch("localhost:3000/form/collaborate", requestOptions)
+fetch("localhost:3000/forms/collaborate", requestOptions)
   .then(response => response.text())
   .then(result => console.log(result))
   .catch(error => console.log('error', error));

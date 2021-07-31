@@ -1,5 +1,6 @@
 const express = require('express');
-const pool = require("../dbForms");
+const { memoryStorage } = require('multer');
+const poolForms = require("../dataBase/dbForms");
 const router = express.Router();
 const collaborateForm = require("../controllers/collaborateForm");
 const contactForm = require("../controllers/contactForm");
