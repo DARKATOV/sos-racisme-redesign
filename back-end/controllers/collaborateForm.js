@@ -1,4 +1,4 @@
-const give_items = (request, response)=>{
+function collaborateAdd (request, response) {
     pool.query('select * from noticias order by fecha limit 10', (error, result)=>{
         if(error){
             response.status(500)
@@ -7,4 +7,4 @@ const give_items = (request, response)=>{
     });
 }
 
-module.exports = {give_items}
+module.exports = {collaborateAdd}
