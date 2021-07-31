@@ -8,6 +8,8 @@ import Noticies from './pages/Noticies';
 import Participa from './pages/Participa';
 import Contacte from './pages/Contacte';
 import Vision from './pages/Vision';
+import PopUp from "../components/PopUp";
+
 
 import {
     BrowserRouter as Router,
@@ -85,6 +87,7 @@ const AppRouter = () => {
 
 
             </Switch>
+            <PopUp />
             <Footer />
         </Router>
     )
