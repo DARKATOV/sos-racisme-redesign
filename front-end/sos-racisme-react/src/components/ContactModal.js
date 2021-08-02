@@ -1,11 +1,11 @@
-import React, {useState} from "react";
+import React, {useState, useEffect} from "react";
 import ReactDom from "react-dom";
 
 const initialState = {
     name: "",
     email: "",
     message: ""
-}
+};
 
 const ContactModal = ({open, children, onClose}) => {
     const [messageData, setMessageData] = useState(initialState);

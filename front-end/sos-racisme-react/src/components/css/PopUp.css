@@ -3,6 +3,7 @@
     position: fixed;
     bottom: 0px;
     flex-direction: row;
+    z-index: 100;
   }
   .pop-up-container button {
     padding: 0.3em;
