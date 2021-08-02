@@ -1,9 +1,9 @@
-function executeFech (handlerInput,nameAndSurname,DNIorNIE,city,email,phoneNumber) {
+function executeFech (radioInput,nameAndSurname,DNIorNIE,city,email,phoneNumber) {
 var myHeaders = new Headers();
 myHeaders.append("Content-Type", "application/json");
 
 var raw = JSON.stringify({
-  "handlerInput": handlerInput,
+  "handlerInput": radioInput,
   "nameAndSurname": nameAndSurname,
   "DNIorNIE": DNIorNIE,
   "city": city,
