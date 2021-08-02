@@ -14,6 +14,12 @@ import CollaborateBtn from "./CollaborateBtn"
 import CollaborateModal from "./CollaborateModal"
 import React, {useState} from "react";
 
+import {
+  // BrowserRouter as Router,
+  // Switch,
+  // Route,
+  Link
+} from "react-router-dom";
 
 function PopUp() {
   const [isOpenContact, setIsOpenContact] = useState(false);
@@ -27,9 +33,15 @@ function PopUp() {
       <CollaborateModal className="contact-modal" open={isOpenCollaborate} onClose={() => setIsOpenCollaborate(false)} />
 
       <div className="pop-up-container">
-        <ContactUsBtn open={() => setIsOpenContact(true)}/>
+        <Link to="/contacte">
+          <ContactUsBtn open={() => setIsOpenContact(true)}/>
+        </Link>
+        <Link to ="/participa">
         <ParticipatesBtn open={() => setIsOpenParticipates(true)}/>
+        </Link>
+        <Link to ="/fes-un-donatiu">
         <CollaborateBtn open={() => setIsOpenCollaborate(true)}/>
+        </Link>
       </div>
     </div>
   );
