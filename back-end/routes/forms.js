@@ -1,6 +1,4 @@
 const express = require('express');
-const { memoryStorage } = require('multer');
-const poolForms = require("../dataBase/dbForms");
 const router = express.Router();
 const collaborateForm = require("../controllers/collaborateForm");
 const contactForm = require("../controllers/contactForm");
@@ -16,43 +14,39 @@ router.use(express.json());   /*middle ware*/
 router.post("/collaborate", (req,res) => {
     let data = req.body;
     if(collaborateForm.collaborateAdd(data)){
-        res.status(200).send("okok");
+        res.status(200).send("ok");
     }else{
-        res.status(200).send("okok");
+        res.status(400).send("fail");
     }
 });
 
-// router.post("/form/contact", (req,res) => {
-    
-//     console.log(`Answer safe.`)
+router.post("/contact", (req,res) => {
+    let data = req.body;
+    if(contactForm.contactAdd(data)){
+        res.status(200).send("ok");
+    }else{
+        res.status(400).send("fail");
+    }
+});
 
-//     if ( ) {
-//         res.status(409).send(false);
-//     } else {
-//         res.status(200).send(true);
-//     }
-// });
+router.use(express.json());
 
-// router.post("/form/denuncias", (req,res) => {
-    
-//     console.log(`Answer safe.`)
+router.post("/denuncias", (req,res) => {
+    let data = req.body;
+    if(denunciasForm.denunciasAdd(data)){
+        res.status(200).send("ok");
+    }else{
+        res.status(400).send("fail");
+    }
+});
 
-//     if ( ) {
-//         res.status(409).send(false);
-//     } else {
-//         res.status(200).send(true);
-//     }
-// });
-
-// router.post("/form/participates", (req,res) => {
-    
-//     console.log(`Answer safe.`)
-
-//     if ( ) {
-//         res.status(409).send(false);
-//     } else {
-//         res.status(200).send(true);
-//     }
-// });
+router.post("/participates", (req,res) => {
+    let data = req.body;
+    if(participatesForm.participatesAdd(data)){
+        res.status(200).send("ok");
+    }else{
+        res.status(400).send("fail");
+    }
+});
 
 module.exports = router;

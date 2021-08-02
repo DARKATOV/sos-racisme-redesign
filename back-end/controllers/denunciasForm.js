@@ -1,12 +1,10 @@
-const { Pool } = require("pg");
+const pool = require("../dataBase/dbForms");
 
-function denunciasAdd (request, response) {
-    Pool.query('select * from noticias order by fecha limit 10', (error, result)=>{
-        if(error){
-            response.status(500)
-        }
-        response.json(result.rows);
-    });
-}
+async function denunciasAdd (body) {
+    const textQuery = `insert into denuncias_people (name, email, message) values ('${body.name}','${body.email}','${body.message}')`
+    console.log(body);
+    const res = await pool.query(textQuery);
+    console.log(res);
+};
 
 module.exports = {denunciasAdd}

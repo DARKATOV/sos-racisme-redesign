@@ -1,8 +1,10 @@
 const pool = require("../dataBase/dbForms");
 
-function contactAdd (body) {
+async function contactAdd (body) {
+    const textQuery = `insert into contact_people (name, email, message) values ('${body.name}','${body.email}','${body.message}')`;
     console.log(body);
-    pool.query(`insert into collaborated_peoples (handlerInput, nameAndSurname, DNIorNIE, city, email, phoneNumber) values ('${body.handlerInput}','${body.nameAndSurname}','${body.DNIorNIE}','${body.city}','${body.email}','${body.phoneNumber}'`);
-    };
+    const res = await pool.query(textQuery);
+    console.log(res);
+};
 
 module.exports = {contactAdd}
