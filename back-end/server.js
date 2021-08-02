@@ -3,6 +3,11 @@ const app = express();
 const {Pool} = require('pg');
 const information = require('./routes/information');
 const forms = require('./routes/forms');
+const cors = require('cors');
+const corsOptions = {
+    origin: "http://localhost:3000"
+  };
+  app.use(cors(corsOptions));
 
 app.use(express.json());
 
@@ -15,6 +20,6 @@ app.use("/information", information); /*middle ware*/
 app.use("/forms", forms); /*middle ware*/
 
 
-app.listen(3000, () => console.log("Server is up and running :D"))
+app.listen(4000, () => console.log("Server is up and running :D"))
 
 
