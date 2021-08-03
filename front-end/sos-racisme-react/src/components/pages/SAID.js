@@ -20,7 +20,7 @@ const SAID = () => {
     const handlerSubmit = (e) => {
         e.preventDefault();
         setSAIDdata(initialState);
-        console.log(`${SAIDdata.name} ${SAIDdata.email} ${SAIDdata.subject} ${SAIDdata.message}`);
+        console.log(SAIDdata);
     }
     return (
         <div>
