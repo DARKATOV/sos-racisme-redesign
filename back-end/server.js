@@ -1,29 +1,25 @@
-//asking for express as a dependece
-require('dotenv').config();
 const express = require('express');
 const app = express();
 const {Pool} = require('pg');
-// app.use(express.urlencoded({extended: true}));
-const informartion = require('./routes/information')
-
-export const pool = new Pool({
-    user: process.env.PGUSER,
-    host: process.env.PGHOST,
-    database: process.env.PGDATABASE,
-    password: process.env.PGPASSWORD,
-    port: process.env.PGPORT
-});
+const information = require('./routes/information');
+const forms = require('./routes/forms');
+const cors = require('cors');
+const corsOptions = {
+    origin: "http://localhost:3000"
+  };
+  app.use(cors(corsOptions));
 
 app.use(express.json());
-
 
 app.get('/', (req, res) => {
     res.send('this is home, good luck to us')
 });
 
+app.use("/information", information); /*middle ware*/
 
-app.use("/information", informartion);
+app.use("/forms", forms); /*middle ware*/
 
 
-app.listen(3000, () => console.log("Server is up and running"))
+app.listen(4000, () => console.log("Server is up and running :D"))
+
 
