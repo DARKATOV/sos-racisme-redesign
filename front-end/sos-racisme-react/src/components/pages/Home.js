@@ -3,8 +3,9 @@ import Slider from './homeComponents/Slider'
 import { SliderData } from './homeComponents/SliderData'
 import './homeComponents/home.css'
 import ContentSec from './homeComponents/ContentSec';
-import NewsSec from './homeComponents/NewsSec';
-import Relats from './homeComponents/Relats';
+// import NewsSec from './homeComponents/NewsSec';
+// import Relats from './homeComponents/Relats';
+import DenunciaItem from './homeComponents/DenunciaItem';
 
 
 const Home = () => {
@@ -12,7 +13,8 @@ const Home = () => {
         <div>
         <Slider slides={SliderData}/>
         <ContentSec />
-        <Relats />
+        <DenunciaItem />
+        {/* <Relats /> */}
         {/* <NewsSec /> */}
         </div>
     )

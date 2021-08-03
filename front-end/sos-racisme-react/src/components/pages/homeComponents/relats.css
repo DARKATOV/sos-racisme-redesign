@@ -1,8 +1,23 @@
-/* .relats-container {
+.relats-section {
+    background-color: rgb(204, 204, 204);
 
-} */
+}
+
+.relats-container {
+    display: flex;
+    justify-content: space-around;
+    
+
+}
+
 
 h1 {
     text-align: center;
-    
+}
+
+h3 {
+    display: inline;
+}
+.card {
+    width: 300px;
 }
