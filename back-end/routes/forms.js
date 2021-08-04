@@ -17,7 +17,7 @@ router.post("/collaborate", (req,res) => {
     }
 });
 
-router.post("/contact", (req,res) => {
+router.post("/contacte", (req,res) => {
     let data = req.body;
     if(formsCtr.contactAdd(data)){
         res.status(200).send("ok");
@@ -28,7 +28,7 @@ router.post("/contact", (req,res) => {
 
 router.use(express.json());
 
-router.post("/denuncias", (req,res) => {
+router.post("/said", (req,res) => {
     let data = req.body;
     if(formsCtr.denunciasAdd(data)){
         res.status(200).send("ok");
@@ -45,5 +45,7 @@ router.post("/participates", (req,res) => {
         res.status(400).send("fail");
     }
 });
+
+router.get('/homepage_slide/:amount', formsCtr.get_items);
 
 module.exports = router;

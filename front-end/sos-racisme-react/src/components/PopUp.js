@@ -14,6 +14,8 @@ import CollaborateBtn from "./CollaborateBtn"
 import CollaborateModal from "./CollaborateModal"
 import React, {useState} from "react";
 
+import contactRequest from "./request/contactRequest";
+
 import {
   // BrowserRouter as Router,
   // Switch,
@@ -26,15 +28,19 @@ function PopUp() {
   const [isOpenParticipates, setIsOpenParticipates] = useState(false);
   const [isOpenCollaborate, setIsOpenCollaborate] = useState(false);
 
+  
+
   return (
+
     <div>
-      <ContactModal className="contact-modal" open={isOpenContact} onClose={() => setIsOpenContact(false)} />
+      <ContactModal className="contact-modal" open={isOpenContact} onClose={() => setIsOpenContact(false)} onSubmit={contactRequest} />
       <ParticipatesModal className="contact-modal" open={isOpenParticipates} onClose={() => setIsOpenParticipates(false)} />
       <CollaborateModal className="contact-modal" open={isOpenCollaborate} onClose={() => setIsOpenCollaborate(false)} />
 
+
       <div className="pop-up-container">
-        <Link to="/contacte">
-          <ContactUsBtn open={() => setIsOpenContact(true)}/>
+        <Link to ="/forms/contacte">
+        <ContactUsBtn open={() => setIsOpenContact(true)}/>
         </Link>
         <Link to ="/participa">
         <ParticipatesBtn open={() => setIsOpenParticipates(true)}/>

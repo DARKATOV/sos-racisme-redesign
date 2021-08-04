@@ -18,7 +18,7 @@ const Header = () => {
         <div className="header1">
         <img id="logo" alt="sos-logo" src={logo}></img>
             <div className="nav-btn-container">
-              <Link to="/said">
+              <Link to="/forms/said">
               <button className="SAID-btn">SERVEI D’ATENCIÓ I DENÚNCIA (SAID)</button> 
               </Link>
               {/* <Link to="/said">
