@@ -1,5 +1,6 @@
 import React, {useState} from 'react';
 import "../css/SAID.css";
+import SAIDRequest from "../request/SAIDRequest" 
 
 const initialState = {
     name: "",
@@ -20,7 +21,7 @@ const SAID = () => {
     const handlerSubmit = (e) => {
         e.preventDefault();
         setSAIDdata(initialState);
-        console.log(SAIDdata);
+        SAIDRequest(SAIDdata);
     }
     return (
         <div>

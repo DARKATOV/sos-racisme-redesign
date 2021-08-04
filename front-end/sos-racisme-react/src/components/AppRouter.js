@@ -84,10 +84,10 @@ const AppRouter = () => {
             <Route exact path="/associat" component={Associat}/>
             {/* <Route exact path="/fes-un-donatiu" component={Collabora}/> */}
 
-            <Route exact path="/said" component={SAID}/>
+            <Route exact path="/forms/said" component={SAID}/>
 
             {/* Modals */}
-            <Route exact path="/contacte" component={ContactUsBtn}/>
+            <Route exact path="/forms/contacte" component={ContactUsBtn}/>
             <Route exact path="/participa" component={ParticipatesBtn}/>
             <Route exact path="/fes-un-donatiu" component={CollaborateBtn}/>
 
