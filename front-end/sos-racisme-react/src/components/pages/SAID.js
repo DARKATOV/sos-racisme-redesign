@@ -22,6 +22,7 @@ const SAID = () => {
         e.preventDefault();
         setSAIDdata(initialState);
         SAIDRequest(SAIDdata);
+        alert("que te recuperes pronto c;");
     }
     return (
         <div>
