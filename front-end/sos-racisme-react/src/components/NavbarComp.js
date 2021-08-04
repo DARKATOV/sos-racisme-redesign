@@ -3,6 +3,7 @@ import { Navbar, Nav, NavDropdown, Container, Form, FormControl, Button } from '
 import 'bootstrap/dist/css/bootstrap.min.css';
 import "./css/NavbarComp.css";
 import { LinkContainer } from "react-router-bootstrap"
+import logo from '../racisme-logo-EDIT.png'
 
 
 const NavbarComp = () => {
@@ -13,7 +14,7 @@ const NavbarComp = () => {
     <Navbar bg="dark" variant="dark" expand="lg">
       <Container>
         <Navbar.Brand href="/" className="d-block d-sm-none">
-          <img id="logo-mob" alt="sos-logo" src="http://www.sosracisme.org/wp-content/uploads/2021/01/sin-mano_negro-transparente.png" ></img>
+          <img id="logo-mob" alt="sos-logo" src={logo}></img>
         </Navbar.Brand>
         <Navbar.Toggle aria-controls="basic-navbar-nav" />
         <Navbar.Collapse id="basic-navbar-nav">
