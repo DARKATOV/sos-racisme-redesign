@@ -9,7 +9,7 @@ $ git clone https://github.com/JaiderMateo/SOS-Racisme.git
 
 now get the last version of the code (probably if you just cloned the code you already have a updated version):
 
-$ git pull origin main
+$ git pull origin develop
 
 
 to see all the branches use:
@@ -30,6 +30,19 @@ identify your brach (it has this formart: dev-yourName) and work in this branch,
 $ git checkout dev-yourName
 
 
+
+if you work and you want to see post it on the remote repository you can use:
+
+$ git pull origin dev-yourName
+
+$ git add *
+
+$ git commit -m "message"
+
+$ git push origin dev-yourName
+
+
+
 finally if you already code your tasks and you want to post them so everybody can see them use:
 
 
@@ -41,13 +54,13 @@ $ git checkout main
 
 $ git merge dev-yourName
 
-$ git pull origin main
+$ git pull origin develop
 
 $ git add * 
 
 $ git commit -m "message to save the update verison"
 
-$ git push origin main
+$ git push origin develop
 
 $ git chechout dev-yourName
 
