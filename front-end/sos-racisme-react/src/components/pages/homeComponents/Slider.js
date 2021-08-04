@@ -1,12 +1,25 @@
 import React, { useState } from 'react';
-import SliderData from './SliderData';
+// import sliderRequest from '../../request/sliderRequest';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { faArrowRight, faArrowLeft } from '@fortawesome/free-solid-svg-icons'
+
 
 /***/
 const Slider = ({ slides }) => {
 
- const [current, setCurrent] = useState(0)
+const [current, setCurrent] = useState(0);
+const [sliderData, setSliderData] = useState(null);
+
+function sliderRequest () {
+    fetch(`http://localhost:4000/forms/homepage_slide/4`)
+      .then(res => res.json())
+      .then(data => {
+          setSliderData(data);
+        })
+      .catch((e) => console.error(e));
+}
+
+sliderRequest();
 const length = slides.length
 
 const nextSlide = () => {
@@ -26,7 +39,7 @@ if (!Array(slides) || slides.length <= 0) {
         <FontAwesomeIcon icon={faArrowLeft} className="left-arrow" onClick={prevSlide}/>
         <FontAwesomeIcon icon={faArrowRight} className="right-arrow" onClick={nextSlide}/>
         
-        {SliderData.map((item, index) => {
+        {sliderData === null?console.log("cargando"):sliderData.map((item, index) => {
             return (
                 <div className={index === current ? 'slide active' : 'slide'} key={index}>
                 {index === current && (
