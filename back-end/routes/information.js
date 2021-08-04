@@ -1,9 +1,9 @@
 const express = require('express');
-const { memoryStorage } = require('multer');
 const router = express.Router();
-const multer = require('multer');
 const pool = require('../dataBase/db');
 const informationCtr = require('../controllers/information');
+const multer = require('multer');
+const { memoryStorage } = require('multer');
 const storage = multer.diskStorage({
     destination: (request, file, callback)=>{
         callback(null, 'uploads/')
@@ -22,20 +22,20 @@ router.get('/news', informationCtr.get_item);
 
 router.get('/news/:amount', informationCtr.get_items);
 
-router.post('/news', upload.single('image'), (request, response)=>{
-    const table = request.url.slice(1, request.url.length);
-    console.log(request.body);
-    pool.query(`insert into ${table} (image, headline, paragraph) values ('${request.body.image}', '${request.body.headline}', 'request.body.paragraph')`, 
-    (error, result)=>{
-        if(error){
-            response.sendStatus(404);
-        }else{
-            response.sendStatus(200);
-        }
-        response.json(result.rows)
-    })
-    response.send("done it")
-});
+// router.post('/news', upload.single('image'), (request, response)=>{
+//     const table = request.url.slice(1, request.url.length);
+//     console.log(request.body);
+//     pool.query(`insert into ${table} (image, headline, paragraph) values ('${request.body.image}', '${request.body.headline}', 'request.body.paragraph')`, 
+//     (error, result)=>{
+//         if(error){
+//             response.sendStatus(404);
+//         }else{
+//             response.sendStatus(200);
+//         }
+//         response.json(result.rows)
+//     })
+//     response.send("done it")
+// });
 
 router.get('/multimedia', informationCtr.get_item);
 
