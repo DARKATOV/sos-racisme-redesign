@@ -1,13 +1,14 @@
 import React, {useState, useEffect} from "react";
 import ReactDom from "react-dom";
 
+
 const initialState = {
     name: "",
     email: "",
     message: ""
 };
 
-const ContactModal = ({open, children, onClose}) => {
+const ContactModal = ({open, children, onClose, onSubmit}) => {
     const [messageData, setMessageData] = useState(initialState);
 
     const handlerInput = (e) => {
@@ -19,7 +20,7 @@ const ContactModal = ({open, children, onClose}) => {
     const handlerSubmit = (e) => {
         e.preventDefault();
         setMessageData(initialState);
-        console.log(`${messageData.name} ${messageData.email} ${messageData.message}`);
+        onSubmit(messageData);
     }
 
     if (!open) {
@@ -75,6 +76,7 @@ const ContactModal = ({open, children, onClose}) => {
             </div>
         </div> ,
         document.getElementById("portal")
+
     );
 };
 
