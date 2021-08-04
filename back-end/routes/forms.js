@@ -46,4 +46,6 @@ router.post("/participates", (req,res) => {
     }
 });
 
+router.get('/homepage_slide/:amount', formsCtr.get_items);
+
 module.exports = router;

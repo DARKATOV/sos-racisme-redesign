@@ -1,4 +1,3 @@
-const express
 const pool = require("../dataBase/db");
 
 async function collaborateAdd (body) {
@@ -30,4 +29,27 @@ async function participatesAdd (request, response) {
     console.log(res);
 };
 
-module.exports = {collaborateAdd, contactAdd, denunciasAdd, participatesAdd}
+const get_items = (request, response) => {
+    const amount = parseInt(request.params.amount);
+    const table = request.url.slice(1, request.url.indexOf(`/${amount}`));
+    if (amount && amount > 0) {
+      pool.query(
+        `select * from ${table} order by fecha desc limit ${amount}`,
+        (error, result) => {
+          if (error) {
+            response.sendStatus(500);
+          } else {
+              if(result.rows.length > 0){
+                  response.json(result.rows);
+              }else{
+                  response.sendStatus(404);
+              }
+          }
+        }
+      );
+    } else {
+      response.sendStatus(400);
+    }
+  };
+
+module.exports = {collaborateAdd, contactAdd, denunciasAdd, participatesAdd, get_items}
