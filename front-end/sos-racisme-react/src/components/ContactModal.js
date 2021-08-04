@@ -7,7 +7,7 @@ const initialState = {
     message: ""
 };
 
-const ContactModal = ({open, children, onClose}) => {
+const ContactModal = ({open, children, onClose, onSubmit}) => {
     const [messageData, setMessageData] = useState(initialState);
 
     const handlerInput = (e) => {
@@ -19,7 +19,7 @@ const ContactModal = ({open, children, onClose}) => {
     const handlerSubmit = (e) => {
         e.preventDefault();
         setMessageData(initialState);
-        console.log(messageData);
+        onSubmit(messageData);
     }
 
     if (!open) {

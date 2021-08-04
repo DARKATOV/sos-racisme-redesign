@@ -20,7 +20,7 @@ router.post("/collaborate", (req,res) => {
     }
 });
 
-router.post("/contact", (req,res) => {
+router.post("/contacte", (req,res) => {
     let data = req.body;
     if(contactForm.contactAdd(data)){
         res.status(200).send("ok");
