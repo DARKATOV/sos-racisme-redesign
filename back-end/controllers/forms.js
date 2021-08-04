@@ -1,4 +1,3 @@
-const express
 const pool = require("../dataBase/db");
 
 async function collaborateAdd (body) {
@@ -17,7 +16,7 @@ async function contactAdd (body) {
 };
 
 async function denunciasAdd (body) {
-    const textQuery = `insert into denunciations (name, email, message) values ('${body.name}','${body.email}','${body.message}')`
+    const textQuery = `insert into denuncias_people (name, email, subject, message) values ('${body.name}','${body.email}', '${body.subject}','${body.message}')`
     console.log(body);
     const res = await pool.query(textQuery);
     console.log(res);

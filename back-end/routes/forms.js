@@ -28,7 +28,7 @@ router.post("/contacte", (req,res) => {
 
 router.use(express.json());
 
-router.post("/denuncias", (req,res) => {
+router.post("/said", (req,res) => {
     let data = req.body;
     if(formsCtr.denunciasAdd(data)){
         res.status(200).send("ok");
