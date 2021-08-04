@@ -213,3 +213,28 @@ create table participates_people (
 --insert into participates_people values ()
 --insert into participates_people (nameAndSurname, DNIorNIE, city, email, phoneNumber,commentary) values ('hola','bodyname','$bdy.DNIorNIE','$bdy.city','55','3')
 --select * from participates_people
+
+
+-- HOMEPAGE
+
+create table if not exists homepage_slide (
+id serial primary key,
+fecha timestamp default current_timestamp,
+image text not null,
+headline text not null,
+paragraph text not null
+);
+
+select * from homepage_slide;
+
+insert into homepage_slide (image, headline, paragraph)
+values('back-end\uploads\HomePage.png', 'esto es un titulo cool', 'esto es un mensaje super motivador');
+
+insert into homepage_slide (image, headline, paragraph)
+values('back-end\uploads\homepage_slide1.png', 'esto es un titulo cool', 'esto es un mensaje super motivador');
+
+insert into homepage_slide (image, headline, paragraph)
+values('back-end\uploads\homepage_slide1.png', 'esto es un titulo cool', 'esto es un mensaje super motivador');
+
+insert into homepage_slide (image, headline, paragraph)
+values('back-end\uploads\homepage_slide1.png', 'esto es un titulo cool', 'esto es un mensaje super motivador');
