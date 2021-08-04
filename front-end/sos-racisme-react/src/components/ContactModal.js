@@ -19,7 +19,7 @@ const ContactModal = ({open, children, onClose}) => {
     const handlerSubmit = (e) => {
         e.preventDefault();
         setMessageData(initialState);
-        console.log(`${messageData.name} ${messageData.email} ${messageData.message}`);
+        console.log(messageData);
     }
 
     if (!open) {
