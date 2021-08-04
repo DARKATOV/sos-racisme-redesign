@@ -1,5 +1,3 @@
-
-
 const contactRequest = (params) => {
         fetch(`http://localhost:4000/forms/contacte`, {
           method: "POST",

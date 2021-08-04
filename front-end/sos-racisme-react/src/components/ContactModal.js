@@ -1,6 +1,7 @@
 import React, {useState, useEffect} from "react";
 import ReactDom from "react-dom";
 
+
 const initialState = {
     name: "",
     email: "",
@@ -75,6 +76,7 @@ const ContactModal = ({open, children, onClose, onSubmit}) => {
             </div>
         </div> ,
         document.getElementById("portal")
+
     );
 };
 
