@@ -9,7 +9,7 @@ const initialState = {
     commentary: ""
 };
 
-const ParticipatesModal = ({open, children, onClose}) => {
+const ParticipatesModal = ({open, children, onClose, onSubmit}) => {
     const [participatesData, setParticipatesData] = useState(initialState);
 
     const handlerInput = (e) => {
@@ -22,7 +22,9 @@ const ParticipatesModal = ({open, children, onClose}) => {
     const handlerSubmit = (e) => {
         e.preventDefault();
         setParticipatesData(initialState);
-        console.log(`${participatesData.nameAndSurname} ${participatesData.DNIorNIE} ${participatesData.email} ${participatesData.phoneNumber} ${participatesData.commentary}`);
+        console.log(participatesData);
+        onSubmit(participatesData);
+        alert("gracias por su colaboración");
     }
 
     if (!open) {
