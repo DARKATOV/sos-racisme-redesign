@@ -12,7 +12,7 @@ import PopUp from "../components/PopUp";
 import ContactUsBtn from "../components/ContactUsBtn";
 import ParticipatesBtn from "../components/ParticipatesBtn";
 import CollaborateBtn from "../components/CollaborateBtn";
-
+//import Home from '../components/pages/Home';
 
 import {
     BrowserRouter as Router,
@@ -24,7 +24,6 @@ import {
 import NavbarComp from './NavbarComp';
 import Footer from './Footer'
 import Header from './Header';
-
 import Historia from './pages/Historia';
 import Transparencia from './pages/Transparencia';
 import PerfilRacial from './pages/PerfilRacial';
@@ -88,7 +87,7 @@ const AppRouter = () => {
 
             {/* Modals */}
             <Route exact path="/forms/contacte" component={ContactUsBtn}/>
-            <Route exact path="/participa" component={ParticipatesBtn}/>
+            <Route exact path="/forms/participates" component={ParticipatesBtn}/>
             <Route exact path="/fes-un-donatiu" component={CollaborateBtn}/>
 
             </Switch>

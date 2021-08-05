@@ -15,6 +15,7 @@ import CollaborateModal from "./CollaborateModal"
 import React, {useState} from "react";
 
 import contactRequest from "./request/contactRequest";
+import participaRequest  from "./request/participaRequest";
 
 import {
   // BrowserRouter as Router,
@@ -34,7 +35,7 @@ function PopUp() {
 
     <div>
       <ContactModal className="contact-modal" open={isOpenContact} onClose={() => setIsOpenContact(false)} onSubmit={contactRequest} />
-      <ParticipatesModal className="contact-modal" open={isOpenParticipates} onClose={() => setIsOpenParticipates(false)} />
+      <ParticipatesModal className="contact-modal" open={isOpenParticipates} onClose={() => setIsOpenParticipates(false)} onSubmit={participaRequest} />
       <CollaborateModal className="contact-modal" open={isOpenCollaborate} onClose={() => setIsOpenCollaborate(false)} />
 
 

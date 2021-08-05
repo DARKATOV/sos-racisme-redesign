@@ -21,6 +21,7 @@ const ContactModal = ({open, children, onClose, onSubmit}) => {
         e.preventDefault();
         setMessageData(initialState);
         onSubmit(messageData);
+        alert("mensage enviado :d");
     }
 
     if (!open) {
@@ -47,7 +48,7 @@ const ContactModal = ({open, children, onClose, onSubmit}) => {
                         Email: <br/>
                         <input
                             id="contact-form-email" 
-                            type="text" 
+                            type="email" 
                             name="email"
                             placeholder="Ingrese su email"
                             onChange={handlerInput}
