@@ -10,10 +10,9 @@
   height: 90px;
   /* position: fixed; */
   padding-top: 10px;
-  padding-left: 30px;
   padding-bottom: 10px;
   display: flex;
-  justify-content: space-between;
+  justify-content: space-around;
   width: 100%;
   
   }
@@ -21,12 +20,10 @@
   .nav-btn-container {
     display: flex;
     align-items: center;
-    justify-content: space-around;
+    justify-content: flex-end;
     
     width: 30%;
-    /* border-style: solid;
-    border-width: 1px;
-    border-color: rosybrown; */
+    /* border: 1px solid red; */
   }
   
   #logo {
@@ -38,7 +35,7 @@
       background-color: black;
       color: white;
       border: none;
-      padding: 10px 30px;
+      padding: 10px 20px;
       opacity: 1;
     transition: 0.3s;
     text-align: center;

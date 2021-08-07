@@ -44,14 +44,14 @@ const hideDropdown4 = e => {
   return (
 
 
-    <Navbar bg="dark" variant="dark" expand="lg">
-      <Container>
+    <Navbar className="color-nav" variant="dark" expand="lg">
+      <Container className="nav-container">
         <Navbar.Brand href="/" className="d-block d-sm-none">
           <img id="logo-mob" alt="sos-logo" src={logo}></img>
         </Navbar.Brand>
         <Navbar.Toggle aria-controls="basic-navbar-nav" />
         <Navbar.Collapse id="basic-navbar-nav">
-          <Nav className="me-auto">
+          <Nav className="mx-auto">
             <LinkContainer to="/Racisme">
               <Nav.Link>EL RACISME</Nav.Link>
             </LinkContainer>
@@ -174,9 +174,10 @@ const hideDropdown4 = e => {
                 type="search"
                 placeholder="Search"
                 className="mr-2"
+                id="search-form"
                 aria-label="Search"
               />
-              <Button variant="outline-success">Search</Button>
+              <Button className="search-btn"><i className="fas fa-search"></i></Button>
             </Form>
           </Nav>
         </Navbar.Collapse>

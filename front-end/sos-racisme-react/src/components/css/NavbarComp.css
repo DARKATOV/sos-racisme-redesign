@@ -3,19 +3,53 @@
     height: 40px;
 }
 
-/* .navbar .nav-item:not(:last-child) {
-    margin-right: 35px;
-    
-  }
-  
-  .dropdown-toggle::after {
-     transition: transform 0.15s linear; 
-  }
-  
-  .show.dropdown .dropdown-toggle::after {
-    transform: translateY(3px);
-  } */
-
   .NavDropdown {
     margin-top: 0;
   }
+.nav-container {
+  padding-top: 15px;
+  padding-bottom: 15px;
+  /* border: 1px solid red; */
+}
+  .color-nav {
+      background-color: rgb(23, 23, 23);
+      
+  }
+
+ /* To space the link elements in the navbar when is expand*/
+  .navbar-expand-lg .navbar-nav .nav-link  {
+    padding-right: 2rem;
+    padding-left: 2rem;
+}
+
+.form-control {
+  padding: 3px 3px;
+}
+#search-form {
+  border-color: rgb(23, 23, 23);
+}
+.search-btn {
+  background-color: white;
+  color: black;
+  border-color: rgb(23, 23, 23);
+  
+}
+.search-btn:hover {
+  background-color: white;
+  color: black;
+  border-color: white;
+}
+
+
+/*to get the navbar changing the color when colapse*/
+/* @media all and (max-width: 768px) {
+    
+  .color-nav {
+    background-color: rgb(124, 124, 124);
+}
+.navbar-dark .navbar-toggler {
+  color: rgb(23, 23, 23);
+  
+}
+  
+} */
