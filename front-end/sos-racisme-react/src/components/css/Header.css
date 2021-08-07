@@ -1,10 +1,4 @@
-/* .header1 {
-    background-color: rgb(255, 255, 255);
-    height: 80px;
-    padding-top: 20px;
-    padding-bottom: 20px;
-  } */
-  
+
   .header1 {
   background-color: rgb(255, 255, 255);
   height: 90px;
@@ -45,8 +39,8 @@
 
 .SAID-btn:hover {opacity: 0.6}
 
-
-  @media all and (max-width: 768px) {
+/*fran768*/
+  @media all and (max-width: 540px) {
     
     .header1 {
     display: none;

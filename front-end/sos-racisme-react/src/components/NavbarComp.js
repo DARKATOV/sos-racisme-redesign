@@ -3,7 +3,7 @@ import { Navbar, Nav, NavDropdown, Container, Form, FormControl, Button } from '
 import 'bootstrap/dist/css/bootstrap.min.css';
 import "./css/NavbarComp.css";
 import { LinkContainer } from "react-router-bootstrap"
-import logo from '../racisme-logo-EDIT.png'
+import logo from '../racisme-logo-EDIT-WHITE.png'
 
 
 const NavbarComp = () => {

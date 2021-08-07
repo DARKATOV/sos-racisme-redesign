@@ -1,11 +1,13 @@
 #logo-mob {
     display: inline-block;
-    height: 40px;
+    height: 4rem;
 }
 
   .NavDropdown {
     margin-top: 0;
   }
+
+
 .nav-container {
   padding-top: 15px;
   padding-bottom: 15px;
