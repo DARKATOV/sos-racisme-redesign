@@ -31,13 +31,14 @@
       border: none;
       padding: 10px 20px;
       opacity: 1;
-    transition: 0.3s;
-    text-align: center;
-    text-decoration: none;
-    border-radius: 5px;
+      transition: 0.3s;
+      text-align: center;
+      text-decoration: none;
+      border-radius: 5px;
   }
 
-.SAID-btn:hover {opacity: 0.6}
+/* .SAID-btn:hover {opacity: 0.6} */
+.SAID-btn:hover {background-color: #d8174b;}
 
 /*fran768*/
   @media all and (max-width: 540px) {

@@ -20,14 +20,14 @@ const Footer = () => {
             </div>
             
             <div className="info">
-            <h5>SOS Racisme Catalunya</h5>
+            <h4>SOS Racisme Catalunya</h4>
             <p>Rambla de Santa Mònica 10, 1r 08002 Barcelona <br></br>
                 Tel: 93 301 05 97 – 93 412 60 12
                 Fax: 93 268 16 37<br></br>
                 sosracisme@sosracisme.org</p>
                 <div className="footer-contact-btn">
                 <Link to="/contacte">
-                    <button>Contacte</button>
+                    <button className="footer-btn">Contacte</button>
                 </Link>
                 </div>
             

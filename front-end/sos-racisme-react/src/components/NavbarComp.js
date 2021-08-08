@@ -52,13 +52,14 @@ const hideDropdown4 = e => {
         <Navbar.Toggle aria-controls="basic-navbar-nav" />
         <Navbar.Collapse id="basic-navbar-nav">
           <Nav className="mx-auto">
-            <LinkContainer to="/Racisme">
+            <LinkContainer to="/Racisme" className="dropdown-color">
               <Nav.Link>EL RACISME</Nav.Link>
             </LinkContainer>
 
             <NavDropdown
             title="QUI SOM" 
             id="basic-nav-dropdown"
+            className="dropdown-color"
             show={show}
             onMouseEnter={showDropdown} 
             onMouseLeave={hideDropdown}
@@ -80,6 +81,7 @@ const hideDropdown4 = e => {
             <NavDropdown 
             title="CAMPANYES" 
             id="basic-nav-dropdown"
+            className="dropdown-color"
             show={show2}
             onMouseEnter={showDropdown2} 
             onMouseLeave={hideDropdown2}
@@ -111,6 +113,7 @@ const hideDropdown4 = e => {
             <NavDropdown 
             title="INFORMA'T" 
             id="basic-nav-dropdown"
+            className="dropdown-color"
             show={show3}
             onMouseEnter={showDropdown3} 
             onMouseLeave={hideDropdown3}
@@ -152,6 +155,7 @@ const hideDropdown4 = e => {
             <NavDropdown 
             title="ACTUA" 
             id="basic-nav-dropdown"
+            className="dropdown-color"
             show={show4}
             onMouseEnter={showDropdown4} 
             onMouseLeave={hideDropdown4}
@@ -166,13 +170,13 @@ const hideDropdown4 = e => {
               <NavDropdown.Item>col·labora</NavDropdown.Item>
               </LinkContainer>
             </NavDropdown>
-            <LinkContainer to="/contacte">
+            <LinkContainer to="/contacte" className="dropdown-color">
             <Nav.Link>CONTACTE</Nav.Link>
             </LinkContainer>
             <Form className="d-flex">
               <FormControl
                 type="search"
-                placeholder="Search"
+                placeholder="Buscar"
                 className="mr-2"
                 id="search-form"
                 aria-label="Search"

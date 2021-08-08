@@ -24,6 +24,10 @@
     padding-left: 2rem;
 }
 
+.dropdown-color:hover {
+  background-color: rgb(53, 52, 52);
+}
+
 .form-control {
   padding: 3px 3px;
 }
