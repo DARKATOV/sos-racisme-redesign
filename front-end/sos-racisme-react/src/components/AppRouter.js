@@ -44,6 +44,7 @@ import Butlleti from './pages/Butlleti';
 import Associat from './pages/Associat';
 import Collabora from './pages/Collabora';
 import SAID from './pages/SAID';
+import AssociatBtn from './Associa´t Modal/AssociatBtn';
 
 
 
@@ -80,17 +81,17 @@ const AppRouter = () => {
             <Route exact path="/informat/publicacions/altres-publicacions" component={AltresPublicacions}/>
             <Route exact path="/multimedia" component={Multimedia}/>
             <Route exact path="/butlleti-electronic" component={Butlleti}/>
-            <Route exact path="/associat" component={Associat}/>
+            {/* <Route exact path="/associat" component={Associat}/> */}
             {/* <Route exact path="/fes-un-donatiu" component={Collabora}/> */}
 
             <Route exact path="/forms/said" component={SAID}/>
 
-            {/* Modals */}
+            </Switch>
+            
             <Route exact path="/forms/contacte" component={ContactUsBtn}/>
             <Route exact path="/forms/participates" component={ParticipatesBtn}/>
             <Route exact path="/fes-un-donatiu" component={CollaborateBtn}/>
-
-            </Switch>
+            <Route exact path="/associat" component={AssociatBtn}/>
             <PopUp />
             <Footer />
         </Router>

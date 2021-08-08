@@ -28,18 +28,10 @@
     width: 100%;
     height: 30px;
     font-size: 1em;
+    border-radius: 5px;
   }
   .collaborate-mensaje {
     padding-bottom: 20%;
-  }
-  .overlay-styles{
-    position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    background-color: rgba(0, 0, 0, 0.513);
-    z-index: 1000;
   }
   #close-button {
     position: absolute;
@@ -47,12 +39,12 @@
     right: 10%;
     background-color: white;
     border: white;
-    padding: 2%;
+    padding: 1%;
   }
   #close-button:hover {
     background-color: #d8174b;
     color: white;
-    padding: 2%;
+    padding: 1%;
     border-radius: 5px;
   }
   input:valid {
@@ -73,3 +65,17 @@
     border-radius: 10px;
     border-color: #d8174ace;
   }
+.radio-input {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.radio-input label {
+  margin-left: -5%;
+}
+
+#input-place {
+  margin-left: 5%;
+  width: 40%;
+  border-radius: 5px;
+}
