@@ -27,6 +27,7 @@ const ContactModal = ({open, children, onClose, onSubmit}) => {
     if (!open) {
         return null;
     };
+    
     return ReactDom.createPortal(
         <div className="overlay-styles">
             <div className="contact-modal">
