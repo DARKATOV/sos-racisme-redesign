@@ -67,10 +67,12 @@ const CollaborateModal = ({open, children, onClose}) => {
                             id="other" 
                             name="radioInput"/>
                         <label htmlFor="other">
-                            <input 
+                            Altre import:
+                            <input
+                                id="input-place" 
                                 type="number"
                                 name="radioInput"
-                                placeholder="0"
+                                placeholder="1"
                                 onChange={handlerInput}
                                 value={collaborateData.radioInput}/>
                         </label>
