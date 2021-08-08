@@ -30,7 +30,9 @@
     font-size: 1em;
   }
   .participates-mensaje {
+    width: 100%;
     padding-bottom: 20%;
+    padding-top: 2%;
   }
   .overlay-styles{
     position: fixed;
@@ -47,7 +49,7 @@
     right: 10%;
     background-color: white;
     border: white;
-    padding: 2%;
+    padding: 1%;
   }
   #close-button:hover {
     background-color: #d8174b;
