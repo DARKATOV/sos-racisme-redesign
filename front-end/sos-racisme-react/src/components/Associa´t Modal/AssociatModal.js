@@ -211,7 +211,7 @@ const AssociatModal = ({open, children, onClose}) => {
                         type="submit" 
                         value="Submit">Enviar</button>
                 </form>
-            <button id="close-button" onClick={onClose}>X</button>
+            <button id="close-button-associat" onClick={onClose}>X</button>
             {children}
             </div>
         </div> ,

@@ -13,15 +13,17 @@
     display: flex;
     flex-direction: column;
     font-size: larger;
+    align-items: center;
   }
   .butlleti-modal label {
+    padding-top: 4%;
     text-align: left;
     color: #d8174b;
   }
-  .butlleti-modal h1 {
+  .butlleti-modal h4 {
     color: #f27932;
     font-weight: lighter;
-    font-size: 3em;
+    font-size: 2.5em;
   }
   .modal-form label input {
     margin-bottom: 10%;
@@ -46,14 +48,20 @@
   input:valid {
     border: 2px solid black;
   }
+
+  p {
+    color: gray;
+    text-align: left;
+  }
   
   #submit-btn {
+    margin-top: 10%;
     padding: 2%;
     background-color: #d8174b;
     color: #ffffff;
     border-radius: 10px;
     border-color: #d8174b;
-    width: 100%;
+    width: 18em;
     font-size: 1em;
   }
   #submit-btn:hover {

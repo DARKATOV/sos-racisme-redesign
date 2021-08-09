@@ -9,10 +9,11 @@ import Participa from './Participa/Participa';
 import Contacte from './Contacte/Contacte';
 import Vision from './Vision/Vision';
 import PopUp from "../components/PopUp";
-import ContactUsBtn from "../components/ContactUsBtn";
-import ParticipatesBtn from "../components/ParticipatesBtn";
-import CollaborateBtn from "../components/CollaborateBtn";
+import ContactUsBtn from "../components/Contact Modal/ContactUsBtn";
+import ParticipatesBtn from "../components/Participate Modal/ParticipatesBtn";
+import CollaborateBtn from "../components/Collaborate Modal/CollaborateBtn";
 //import Home from '../components/pages/Home';
+
 
 import {
     BrowserRouter as Router,
