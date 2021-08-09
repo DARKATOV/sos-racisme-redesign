@@ -1,0 +1,35 @@
+.tittle-c {
+    text-align: center;
+    margin-top: 70px;
+    margin-bottom: 70px;
+}
+
+.images-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+    margin: auto;
+    width: 80%;
+    margin-bottom: 40px;
+}
+
+.more-info-btn {
+    display: flex;
+    justify-content: center;
+}
+
+.more-information {
+    
+    background-color: #d8174b;
+    border: none;
+    color: white;
+    padding: 10px 30px;
+    opacity: 0.6;
+    transition: 0.3s;
+    text-align: center;
+    text-decoration: none;
+    /* font-size: 16px; */
+    margin-bottom: 40px;
+}
+.more-information:hover {opacity: 1}

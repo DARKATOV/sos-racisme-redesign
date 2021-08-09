@@ -1,0 +1,33 @@
+
+.tittle {
+    text-align: center;
+    margin-top: 60px;
+    margin-bottom: 30px;
+}
+
+p {
+    text-align: center;
+}
+
+.divider-line {
+    margin: auto;
+    background-color: #d8174b;
+    height: 5px;
+    width: 80%;
+    margin-top: 40px;
+    margin-bottom: 100px;
+}
+.read-more-container {
+    margin: auto;
+    width: 100px;
+    /* border: 1px solid red; */
+}
+
+.react-r-link {
+    color: #ec829e;
+    text-decoration: none;
+    font-weight: bold;
+}
+.react-r-link:hover {
+    color: #d8174b;
+}
