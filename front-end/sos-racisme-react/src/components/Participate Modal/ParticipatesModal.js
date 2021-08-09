@@ -94,8 +94,9 @@ const ParticipatesModal = ({open, children, onClose, onSubmit}) => {
                             onChange={handlerInput}
                             required/> <br/>
                     </label>
+                    <p>A l'enviar aquest formulari, acceptes la <a href="http://www.sosracisme.org/politica-de-privacitat-i-tractament-de-dades" target="_blank">Política de Privacitat.</a></p>
                     <button
-                        id="submit-btn"
+                        id="submit-btn-participate"
                         type="submit" 
                         value="Submit">Enviar</button>
                 </form>

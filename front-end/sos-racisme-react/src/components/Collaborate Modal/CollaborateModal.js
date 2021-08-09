@@ -130,8 +130,10 @@ const CollaborateModal = ({open, children, onClose}) => {
                             minLength="9"
                             maxLength="9"/> <br/>
                     </label>
+                        <p>A l'enviar aquest formulari, acceptes la <a href="http://www.sosracisme.org/politica-de-privacitat-i-tractament-de-dades" target="_blank">Política de Privacitat </a>
+                         per a enviar-te el nostre butlletí (de la qual cosa pots donar-te de baixa específicament si ho desitges)</p>
                     <button
-                        id="submit-btn"
+                        id="submit-btn-participate"
                         type="submit" 
                         value="Submit">Enviar</button>
                 </form>

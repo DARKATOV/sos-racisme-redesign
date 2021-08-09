@@ -4,33 +4,34 @@ import ReactDom from "react-dom";
 
 const initialState = {
     name: "",
-    email: ""
+    email: "",
+    message: ""
 };
 
-const ButlletiModal = ({open, children, onClose, onSubmit}) => {
-    const [butlletiData, setButlletiData] = useState(initialState);
+const ContactModal = ({open, children, onClose, onSubmit}) => {
+    const [messageData, setMessageData] = useState(initialState);
 
     const handlerInput = (e) => {
-        setButlletiData({
-            ...butlletiData,
+        setMessageData({
+            ...messageData,
             [e.target.name] : e.target.value
         });
     };
     const handlerSubmit = (e) => {
         e.preventDefault();
-        setButlletiData(initialState);
-        console.log(butlletiData);
-        // onSubmit(messageData);
+        setMessageData(initialState);
+        onSubmit(messageData);
         alert("mensage enviado :d");
     }
 
     if (!open) {
         return null;
     };
+    
     return ReactDom.createPortal(
         <div className="overlay-styles">
-            <div className="butlleti-modal">
-                <h1>Subscriu-te al butlletí SOS Activa’t</h1>
+            <div className="contact-modal">
+                <h1>Contacto</h1>
                 <form 
                     onSubmit={handlerSubmit}
                     className="modal-form">
@@ -41,20 +42,33 @@ const ButlletiModal = ({open, children, onClose, onSubmit}) => {
                             name="name" 
                             placeholder="Ingrese su nombre"
                             onChange={handlerInput}
-                            value={butlletiData.name}
+                            value={messageData.name}
                             required/> <br/>
                     </label>
                     <label>
                         Email: <br/>
                         <input
-                            id="butlleti-form-email" 
+                            id="contact-form-email" 
                             type="email" 
                             name="email"
                             placeholder="Ingrese su email"
                             onChange={handlerInput}
-                            value={butlletiData.email}
+                            value={messageData.email}
                             required/> <br/>
                     </label>
+                    <label>
+                        Mensaje: <br/>
+                        <input
+                            id="contact-form-menssage" 
+                            className="input-mensaje"
+                            type="text" 
+                            name="message"
+                            placeholder="Ingrese su mensaje"
+                            onChange={handlerInput}
+                            value={messageData.message}
+                            required/> <br/>
+                    </label>
+                    <p>A l'enviar aquest formulari, <br/> acceptes la <a href="http://www.sosracisme.org/politica-de-privacitat-i-tractament-de-dades" target="_blank">Política de Privacitat.</a></p>
                     <button
                         id="submit-btn"
                         type="submit" 
@@ -69,6 +83,6 @@ const ButlletiModal = ({open, children, onClose, onSubmit}) => {
     );
 };
 
-export default ButlletiModal;
+export default ContactModal;
 
 

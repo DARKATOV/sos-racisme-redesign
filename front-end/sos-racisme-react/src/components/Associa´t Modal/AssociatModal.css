@@ -33,7 +33,7 @@
   .associat-mensaje {
     padding-bottom: 20%;
   }
-  #close-button {
+  #close-button-associat {
     position: absolute;
     top: 10%;
     right: 10%;
@@ -41,7 +41,7 @@
     border: white;
     padding: 1%;
   }
-  #close-button:hover {
+  #close-button-associat:hover {
     background-color: #d8174b;
     color: white;
     padding: 1%;

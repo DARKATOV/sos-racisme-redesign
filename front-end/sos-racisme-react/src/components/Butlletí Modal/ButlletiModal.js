@@ -5,33 +5,33 @@ import ReactDom from "react-dom";
 const initialState = {
     name: "",
     email: "",
-    message: ""
+    confirmation: ""
 };
 
-const ContactModal = ({open, children, onClose, onSubmit}) => {
-    const [messageData, setMessageData] = useState(initialState);
+const ButlletiModal = ({open, children, onClose, onSubmit}) => {
+    const [butlletiData, setButlletiData] = useState(initialState);
 
     const handlerInput = (e) => {
-        setMessageData({
-            ...messageData,
+        setButlletiData({
+            ...butlletiData,
             [e.target.name] : e.target.value
         });
     };
     const handlerSubmit = (e) => {
         e.preventDefault();
-        setMessageData(initialState);
-        onSubmit(messageData);
+        setButlletiData(initialState);
+        console.log(butlletiData);
+        // onSubmit(messageData);
         alert("mensage enviado :d");
     }
 
     if (!open) {
         return null;
     };
-    
     return ReactDom.createPortal(
         <div className="overlay-styles">
-            <div className="contact-modal">
-                <h1>Contacto</h1>
+            <div className="butlleti-modal">
+                <h4>Subscriu-te al butlletí <br/> SOS Activa’t</h4>
                 <form 
                     onSubmit={handlerSubmit}
                     className="modal-form">
@@ -42,36 +42,31 @@ const ContactModal = ({open, children, onClose, onSubmit}) => {
                             name="name" 
                             placeholder="Ingrese su nombre"
                             onChange={handlerInput}
-                            value={messageData.name}
+                            value={butlletiData.name}
                             required/> <br/>
                     </label>
                     <label>
                         Email: <br/>
                         <input
-                            id="contact-form-email" 
+                            id="butlleti-form-email" 
                             type="email" 
                             name="email"
                             placeholder="Ingrese su email"
                             onChange={handlerInput}
-                            value={messageData.email}
+                            value={butlletiData.email}
                             required/> <br/>
                     </label>
-                    <label>
-                        Mensaje: <br/>
-                        <input
-                            id="contact-form-menssage" 
-                            className="input-mensaje"
-                            type="text" 
-                            name="message"
-                            placeholder="Ingrese su mensaje"
-                            onChange={handlerInput}
-                            value={messageData.message}
-                            required/> <br/>
-                    </label>
-                    <button
+                    <p> Autoritzo l'enviament dels butlletins <br/> digitals SOS Activa't i SOS Exprés*</p>
+                    <input 
+                            type="radio" 
+                            id="confirmation" 
+                            name="radioInput" 
+                            value={true}
+                            onChange={handlerInput}/>
+                        <button
                         id="submit-btn"
                         type="submit" 
-                        value="Submit">Enviar</button>
+                        value="Submit">Subscriure'm al butlletí</button>
                 </form>
             <button id="close-button" onClick={onClose}>X</button>
             {children}
@@ -82,6 +77,6 @@ const ContactModal = ({open, children, onClose, onSubmit}) => {
     );
 };
 
-export default ContactModal;
+export default ButlletiModal;
 
 

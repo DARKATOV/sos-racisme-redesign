@@ -1,23 +1,23 @@
 // ---------- CSS ------------ 
 import "../App.css";
-import "./css/ContactModal.css";
+import "./Contact Modal/ContactModal.css";
 import "./css/PopUp.css";
-import "./css/ParticipatesModal.css";
-import "./css/CollaborateModal.css";
+import "./Participate Modal/ParticipatesModal.css";
+import "./Collaborate Modal/CollaborateModal.css";
 import "./Associa´t Modal/AssociatModal.css";
-import "./Butlletí/ButlletiModal.css";
+import "./Butlletí Modal/ButlletiModal.css";
 
 // ---------- COMPONENTS ------------
-import ButlletiBtn from "./Butlletí/ButlletiBtn";
-import ButlletiModal from "./Butlletí/ButlletiModal";
+import ButlletiBtn from "./Butlletí Modal/ButlletiBtn";
+import ButlletiModal from "./Butlletí Modal/ButlletiModal";
 import AssociatBtn from "./Associa´t Modal/AssociatBtn";
 import AssociatModal from "./Associa´t Modal/AssociatModal";
-import ContactUsBtn from "./ContactUsBtn";
-import ContactModal from "./ContactModal";
-import ParticipatesBtn from "./ParticipatesBtn";
-import ParticipatesModal from "./ParticipatesModal";
-import CollaborateBtn from "./CollaborateBtn"
-import CollaborateModal from "./CollaborateModal"
+import ContactUsBtn from "./Contact Modal/ContactUsBtn";
+import ContactModal from "./Contact Modal/ContactModal";
+import ParticipatesBtn from "./Participate Modal/ParticipatesBtn";
+import ParticipatesModal from "./Participate Modal/ParticipatesModal";
+import CollaborateBtn from "./Collaborate Modal/CollaborateBtn";
+import CollaborateModal from "./Collaborate Modal/CollaborateModal";
 import React, {useState} from "react";
 
 
