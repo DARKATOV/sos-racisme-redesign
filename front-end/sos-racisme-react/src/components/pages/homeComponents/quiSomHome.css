@@ -1,7 +1,12 @@
+.quisom-icon {
+    text-align: center;
+    font-size: 3em;
+    margin-top: 60px;
+}
 
 .tittle {
     text-align: center;
-    margin-top: 60px;
+    /* margin-top: 60px; */
     margin-bottom: 30px;
 }
 
@@ -24,10 +29,12 @@ p {
 }
 
 .react-r-link {
-    color: #ec829e;
+    color: #d8174b;
     text-decoration: none;
     font-weight: bold;
+    
 }
 .react-r-link:hover {
-    color: #d8174b;
+    color: #000000;
+    
 }
