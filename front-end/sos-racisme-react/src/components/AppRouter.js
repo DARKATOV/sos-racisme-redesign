@@ -1,18 +1,19 @@
 import React from 'react';
 
 import Home from './pages/Home'
-import Racisme from './pages/Racisme';
-import Quisom from './pages/Quisom'
-import Quefem from './pages/Quefem';
-import Noticies from './pages/Noticies';
-import Participa from './pages/Participa';
-import Contacte from './pages/Contacte';
-import Vision from './pages/Vision';
+import Racisme from './Racisme/Racisme';
+import Quisom from './Quisom/Quisom'
+import Quefem from './Quefem/Quefem';
+import Noticies from './informat/Noticies/Noticies';
+import Participa from './Participa/Participa';
+import Contacte from './Contacte/Contacte';
+import Vision from './Vision/Vision';
 import PopUp from "../components/PopUp";
-import ContactUsBtn from "../components/ContactUsBtn";
-import ParticipatesBtn from "../components/ParticipatesBtn";
-import CollaborateBtn from "../components/CollaborateBtn";
+import ContactUsBtn from "../components/Contact Modal/ContactUsBtn";
+import ParticipatesBtn from "../components/Participate Modal/ParticipatesBtn";
+import CollaborateBtn from "../components/Collaborate Modal/CollaborateBtn";
 //import Home from '../components/pages/Home';
+
 
 import {
     BrowserRouter as Router,
@@ -24,26 +25,27 @@ import {
 import NavbarComp from './NavbarComp';
 import Footer from './Footer'
 import Header from './Header';
-import Historia from './pages/Historia';
-import Transparencia from './pages/Transparencia';
-import PerfilRacial from './pages/PerfilRacial';
-import Odi from './pages/Odi';
-import Aixoesracisme from './pages/Aixoesracisme';
-import Formacio from './pages/Formacio';
-import Agenda from './pages/Agenda';
-import InfanciaMigrant from './pages/InfanciaMigrant';
-import Posicionaments from './pages/Posicionaments';
-import Reflexions from './pages/Reflexions';
-import Publicacions from './pages/Publicacions';
-import Informes from './pages/Informes';
-import Memories from './pages/Memories';
-import Relats from './pages/Relats';
-import AltresPublicacions from './pages/AltresPublicacions';
-import Multimedia from './pages/Multimedia';
-import Butlleti from './pages/Butlleti';
-import Associat from './pages/Associat';
-import Collabora from './pages/Collabora';
-import SAID from './pages/SAID';
+import Historia from './campanyes/Historia/Historia';
+import Transparencia from './Transparencia/Transparencia';
+import PerfilRacial from './campanyes/PerfilRacial/PerfilRacial';
+import Odi from './campanyes/Odi/Odi';
+import Aixoesracisme from './campanyes/Aixoesracisme/Aixoesracisme';
+import Formacio from './campanyes/Formacio/Formacio';
+import Agenda from './campanyes/Agenda/Agenda';
+import InfanciaMigrant from './campanyes/InfanciaMigrant/InfanciaMigrant';
+import Posicionaments from './informat/Posicionaments/Posicionaments';
+import Reflexions from './informat/Reflexions/Reflexions';
+import Publicacions from './informat/Publicacions/Publicacions';
+import Informes from './informat/Informes/Informes';
+import Memories from './informat/Memories/Memories';
+import Relats from './informat/Relats/Relats';
+import AltresPublicacions from './informat/AltresPublicacions/AltresPublicacions';
+import Multimedia from './informat/Multimedia/Multimedia';
+import Butlleti from './Butlleti/Butlleti';
+import Associat from './Associat/Associat';
+import Collabora from './Collabora/Collabora';
+import SAID from './SAID/SAID';
+import AssociatBtn from './Associa´t Modal/AssociatBtn';
 
 
 
@@ -80,17 +82,17 @@ const AppRouter = () => {
             <Route exact path="/informat/publicacions/altres-publicacions" component={AltresPublicacions}/>
             <Route exact path="/multimedia" component={Multimedia}/>
             <Route exact path="/butlleti-electronic" component={Butlleti}/>
-            <Route exact path="/associat" component={Associat}/>
+            {/* <Route exact path="/associat" component={Associat}/> */}
             {/* <Route exact path="/fes-un-donatiu" component={Collabora}/> */}
 
             <Route exact path="/forms/said" component={SAID}/>
 
-            {/* Modals */}
+            </Switch>
+            
             <Route exact path="/forms/contacte" component={ContactUsBtn}/>
             <Route exact path="/forms/participates" component={ParticipatesBtn}/>
             <Route exact path="/fes-un-donatiu" component={CollaborateBtn}/>
-
-            </Switch>
+            <Route exact path="/associat" component={AssociatBtn}/>
             <PopUp />
             <Footer />
         </Router>

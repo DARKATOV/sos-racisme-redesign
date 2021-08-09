@@ -6,7 +6,7 @@ const get_item = (request, response) => {
   const id = parseInt(request.query.id);
   if (id && id > 0) {
     pool.query(
-      `select * from ${table} where ${table}_id = ${id}`,
+      `select * from ${table} where id = ${id}`,
       (error, result) => {
         if (error) {
           response.sendStatus(500);

@@ -1,59 +1,6 @@
--- create table collaborated_peoples (
--- 	id serial primary key,
--- 	handlerInput int not null,
--- 	nameAndSurname varchar(15) not null,
--- 	DNIorNIE varchar(15) not null,
--- 	city varchar(15) not null,
--- 	email varchar(20) not null,
--- 	phoneNumber int not null,
--- )
-
--- insert into collaborated_peoples values ()
--- insert into collaborated_peoples (handlerInput, nameAndSurname, DNIorNIE, city, email, phoneNumber) values ('30','bodyname','$bdy.DNIorNIE','$bdy.city','odi','3')
--- select * from collaborated_peoples
-
--- create table contact_people (
--- 	id serial primary key,
--- 	name varchar(15) not null,
--- 	email varchar(20) not null,
--- 	message varchar(2500) not null,
--- )
-
--- insert into contact_people values ()
--- insert into contact_people (name, email, message) values ('bodyname','NIorNIE','$bdy.city')
--- select * from contact_people
-
--- create table denuncias_people (
--- 	id serial primary key,
--- 	name varchar(15) not null,
--- 	email varchar(20) not null,
--- 	message varchar(2500) not null,
--- )
-
--- insert into contact_people values ()
--- insert into contact_people (name, email, message) values ('bodyname','NIorNIE','$bdy.city')
--- select * from contact_people
-
--- create table participates_people (
--- 	id serial primary key,
--- 	nameAndSurname varchar(15) not null,
--- 	DNIorNIE varchar(15) not null,
--- 	city varchar(15) not null,
--- 	email varchar(20) not null,
--- 	phoneNumber int not null,
--- 	commentary varchar(500)
--- )
-
--- insert into participates_people values ()
--- insert into participates_people (nameAndSurname, DNIorNIE, city, email, phoneNumber,commentary) values ('hola','bodyname','$bdy.DNIorNIE','$bdy.city','55','3')
--- select * from participates_people
-
-
-
-
-
 ---TABLAS DE INFORMATE
 
+--noticias 
 create table if not exists news(
 id  serial primary key,
 fecha timestamp  default current_timestamp,
@@ -68,6 +15,8 @@ select * from news n where id = 1;
 select * from news n order by fecha limit 10;
 select  * from news n ;
 
+--multimedia
+
 create table if not exists multimedia(
 id serial primary key,
 fecha timestamp default current_timestamp,
@@ -80,6 +29,8 @@ insert into multimedia (video, headline, paragraph)
 values ('testing', 'testing', 'testing');
 select * from multimedia m order by fecha limit 6;
 select * from multimedia m where multimedia_id = 1;
+
+--informes
 
 create table if not exists info_reports(
 id serial primary key,
@@ -95,6 +46,8 @@ select * from info_reports ir order by fecha desc limit 10;
 select * from info_reports ir where id = 1;
 select * from info_reports ir ;
 
+
+-- otras publicaciones
 create table if not exists info_other_publications(
 id serial primary key,
 fecha timestamp default current_timestamp,
@@ -108,6 +61,8 @@ values ('prueba', 'prueba', 'prueba');
 select * from info_other_publications iop order by fecha desc limit 10;
 select * from info_other_publications iop where id = 1;
 select * from info_other_publications iop;
+
+--memorias
 
 create table if not exists info_memories(
 id serial primary key,
@@ -123,6 +78,7 @@ select * from info_memories im order by fecha desc limit 10;
 select * from info_memories im where id = 1;
 select * from info_memories im ;
 
+-- relatos reales
 
 create table if not exists info_real_stories(
 id serial primary key,
@@ -144,7 +100,7 @@ select * from info_real_stories irs;
 
 --infancia migratoria
 
-create table if not exists campg_child_migration_articles(
+create table if not exists child_migration_articles(
 id serial primary key,
 fecha timestamp default current_timestamp,
 image text not null,
@@ -152,7 +108,7 @@ headline text not null,
 paragraph text not null
 );
 
-create table if not exists campg_child_migration_news(
+create table if not exists child_migration_news(
 id serial primary key,
 fecha timestamp default current_timestamp,
 image text not null,
@@ -160,62 +116,93 @@ headline text not null,
 paragraph text not null
 );
 
---
---TABLAS DE FORMULAROS
-
-
-create table collaborated_peoples(
-	id serial primary key,
-	handlerInput int not null,
-	nameAndSurname varchar(15) not null,
-	DNIorNIE varchar(15) not null,
-	city varchar(15) not null,
-	email varchar(20) not null,
-	phoneNumber int not null
+--perfil racial
+create table if not exists racial_profiling_news(
+id serial primary key,
+fecha timestamp default current_timestamp,
+image text not null,
+headline text not null,
+paragraph text not null
 );
 
---insert into collaborated_peoples values ()
---insert into collaborated_peoples (handlerInput, nameAndSurname, DNIorNIE, city, email, phoneNumber) values ('30','bodyname','$bdy.DNIorNIE','$bdy.city','odi','3')
---select * from collaborated_peoples
 
-create table contact_people (
-	id serial primary key,
-	name varchar(15) not null,
-	email varchar(20) not null,
-	message varchar(2500) not null
+create table if not exists racial_profiling_stories(
+id serial primary key,
+fecha timestamp default current_timestamp,
+video text not null,
+headline text not null,
+paragraph text not null
 );
 
---insert into contact_people values ()
---insert into contact_people (name, email, message) values ('bodyname','NIorNIE','$bdy.city')
---select * from contact_people
 
-create table denuncias_people (
-	id serial primary key,
-	name varchar(15) not null,
-	email varchar(20) not null,
-	message varchar(2500) not null
+--odio racista
+
+create table if not exists racial_hatred_news(
+id serial primary key,
+fecha timestamp default current_timestamp,
+image text not null,
+headline text not null,
+paragraph text not null
 );
 
---insert into contact_people values ()
---insert into contact_people (name, email, message) values ('bodyname','NIorNIE','$bdy.city')
---select * from contact_people
-
-create table participates_people (
-	id serial primary key,
-	nameAndSurname varchar(15) not null,
-	DNIorNIE varchar(15) not null,
-	city varchar(15) not null,
-	email varchar(20) not null,
-	phoneNumber int not null,
-	commentary varchar(500)
+create table if not exists racial_hatred_stories(
+id serial primary key,
+fecha timestamp default current_timestamp,
+image text not null,
+headline text not null,
+paragraph text not null
 );
 
---insert into participates_people values ()
---insert into participates_people (nameAndSurname, DNIorNIE, city, email, phoneNumber,commentary) values ('hola','bodyname','$bdy.DNIorNIE','$bdy.city','55','3')
---select * from participates_people
+-- esto es racismo
+
+create table if not exists this_is_racism_actions(
+id serial primary key,
+fecha timestamp default current_timestamp,
+image text not null,
+headline text not null,
+paragraph text not null
+);
+
+create table if not exists this_is_racism_reflexions(
+id serial primary key,
+fecha timestamp default current_timestamp,
+image text not null,
+headline text not null,
+paragraph text not null
+);
 
 
--- HOMEPAGE
+create table if not exists this_is_racism_videos(
+id serial primary key,
+fecha timestamp default current_timestamp,
+video text not null,
+headline text not null,
+paragraph text not null
+);
+
+--formación
+
+create table if not exists training_courses(
+id serial primary key,
+fecha timestamp default current_timestamp,
+pdf text not null,
+headline text not null,
+information text not null
+);
+
+--agenda
+
+create table if not exists schedule_activities(
+id serial primary key,
+fecha timestamp default current_timestamp,
+image text not null,
+headline text not null,
+paragraph text not null,
+scheduled_for date not null
+);
+
+
+--TABLA HOMEPAGE
 
 create table if not exists homepage_slide (
 id serial primary key,
@@ -228,13 +215,56 @@ paragraph text not null
 select * from homepage_slide;
 
 insert into homepage_slide (image, headline, paragraph)
-values('back-end\uploads\HomePage.png', 'esto es un titulo cool', 'esto es un mensaje super motivador');
+values('HomePage.png', 'esto es un titulo cool', 'esto es un mensaje super motivador');
 
 insert into homepage_slide (image, headline, paragraph)
-values('back-end\uploads\homepage_slide1.png', 'esto es un titulo cool', 'esto es un mensaje super motivador');
+values('homepage_slide1.jpeg', 'esto es un titulo cool', 'esto es un mensaje super motivador');
 
 insert into homepage_slide (image, headline, paragraph)
-values('back-end\uploads\homepage_slide1.png', 'esto es un titulo cool', 'esto es un mensaje super motivador');
+values('homepage_slide1.jpeg', 'esto es un titulo cool', 'esto es un mensaje super motivador');
 
 insert into homepage_slide (image, headline, paragraph)
-values('back-end\uploads\homepage_slide1.png', 'esto es un titulo cool', 'esto es un mensaje super motivador');
+values('homepage_slide1.jpeg', 'esto es un titulo cool', 'esto es un mensaje super motivador');
+
+
+
+--TABLAS DE FORMULAROS
+
+
+create table collaborators(
+	id serial primary key,
+	handler_input int not null,
+	name_and_surname text not null,
+	person_id text not null,
+	city text not null,
+	email text not null,
+	phone_number text not null
+);
+
+
+create table if not exists contacts(
+	id serial primary key,
+	name text not null,
+	email text not null,
+	message text not null
+);
+
+
+create table denunciations(
+	id serial primary key,
+	name text not null,
+	email text not null,
+	subject text not null,
+	message text not null
+);
+
+
+create table if not exists take_part (
+	id serial primary key,
+	name_and_surname varchar not null,
+	person_id text not null,
+	city text not null,
+	email text not null,
+	phone_number text not null,
+	commentary text
+);

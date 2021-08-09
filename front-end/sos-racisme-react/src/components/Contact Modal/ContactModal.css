@@ -1,36 +1,37 @@
-.collaborate-modal {
+.contact-modal {
     position: fixed;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
     background-color: white;
-    padding: 5%;
+    padding: 7%;
     z-index: 1000;
     border-radius: 3%;
     text-align: center;
   }
-  .collaborate-form {
+  .modal-form {
     display: flex;
     flex-direction: column;
     font-size: larger;
   }
-  .collaborate-modal label {
+  .contact-modal label {
     text-align: left;
     color: #d8174b;
   }
-  .collaborate-modal h1 {
+  .contact-modal h1 {
     color: #f27932;
     font-weight: lighter;
     font-size: 3em;
   }
-  .collaborate-form label input {
-    margin-bottom: 2%;
-    width: 100%;
+  .modal-form label input {
+    margin-bottom: 10%;
+    width: 200px;
     height: 30px;
     font-size: 1em;
   }
-  .collaborate-mensaje {
-    padding-bottom: 20%;
+  .input-mensaje {
+    padding-bottom: 50%;
+    padding-top: 3%;
   }
   .overlay-styles{
     position: fixed;
@@ -65,6 +66,8 @@
     color: #ffffff;
     border-radius: 10px;
     border-color: #d8174b;
+    width: 100%;
+    font-size: 1em;
   }
   #submit-btn:hover {
     padding: 2%;
