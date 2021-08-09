@@ -16,7 +16,7 @@ const Header = () => {
     return (
       
         <div className="header1">
-        <Link to="/"><img id="logo" alt="sos-logo"  src="http://www.sosracisme.org/wp-content/uploads/2021/01/sin-mano_negro-transparente.png" ></img></Link> 
+        <Link to="/"><img id="logo" alt="sos-logo"  src={logo} ></img></Link> 
             <div className="nav-btn-container">
               <Link to="/forms/said">
               <button className="SAID-btn">SERVEI D’ATENCIÓ I DENÚNCIA (SAID)</button> 

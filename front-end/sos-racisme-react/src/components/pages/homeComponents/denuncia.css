@@ -1,20 +1,41 @@
 .denuncia-div {
     margin: auto;
-    background-color: rgba(23, 23, 23, 0.671);
-    padding: 20px 60px 20px 60px;
+    /* background-color: rgba(23, 23, 23, 0.671); */
+    /* padding: 30px 60px 30px 60px; */
     color: white;
-    width: 800px;
-    /* background-image: url("http://www.sosracisme.org/wp-content/uploads/2021/03/EtYOz4uWYAEfTgj-1500x400.jpeg"); */
+    /* width: 100vw; */
+    background-image: url("http://www.sosracisme.org/wp-content/uploads/2018/04/20180321_Rutaantiracista_p1_4-1024x576.jpg");
+    background-size: cover;
+    background-position: center;
     margin-top: 40px;
-    margin-bottom: 40px;
+    /* margin-bottom: 40px; */
     
-    
+    /* border: 1px solid red; */
 }
 
 
 .denuncia-content {
     text-align: center;
+    background: rgb(0, 0, 0);
+    background: rgba(0, 0, 0, 0.63);
+    width: 100%;
+    height: 100%;
+    padding: 2rem 2rem;
+    
 
+}
+
+.denuncia-content button {
+    text-decoration: none;
+    color: white;
+    background-color: transparent;
+    border: transparent;
+}
+
+
+.denuncia-content h1:hover {
+    color: #d8174b;
+    text-decoration: none;
     
 }
 

@@ -1,29 +1,69 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Navbar, Nav, NavDropdown, Container, Form, FormControl, Button } from 'react-bootstrap';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import "./css/NavbarComp.css";
 import { LinkContainer } from "react-router-bootstrap"
-import logo from '../racisme-logo-EDIT.png'
+import logo from '../racisme-logo-EDIT-WHITE.png'
 
 
 const NavbarComp = () => {
+  /*state to show the 1 dropdown menu on mouse hover*/ 
+  const [show, setShow] = useState(false);
+  const showDropdown = (e)=>{
+    setShow(!show);
+  }
+const hideDropdown = e => {
+    setShow(false);
+  }
+/*state to show the 2 dropdown menu on mouse hover*/ 
+const [show2, setShow2] = useState(false);
+const showDropdown2 = (e)=>{
+  setShow2(!show2);
+}
+const hideDropdown2 = e => {
+  setShow2(false);
+}
+/*state to show the 3 dropdown menu on mouse hover*/
+const [show3, setShow3] = useState(false);
+const showDropdown3 = (e)=>{
+  setShow3(!show3);
+}
+const hideDropdown3 = e => {
+  setShow3(false);
+}
+/*state to show the 4 dropdown menu on mouse hover*/
+const [show4, setShow4] = useState(false);
+const showDropdown4 = (e)=>{
+  setShow4(!show4);
+}
+const hideDropdown4 = e => {
+  setShow4(false);
+}
+
 
   return (
 
 
-    <Navbar bg="dark" variant="dark" expand="lg">
-      <Container>
+    <Navbar className="color-nav" variant="dark" expand="lg">
+      <Container className="nav-container">
         <Navbar.Brand href="/" className="d-block d-sm-none">
           <img id="logo-mob" alt="sos-logo" src={logo}></img>
         </Navbar.Brand>
         <Navbar.Toggle aria-controls="basic-navbar-nav" />
         <Navbar.Collapse id="basic-navbar-nav">
-          <Nav className="me-auto">
-            <LinkContainer to="/Racisme">
+          <Nav className="mx-auto">
+            <LinkContainer to="/Racisme" className="dropdown-color">
               <Nav.Link>EL RACISME</Nav.Link>
             </LinkContainer>
 
-            <NavDropdown title="QUI SOM" id="basic-nav-dropdown">
+            <NavDropdown
+            title="QUI SOM" 
+            id="basic-nav-dropdown"
+            className="dropdown-color"
+            show={show}
+            onMouseEnter={showDropdown} 
+            onMouseLeave={hideDropdown}
+             >
               <LinkContainer to="/que-es-sos-racism">
                 <NavDropdown.Item>Qui som</NavDropdown.Item>
               </LinkContainer>
@@ -38,7 +78,14 @@ const NavbarComp = () => {
               </LinkContainer>
             </NavDropdown>
               
-            <NavDropdown title="CAMPANYES" id="basic-nav-dropdown">
+            <NavDropdown 
+            title="CAMPANYES" 
+            id="basic-nav-dropdown"
+            className="dropdown-color"
+            show={show2}
+            onMouseEnter={showDropdown2} 
+            onMouseLeave={hideDropdown2}
+            >
               
             <LinkContainer to="/historic-de-campanyes">
                 <NavDropdown.Item >Històric de campanyes</NavDropdown.Item>
@@ -63,7 +110,14 @@ const NavbarComp = () => {
               </LinkContainer>
             </NavDropdown>
 
-            <NavDropdown title="INFORMA'T" id="basic-nav-dropdown">
+            <NavDropdown 
+            title="INFORMA'T" 
+            id="basic-nav-dropdown"
+            className="dropdown-color"
+            show={show3}
+            onMouseEnter={showDropdown3} 
+            onMouseLeave={hideDropdown3}
+            >
               <LinkContainer to="/informat/noticies">
               <NavDropdown.Item>Notícies</NavDropdown.Item>
               </LinkContainer>
@@ -98,7 +152,14 @@ const NavbarComp = () => {
               </LinkContainer>
             </NavDropdown>
 
-            <NavDropdown title="ACTUA" id="basic-nav-dropdown">
+            <NavDropdown 
+            title="ACTUA" 
+            id="basic-nav-dropdown"
+            className="dropdown-color"
+            show={show4}
+            onMouseEnter={showDropdown4} 
+            onMouseLeave={hideDropdown4}
+            >
               <LinkContainer to="/participa">
               <NavDropdown.Item>Participa</NavDropdown.Item>
               </LinkContainer>
@@ -109,17 +170,18 @@ const NavbarComp = () => {
               <NavDropdown.Item>col·labora</NavDropdown.Item>
               </LinkContainer>
             </NavDropdown>
-            <LinkContainer to="/contacte">
+            <LinkContainer to="/contacte" className="dropdown-color">
             <Nav.Link>CONTACTE</Nav.Link>
             </LinkContainer>
             <Form className="d-flex">
               <FormControl
                 type="search"
-                placeholder="Search"
+                placeholder="Buscar"
                 className="mr-2"
+                id="search-form"
                 aria-label="Search"
               />
-              <Button variant="outline-success">Search</Button>
+              <Button className="search-btn"><i className="fas fa-search"></i></Button>
             </Form>
           </Nav>
         </Navbar.Collapse>

@@ -1,9 +1,9 @@
 import React, { useState } from "react";
-import SliderData from "./SliderData";
+// import SliderData from "./SliderData";
 import dataP from "../../request/sliderRequest";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faArrowRight, faArrowLeft } from "@fortawesome/free-solid-svg-icons";
-
+import './slider.css'
 
 
 
@@ -11,6 +11,7 @@ import { faArrowRight, faArrowLeft } from "@fortawesome/free-solid-svg-icons";
 /***/
 const Slider = ({ slides }) => {
     const [data, setData] = useState([])
+    
     dataP.then((valor)=>{
         setData(valor)
         console.log(data)
@@ -43,7 +44,7 @@ const Slider = ({ slides }) => {
         onClick={nextSlide}
       />
 
-      {data.length == 0? console.log("wait"): data.map((item, index) => {
+      {data.length === 0? console.log("wait"): data.map((item, index) => {
         return (
           <div
             className={index === current ? "slide active" : "slide"}
