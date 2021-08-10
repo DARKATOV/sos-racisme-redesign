@@ -25,7 +25,7 @@ const FakeData = [
 
 
 
-const Relats = () => {
+const RelatsSecHome = () => {
     return (
         <div className="relats-section">
             <h1>RELATS</h1>
@@ -48,4 +48,4 @@ const Relats = () => {
 }
  
 
-export default Relats;
+export default RelatsSecHome;

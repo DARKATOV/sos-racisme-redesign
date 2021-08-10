@@ -5,7 +5,7 @@ import { SliderData } from './homeComponents/SliderData'
 import CampanyesHome from './homeComponents/CampanyesHome';
 import QuiSomHome from './homeComponents/QuiSomHome';
 // import NewsSec from './homeComponents/NewsSec';
-// import Relats from './homeComponents/Relats';
+import RelatsSecHome from './homeComponents/RelatsSecHome';
 import DenunciaItem from './homeComponents/DenunciaItem';
 
 
@@ -16,7 +16,7 @@ const Home = () => {
         <QuiSomHome />
         <CampanyesHome />
         <DenunciaItem />
-        {/* <Relats /> */}
+        <RelatsSecHome />
         {/* <NewsSec /> */}
         </div>
     )
