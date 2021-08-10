@@ -24,6 +24,9 @@ import React, {useState} from "react";
 
 import contactRequest from "./request/contactRequest";
 import participaRequest  from "./request/participaRequest";
+import asociateRequest from "./request/asociateRequest";
+import colaboraRequest from "./request/colaboraRequest";
+import boletinRequest from "./request/boletinRequest";
 
 import {
   // BrowserRouter as Router,
@@ -44,9 +47,9 @@ function PopUp() {
     <div>
       <ContactModal className="contact-modal" open={isOpenContact} onClose={() => setIsOpenContact(false)} onSubmit={contactRequest} />
       <ParticipatesModal className="participate-modal" open={isOpenParticipates} onClose={() => setIsOpenParticipates(false)} onSubmit={participaRequest} />
-      <CollaborateModal className="collaborate-modal" open={isOpenCollaborate} onClose={() => setIsOpenCollaborate(false)} />
-      <AssociatModal className="associat-modal" open={isOpenAssociat} onClose={() => setIsOpenAssociat(false)} />
-      <ButlletiModal className="butlleti-modal" open={IsOpenButlleti} onClose={() => setIsOpenButlleti(false)} />
+      <CollaborateModal className="collaborate-modal" open={isOpenCollaborate} onClose={() => setIsOpenCollaborate(false)} onSubmit={colaboraRequest}/>
+      <AssociatModal className="associat-modal" open={isOpenAssociat} onClose={() => setIsOpenAssociat(false)} onSubmit={asociateRequest} />
+      <ButlletiModal className="butlleti-modal" open={IsOpenButlleti} onClose={() => setIsOpenButlleti(false)} onSubmit={boletinRequest} />
 
 
       <div className="pop-up-container">

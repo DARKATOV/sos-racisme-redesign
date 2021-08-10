@@ -1,8 +1,8 @@
 const pool = require("../dataBase/db");
 
 async function collaborateAdd (body) {
-    const textQuery = `insert into collaborators (handler_input, name_and_surname, person_id, city, email, phone_number) 
-    values ('${body.handlerInput}','${body.nameAndSurname}','${body.DNIorNIE}','${body.city}','${body.email}','${body.phoneNumber}')`;
+    const textQuery = `insert into collaborators (radio_input, name_and_surname, person_id, city, email, phone_number) 
+    values (${body.radioInput},'${body.nameAndSurname}','${body.DNIorNIE}','${body.city}','${body.email}','${body.phoneNumber}')`;
     const res = await pool.query(textQuery);
 };
 
@@ -23,7 +23,7 @@ async function participatesAdd (body) {
 
 async function boletinAdd(body){
   const textQuery = `insert into newsletter (name_and_surname, email, confirmation) values('${body.name}', '${body.email}', ${body.confirmation})`
-  const res = await pool.query(textQuery).catch(e => console.log(e));
+  const res = await pool.query(textQuery);
 }
 
 async function asociateAdd(body){

@@ -8,7 +8,7 @@ const initialState = {
     confirmation: ""
 };
 
-const ButlletiModal = ({open, children, onClose, onSubmit}) => {
+const ButlletiModal = ({open, children, onClose, onSubmit, }) => {
     const [butlletiData, setButlletiData] = useState(initialState);
 
     const handlerInput = (e) => {
@@ -21,7 +21,7 @@ const ButlletiModal = ({open, children, onClose, onSubmit}) => {
         e.preventDefault();
         setButlletiData(initialState);
         console.log(butlletiData);
-        // onSubmit(messageData);
+        onSubmit(butlletiData);
         alert("mensage enviado :d");
     }
 
@@ -60,7 +60,7 @@ const ButlletiModal = ({open, children, onClose, onSubmit}) => {
                     <input 
                             type="radio" 
                             id="confirmation" 
-                            name="radioInput" 
+                            name="confirmation" 
                             value={true}
                             onChange={handlerInput}/>
                         <button

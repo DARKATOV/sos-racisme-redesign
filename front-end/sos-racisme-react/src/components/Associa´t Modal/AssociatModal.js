@@ -12,7 +12,7 @@ const initialState = {
     IBAN: ""
 };
 
-const AssociatModal = ({open, children, onClose}) => {
+const AssociatModal = ({open, children, onClose, onSubmit}) => {
     const [associatData, setAssociatData] = useState(initialState);
 
     const handlerInput = (e) => {
@@ -25,7 +25,8 @@ const AssociatModal = ({open, children, onClose}) => {
     const handlerSubmit = (e) => {
         e.preventDefault();
         setAssociatData(initialState);
-        console.log(associatData);
+        onSubmit(associatData)
+        alert("data enviada c;");
     }
 
     if (!open) {
