@@ -4,8 +4,10 @@ background-color: rgb(190, 190, 190);
 padding-bottom: 40px;
 }
 .news-section-tittle {
+    text-align: center;
     padding: 40px 30px;
 }
+
 .news-container {
     display: flex;
     justify-content: space-between;

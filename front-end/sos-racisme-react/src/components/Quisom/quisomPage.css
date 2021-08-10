@@ -1,0 +1,48 @@
+/* .quisom-page-container {
+    width: 100%;
+    border: 1px solid red;
+} */
+
+.background-container {
+    background-image: url("http://www.sosracisme.org/wp-content/uploads/2019/03/IMG_20190323_183400-1024x768.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 400px;
+}
+
+.main-text {
+    text-align: center;
+    color: white;
+    background: rgb(0, 0, 0);
+    background: rgba(0, 0, 0, 0.63);
+    width: 100%;
+    height: 100%;
+    padding: 6rem 2rem;
+    
+}
+
+.paragraph-1{
+    text-align: center;
+    margin: auto;
+    padding: 40px 40px;
+    width: 80%;
+}
+.divider-line {
+    margin: auto;
+    background-color: #d8174b;
+    height: 5px;
+    width: 80%;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+h2 {
+    text-align: center;
+}
+
+.paragraph-2{
+    text-align: center;
+    margin: auto;
+    padding: 40px 40px;
+    width: 80%;
+}

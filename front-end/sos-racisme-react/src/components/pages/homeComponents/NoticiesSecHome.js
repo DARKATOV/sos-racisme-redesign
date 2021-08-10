@@ -1,5 +1,5 @@
 import React from 'react';
-import Hcard from './Hcard';
+// import Hcard from './Hcard';
 import './NoticiesHome.css'
 // front-end\sos-racisme-react\src\components\pages\homeComponents\NoticiesHome.css
 
