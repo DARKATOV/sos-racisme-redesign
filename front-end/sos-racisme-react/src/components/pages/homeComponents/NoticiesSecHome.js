@@ -43,7 +43,7 @@ const NoticiesSecHome = () => {
             <div className="news-container">
                 {FakeData.map((item, index) => {
                     return (
-                      <div className="card-component">
+                      <div key={index} className="card-component">
                         <div className="image-container">
                         <img className="card-image" src={item.imgUrl} alt="news-img"></img>
                         </div>

@@ -3,12 +3,14 @@
     border: 1px solid red;
 } */
 
+/*background and text section*/
 .background-container {
     background-image: url("http://www.sosracisme.org/wp-content/uploads/2019/03/IMG_20190323_183400-1024x768.jpg");
     background-size: cover;
     background-position: center;
     width: 100%;
     height: 400px;
+    margin-bottom: 40px;
 }
 
 .main-text {
@@ -21,13 +23,30 @@
     padding: 6rem 2rem;
     
 }
+/*slider and first text section- the slider is just an image for now*/
+.first-p-container {
+    /* background-color: #c78080; */
+    display: flex;
+    /* justify-content: space-between; */
+    margin: auto;
+    align-items: center;
+    width: 80%;
+    
+}
+
+.slider {
+    width: 45%;
+}
 
 .paragraph-1{
-    text-align: center;
+    text-align: left;
     margin: auto;
     padding: 40px 40px;
     width: 80%;
+    line-height: 2;
 }
+
+
 .divider-line {
     margin: auto;
     background-color: #d8174b;
@@ -36,13 +55,34 @@
     margin-top: 40px;
     margin-bottom: 40px;
 }
+
 h2 {
     text-align: center;
 }
 
-.paragraph-2{
-    text-align: center;
+.paragraph-container {
     margin: auto;
-    padding: 40px 40px;
+}
+.paragraph-2{
+    text-align:left;
+    margin: auto;
+    padding: 30px 40px 30px 40px;
     width: 80%;
+    color: #212529;
+    /* border: 1px solid red; */
+}
+
+.founders-container {
+    margin: auto;
+    width: 80%;
+    /* border: 1px solid red; */
+}
+.founder {
+    padding: 5px 30px 5px 30px;
+    background-color: rgb(228, 228, 228);
+    list-style: none;
+}
+
+.founder p, h6 {
+    margin: 2px 2px;
 }
