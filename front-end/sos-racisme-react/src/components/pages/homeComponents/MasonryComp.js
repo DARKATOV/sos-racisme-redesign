@@ -9,10 +9,10 @@ const MasonryComp = () => {
                 return (
                     <div className="m-card-content">
                         <img src={item.image} alt="masonry-img" className="masonry-img"></img>
-                        {/* <div className="text-content">
-                        <h4>{item.text}</h4>
+                        <div className="text-content">
+                        <h2>{item.text}</h2>
                         <button>{item.btn}</button>
-                        </div> */}
+                        </div>
                     </div>
                 )
             })}
