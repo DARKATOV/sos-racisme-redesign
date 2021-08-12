@@ -14,7 +14,7 @@ const Quisom = () => {
             </h2>
             </div>
             <div className="first-p-container">
-                <img src="http://www.sosracisme.org/wp-content/uploads/2020/08/Organigrama.png" alt="slider" className="slider"></img>
+                <img src="http://www.sosracisme.org/wp-content/uploads/2020/08/Organigrama.png" alt="slider" className="slider-quisom"></img>
             <p className="paragraph-1">
                 SOS Racisme Catalunya va néixer el 1989 de la implicació de la ciutadania 
                 en la lluita per la igualtat de drets i oportunitats de totes les persones que

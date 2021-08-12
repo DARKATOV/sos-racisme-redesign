@@ -24,25 +24,27 @@
     
 }
 /*slider and first text section- the slider is just an image for now*/
+
 .first-p-container {
     /* background-color: #c78080; */
     display: flex;
-    /* justify-content: space-between; */
+    flex-wrap: wrap;
     margin: auto;
     align-items: center;
     width: 80%;
+    /* border: 1px solid red; */
     
 }
 
-.slider {
-    width: 45%;
+.slider-quisom {
+    width: 500px;
 }
 
 .paragraph-1{
     text-align: left;
     margin: auto;
     padding: 40px 40px;
-    width: 80%;
+    width: 700px;
     line-height: 2;
 }
 
@@ -63,12 +65,13 @@ h2 {
 .paragraph-container {
     margin: auto;
 }
+
 .paragraph-2{
     text-align:left;
     margin: auto;
     padding: 30px 40px 30px 40px;
     width: 80%;
-    color: #212529;
+    /* color: #212529; */
     /* border: 1px solid red; */
 }
 
