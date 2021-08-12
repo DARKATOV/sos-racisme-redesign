@@ -8,12 +8,14 @@ import QuiSomHome from './homeComponents/QuiSomHome';
 
 import DenunciaItem from './homeComponents/DenunciaItem';
 import NoticiesSecHome from './homeComponents/NoticiesSecHome';
+import MasonryComp from './homeComponents/MasonryComp';
 
 
 const Home = () => {
     return (
         <div>
-        <Slider slides={SliderData}/>
+        {/* <Slider slides={SliderData}/> */} 
+        <MasonryComp />
         <QuiSomHome />
         <CampanyesHome />
         <DenunciaItem />
