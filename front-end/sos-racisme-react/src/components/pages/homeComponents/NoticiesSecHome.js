@@ -1,7 +1,7 @@
 import React from 'react';
-// import Hcard from './Hcard';
 import './NoticiesHome.css'
-// front-end\sos-racisme-react\src\components\pages\homeComponents\NoticiesHome.css
+
+
 
 const FakeData = [ 
     {
@@ -43,29 +43,25 @@ const NoticiesSecHome = () => {
             <div className="news-container">
                 {FakeData.map((item, index) => {
                     return (
+                      
                       <div key={index} className="card-component">
                         <div className="image-container">
                         <img className="card-image" src={item.imgUrl} alt="news-img"></img>
                         </div>
-                        
                         <h5 className="card-tittle">{item.tittle}</h5>
                         <p>{item.text}</p>
                         {/* <button className="news-botton">{item.button}</button> */}
-                        
-                        
-                      </div>
-                        // <Hcard
-                        // className=""
-                        // key={index}
-                        // imgUrl={item.imgUrl}
-                        // tittle={item.tittle}
-                        // text={item.text}
-                        
-                        // />
+                        </div>
+                      
                     )
                 })}
 
             </div>
+            {/* <div className="see-more-news">
+        <Link to="/">
+        <button className="more-camp-btn">Veure més noticies</button>
+        </Link>  
+      </div> */}
         </div>
     )
 }

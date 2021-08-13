@@ -3,10 +3,12 @@ margin-top: 0;
 background-color: rgb(190, 190, 190);
 padding-bottom: 40px;
 }
+
 .news-section-tittle {
     text-align: center;
     padding: 40px 30px;
 }
+
 
 .news-container {
     display: flex;
@@ -21,9 +23,14 @@ padding-bottom: 40px;
 .card-component {
     width: 300px;
     background-color: white;
-
+    
+    
 }
 
+.card-component:hover {
+    color: #d8174b;
+    box-shadow: 5px 5px #888888;
+}
 
 .image-container {
     width: 100%;

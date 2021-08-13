@@ -1,7 +1,6 @@
 import React from 'react';
-import Slider from './homeComponents/Slider'
-import { SliderData } from './homeComponents/SliderData'
-// import './homeComponents/home.css' //uncomment later when using the slider 
+// import Slider from './homeComponents/Slider'
+// import './homeComponents/home.css'
 import CampanyesHome from './homeComponents/CampanyesHome';
 import QuiSomHome from './homeComponents/QuiSomHome';
 
@@ -20,7 +19,7 @@ const Home = () => {
         <CampanyesHome />
         <DenunciaItem />
         <NoticiesSecHome />
-        {/* <NewsSec /> */}
+        
         </div>
     )
 }
