@@ -20,23 +20,6 @@ const FakeData = [
     text: "simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s"
 
   }
-  // {
-  //   imgUrl: "http://www.sosracisme.org/wp-content/uploads/2020/05/4-1-1024x576.png",
-  //   tittle: "Some cool tittle will go here",
-  //   text: "simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s"
-  // },
-  // {
-  //   imgUrl: "http://www.sosracisme.org/wp-content/uploads/2020/05/3-1-1024x576.png",
-  //   tittle: "Some cool tittle will go here",
-  //   text: "simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s"
-
-  // },
-  // {
-  //   imgUrl: "http://www.sosracisme.org/wp-content/uploads/2020/10/Destacats-Web-1024x576.png",
-  //   tittle: "Some cool tittle will go here",
-  //   text: "simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s"
-
-  // }
 
 ]
 

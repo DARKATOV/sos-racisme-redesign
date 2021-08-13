@@ -6,9 +6,6 @@ import { faArrowRight, faArrowLeft } from "@fortawesome/free-solid-svg-icons";
 import './slider.css'
 
 
-
-
-/***/
 const Slider = ({ slides }) => {
     const [data, setData] = useState([])
     
