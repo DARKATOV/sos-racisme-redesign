@@ -26,8 +26,6 @@ router.post("/contacte", (req,res) => {
     }
 });
 
-router.use(express.json());
-
 router.post("/said", (req,res) => {
     let data = req.body;
     if(formsCtr.denunciasAdd(data)){
@@ -45,6 +43,41 @@ router.post("/participates", (req,res) => {
         res.status(400).send("fail");
     }
 });
+
+router.post("/boletin", (request, response)=>{
+    let data = request.body;
+    if(formsCtr.boletinAdd(data)){
+        response.status(200).send("ok");
+    }else{
+        response.status(400).send("fail");
+    }
+});
+
+
+router.post("/asociate", (request, response)=>{
+    let data = request.body;
+    if(formsCtr.asociateAdd(data)){
+        response.status(200).send("ok");
+    }else{
+        response.status(400).send("fail");
+    }
+});
+
+// //boletin
+// name: "",
+// email: "",
+// confirmation: "true or false"
+
+//asociate
+// nameAndSurname: "",
+//     DNIorNIE: "",
+//     email: "",
+//     city: "",
+//     phoneNumber: "",
+//     radioInput: "double",
+//     bankName: "",
+//     IBAN: ""
+
 
 router.get('/homepage_slide/:amount', formsCtr.get_items);
 

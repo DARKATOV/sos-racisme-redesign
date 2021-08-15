@@ -16,7 +16,7 @@ const Noticies = () => {
         <>
         <h1>Noticies</h1>
         <article>
-            <img src={"./" + test.png} ></img>
+            <img src={"./" + data1[0].image} ></img>
             <h3></h3>
             <p>
             </p>

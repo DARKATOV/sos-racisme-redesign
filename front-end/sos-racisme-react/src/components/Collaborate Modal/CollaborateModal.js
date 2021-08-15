@@ -10,7 +10,7 @@ const initialState = {
     phoneNumber: ""
 };
 
-const CollaborateModal = ({open, children, onClose}) => {
+const CollaborateModal = ({open, children, onClose, onSubmit}) => {
     const [collaborateData, setCollaborateData] = useState(initialState);
 
     const handlerInput = (e) => {
@@ -23,7 +23,8 @@ const CollaborateModal = ({open, children, onClose}) => {
     const handlerSubmit = (e) => {
         e.preventDefault();
         setCollaborateData(initialState);
-        console.log(`${collaborateData.radioInput} ${collaborateData.nameAndSurname} ${collaborateData.DNIorNIE} ${collaborateData.email} ${collaborateData.phoneNumber}`);
+        onSubmit(collaborateData);
+        alert("gracias por colaborar :d");
     }
 
     if (!open) {

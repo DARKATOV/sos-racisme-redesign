@@ -268,3 +268,24 @@ create table if not exists take_part (
 	phone_number text not null,
 	commentary text
 );
+
+
+create table if not exists newsletter (
+	id serial primary key,
+	name_and_surname varchar not null,
+	email text not null,
+	confirmation bool not null
+);
+
+
+create table if not exists associate (
+	id serial primary key,
+	name_and_surname varchar not null,
+	person_id text not null,
+	email text not null,
+	city text not null,
+	phone_number text not null,
+	radio_input real not null,
+	bank_name text not null,
+	iban text not null
+);

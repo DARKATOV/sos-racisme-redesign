@@ -1,0 +1,94 @@
+.masonry-section {
+    display: flex;
+    width: 100vw;
+    justify-content: center;
+}
+
+.masonry-box {
+    width: 100vw;
+    display: grid;
+    position: relative;
+    grid-template-columns: repeat(auto-fill, minmax(50%, 1fr));
+    grid-template-rows: minmax(100px, 300px);
+    grid-auto-flow: dense;
+    
+}
+
+.masonry-box .m-card-content  {
+    position: relative;
+    text-align: center;
+    color: white;
+    /* margin: 2px; */   
+}
+
+.masonry-box .m-card-content:nth-child(1)  {
+    grid-column: span 1;
+    grid-row: span 2;
+    
+}
+
+.masonry-img {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+}
+
+.text-content {
+    position: absolute;
+    bottom: 0; 
+    background: rgb(0, 0, 0);
+    background: rgba(0, 0, 0, 0.63);
+    color: #f1f1f1; 
+    width: 100%;
+    height: 100%;
+    transition: .5s ease;
+    opacity: 0;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    /* top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); */
+    /* background: rgb(0, 0, 0);
+    background: rgba(0, 0, 0, 0.63); */
+    /* width: 100%; */
+    /* height: 100%; */
+    /* border: 1px solid red; */
+}
+
+.text-content button {
+    background-color: #d8174b;
+    border: none;
+    color: white;
+    padding: 5px 15px;
+    transition: 0.3s;
+    text-align: center;
+    text-decoration: none;
+}
+
+.text-content button:hover {
+    background-color: white;
+    color: black;
+}
+
+.m-card-content:hover .text-content {
+    opacity: 1;
+}
+
+
+
+@media (max-width: 991px) {
+    .masonry-box {
+        
+        grid-template-columns: repeat(auto-fill, minmax(100%, 1fr));
+        grid-template-rows: minmax(auto, auto);
+        grid-gap: 5px;
+    }
+    /* .masonry-box .m-card-content  {
+        
+        grid-template-columns: unset;
+        grid-template-rows: unset;
+
+    } */
+}
