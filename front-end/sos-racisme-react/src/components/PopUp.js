@@ -20,7 +20,8 @@ import CollaborateBtn from "./Collaborate Modal/CollaborateBtn";
 import CollaborateModal from "./Collaborate Modal/CollaborateModal";
 import React, {useState} from "react";
 
-
+import MenuPopup from "./Menu Responsive Pop up/Menu-popup";
+import MenuPopupBtn from "./Menu Responsive Pop up/Menu-popup-btn";
 
 import contactRequest from "./request/contactRequest";
 import participaRequest  from "./request/participaRequest";
@@ -37,7 +38,8 @@ function PopUp() {
   const [isOpenParticipates, setIsOpenParticipates] = useState(false);
   const [isOpenCollaborate, setIsOpenCollaborate] = useState(false);
   const [isOpenAssociat, setIsOpenAssociat] = useState(false);
-  const [IsOpenButlleti, setIsOpenButlleti] = useState(false); 
+  const [IsOpenButlleti, setIsOpenButlleti] = useState(false);
+  const [IsOpenMenuBtn, setIsOpenMenuBtn] = useState(false);  
 
   return (
 
@@ -47,22 +49,25 @@ function PopUp() {
       <CollaborateModal className="collaborate-modal" open={isOpenCollaborate} onClose={() => setIsOpenCollaborate(false)} />
       <AssociatModal className="associat-modal" open={isOpenAssociat} onClose={() => setIsOpenAssociat(false)} />
       <ButlletiModal className="butlleti-modal" open={IsOpenButlleti} onClose={() => setIsOpenButlleti(false)} />
-
+      <MenuPopup className="menu-modal" open={IsOpenMenuBtn} onClose={() => setIsOpenMenuBtn(false)}/>
 
       <div className="pop-up-container">
         <Link to ="/forms/contacte">
-        <ContactUsBtn open={() => setIsOpenContact(true)}/>
+        <ContactUsBtn open={() => setIsOpenContact(true)} className="pop-up-btn"/>
         </Link>
         <Link to ="/participa">
-        <ParticipatesBtn open={() => setIsOpenParticipates(true)}/>
+        <ParticipatesBtn open={() => setIsOpenParticipates(true)} className="pop-up-btn"/>
         </Link>
         <Link to ="/fes-un-donatiu">
-        <CollaborateBtn open={() => setIsOpenCollaborate(true)}/>
+        <CollaborateBtn open={() => setIsOpenCollaborate(true)} className="pop-up-btn"/>
         </Link>
         <Link to="/associat">
-        <AssociatBtn open={() => setIsOpenAssociat(true)}/>
+        {/* <AssociatBtn open={() => setIsOpenAssociat(true)} className="pop-up-btn"/> */}
         </Link>
-        <ButlletiBtn open={() => setIsOpenButlleti(true)} />
+        <Link to="/butlleti-electronic">
+        <ButlletiBtn open={() => setIsOpenButlleti(true)} className="pop-up-btn"/>
+        </Link>
+        <MenuPopupBtn open={() => setIsOpenMenuBtn(true)}>Menu</MenuPopupBtn>
       </div>
     </div>
   );
