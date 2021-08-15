@@ -4,7 +4,7 @@ const ContactUsBtn = ({open}) => {
     console.log(open);
     return (
         <div className="contactUs">
-            <button onClick={open}>Contact</button>
+            <button onClick={open}>Contacte</button>
         </div>
     )
 };

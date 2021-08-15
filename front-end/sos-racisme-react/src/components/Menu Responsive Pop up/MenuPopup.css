@@ -1,0 +1,52 @@
+@media (max-width: 640px) {
+.menu-modal-container {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+    padding: 5%;
+    z-index: 1000;
+    border-radius: 3%;
+    text-align: center;
+  }
+  .menu-buttons {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 70px;
+  }
+  .menu-buttons button {
+        background-color: #d8174b;
+        color: white;
+        margin-bottom: 15px;
+        border: none;
+        padding: 4px;
+        border-radius: 3px;
+        width: 90px;
+  }
+  .menu-buttons button:hover {
+    background-color: black;
+  }
+  .menu-buttons p {
+      text-align: center;
+      font-size: smaller;
+      margin-bottom: 6px;
+
+  }
+  #close-button-menu {
+    position: absolute;
+    top: 10%;
+    right: 10%;
+    background-color: white;
+    border: white;
+    padding: 1%;
+  }
+  #close-button-menu:hover {
+    background-color: #d8174b;
+    color: white;
+    padding: 1%;
+    border-radius: 5px;
+  }
+}
+  
