@@ -6,7 +6,7 @@ const Participa = () => {
             <div className="participa-bg-container"></div>
             <div className="participa-content">
                 <h1 className="participa-h1">Vols ser part de la lluita antiracista a SOS Racisme?</h1>
-                <p>
+                <p className="paragraph">
                     <strong>Volem desarticular aquest sistema racista.</strong> Per aconseguir-ho, necessitem el suport
                     de persones compromeses amb els drets i la dignitat humana. Tu també
                     pots col·laborar en la lluita. No ho dubtis, el teu petit donatiu de temps
@@ -26,7 +26,7 @@ const Participa = () => {
                     </div>
                     <div className="p-sec-activism">
                     <h2>Fes-te activista!</h2>
-                    <p>
+                    <p className="paragraph">
                     Ser activista de SOS Racisme significa actuar en primera persona i en col·lectiu en la 
                     construcció d’un món sense racisme i amb igualtat de drets.
                     La il·lusió i la implicació de totes les persones activistes que col·laboren amb SOS Racisme són
@@ -44,14 +44,14 @@ const Participa = () => {
             <div className="form-section">
             <div className="form-participates">form</div>
             <div className="form-side-content">
-                <h3>Si, vull ser activista!</h3>
-                <p>
+                <h2>Si, vull ser activista!</h2>
+                <p className="paragraph">
                  Gràcies pel teu interès! Un cop al mes fem reunions informatives
                  per conèixer millor qui som, què fem i com pots col·laborar. 
                  Deixa’ns les dades bàsiques i ens posarem en contacte amb tu per
                  participar en la pròxima sessió informativa:
                 </p>
-                <img className="" src="http://www.sosracisme.org/wp-content/uploads/2019/03/IMG_20190322_101647_743-1024x768.jpg" alt=""></img>
+                <img className="participates-form-img" src="http://www.sosracisme.org/wp-content/uploads/2019/03/IMG_20190322_101647_743-1024x768.jpg" alt=""></img>
             </div>
             </div>
 

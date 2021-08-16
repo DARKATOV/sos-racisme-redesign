@@ -13,6 +13,9 @@
     color: #d8174b;
 }
 
+.paragraph{
+    color: #212529;
+}
 .participa-content {
     margin: auto;
     width: 80%;
@@ -30,24 +33,33 @@
      /* border: 1px solid red; */
 }
 .p-sec-activism{
-    /* background-color: rgb(249, 250, 174); */
+    
     width: 48%;
     padding: 10px 20px 10px 20px;
 
 }
 
-.participa-content p, li {
-    color: rgb(23, 23, 23);
-
-}
 .form-section {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    margin-top: 60px;
     background-color: rgb(190, 190, 190);
     padding: 50px 50px;
+    
 }
 
 .form-participates {
-    width: 600px;
+    width: 45%;
     height: 650px;
     background-color: #d8174b;
     
+}
+
+.form-side-content {
+    width: 45%;
+     /* border: 1px solid red; */
+}
+.participates-form-img {
+    width: 100%;
 }

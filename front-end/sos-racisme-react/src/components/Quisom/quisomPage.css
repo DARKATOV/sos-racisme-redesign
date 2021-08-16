@@ -25,14 +25,11 @@
 /*slider and first text section- the slider is just an image for now*/
 
 .first-p-container {
-    /* background-color: #c78080; */
     display: flex;
     flex-wrap: wrap;
     margin: auto;
     align-items: center;
     width: 80%;
-    /* border: 1px solid red; */
-    
 }
 
 .slider-quisom {
@@ -57,8 +54,9 @@
     margin-bottom: 40px;
 }
 
-h2 {
+.qui-som-h2 {
     text-align: center;
+    color: #d8174b;
 }
 
 .paragraph-container {
@@ -70,21 +68,20 @@ h2 {
     margin: auto;
     padding: 30px 40px 30px 40px;
     width: 80%;
-    /* color: #212529; */
-    /* border: 1px solid red; */
 }
 
 .founders-container {
     margin: auto;
     width: 80%;
-    /* border: 1px solid red; */
 }
 .founder {
     padding: 5px 30px 5px 30px;
     background-color: rgb(228, 228, 228);
     list-style: none;
 }
-
+.founder-name {
+    color: #d8174b;
+}
 .founder p, h6 {
     margin: 2px 2px;
 }
