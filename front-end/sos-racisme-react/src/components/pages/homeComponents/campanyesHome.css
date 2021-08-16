@@ -19,14 +19,20 @@
 .images-content {
     position: relative;
     width: 350px;
-    /* border: 1px solid red; */
+    height: 240px;
+    margin-bottom: 5px;
+    background-color: rosybrown;
+    
 }
 
 .campanye-pic {
     position: relative;
     width: 100%;
-    display: block;
-    height: auto;
+    height: 100%;
+    object-fit: cover;
+    object-position: 0% 100%;
+    /* display: block; */
+    
     /* border: 1px solid red; */
 
 }
@@ -48,7 +54,6 @@
 
 .images-content:hover .text-overlay {
     opacity: 1;
-
 }
 
 /* .images-content:hover {
@@ -60,9 +65,6 @@
     display: flex;
     justify-content: center;
 }
-
-
-
 
 .more-information {
     

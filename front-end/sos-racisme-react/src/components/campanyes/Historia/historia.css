@@ -1,0 +1,19 @@
+.bg-cont-historia {
+    background-image: url("http://www.sosracisme.org/wp-content/uploads/2018/04/20180321_Rutaantiracista_p1_4-1024x576.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 400px;
+    margin-bottom: 40px;
+}
+
+
+.main-text-historia {
+    text-align: center;
+    color: white;
+    background: rgb(0, 0, 0);
+    background: rgba(0, 0, 0, 0.63);
+    width: 100%;
+    height: 100%;
+    padding: 6rem 2rem;
+}

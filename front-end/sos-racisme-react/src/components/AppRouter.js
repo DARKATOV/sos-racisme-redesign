@@ -62,8 +62,8 @@ const AppRouter = () => {
             <Route exact path="/que-es-sos-racism" component={Quisom}/>
             <Route exact path="/historic-de-campanyes" component={Quefem}/>
             <Route exact path="/informat/noticies" component={Noticies}/>
-            {/* <Route exact path="/participa" component={Participa}/> */}
-            {/* <Route exact path="/contacte" component={Contacte}/> */}
+            <Route exact path="/participa" component={Participa}/>
+            <Route exact path="/contacte" component={Contacte}/>
 
             <Route exact path="/que-es-sos-racism/historia" component={Historia}/>
             <Route exact path="/que-es-sos-racism/objectiu-visio-i-valors" component={Vision}/>

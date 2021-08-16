@@ -1,23 +1,25 @@
 import React from 'react';
-import Slider from './homeComponents/Slider'
-import { SliderData } from './homeComponents/SliderData'
-// import './homeComponents/home.css' //uncomment later when using the slider 
+// import Slider from './homeComponents/Slider'
+// import './homeComponents/home.css'
 import CampanyesHome from './homeComponents/CampanyesHome';
 import QuiSomHome from './homeComponents/QuiSomHome';
-// import NewsSec from './homeComponents/NewsSec';
-// import Relats from './homeComponents/Relats';
+
+
 import DenunciaItem from './homeComponents/DenunciaItem';
+import NoticiesSecHome from './homeComponents/NoticiesSecHome';
+import MasonryComp from './homeComponents/MasonryComp';
 
 
 const Home = () => {
     return (
         <div>
-        <Slider slides={SliderData}/>
+        {/* <Slider slides={SliderData}/> */} 
+        <MasonryComp />
         <QuiSomHome />
         <CampanyesHome />
         <DenunciaItem />
-        {/* <Relats /> */}
-        {/* <NewsSec /> */}
+        <NoticiesSecHome />
+        
         </div>
     )
 }
