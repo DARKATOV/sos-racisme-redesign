@@ -1,0 +1,41 @@
+
+body , html{
+    font-family: 'Lato', sans-serif;
+}
+
+.noticies > #newsLogo{
+    width: 5%;
+}
+.newsTitle{
+    padding-top: 2%;
+    padding-bottom: 0%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    font-size: 2.5rem;
+}
+.noticies{
+    padding-right: 5%;
+    padding-left: 5%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-content: space-between;
+    
+}
+
+.new > img , p {
+    width: 100%;
+}
+
+.new > h3{
+    text-align: center;
+}
+.new > p {
+    text-align: justify;
+    padding: 3%;
+}
+.new{
+    width: 30%;
+    
+}

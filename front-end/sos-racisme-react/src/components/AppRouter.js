@@ -46,6 +46,7 @@ import Associat from './Associat/Associat';
 import Collabora from './Collabora/Collabora';
 import SAID from './SAID/SAID';
 import AssociatBtn from './Associa´t Modal/AssociatBtn';
+import SearchBtn from './Search';
 
 
 
@@ -82,6 +83,7 @@ const AppRouter = () => {
             <Route exact path="/informat/publicacions/altres-publicacions" component={AltresPublicacions}/>
             <Route exact path="/multimedia" component={Multimedia}/>
             <Route exact path="/butlleti-electronic" component={Butlleti}/>
+            <Route exact path="/search/:keyWord" component={SearchBtn}/>
             {/* <Route exact path="/associat" component={Associat}/> */}
             {/* <Route exact path="/fes-un-donatiu" component={Collabora}/> */}
 

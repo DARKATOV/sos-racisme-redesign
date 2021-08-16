@@ -4,10 +4,12 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 import "./css/NavbarComp.css";
 import { LinkContainer } from "react-router-bootstrap"
 import logo from '../racisme-logo-EDIT-WHITE.png'
+import { Link, NavLink, useHistory } from 'react-router-dom';
 
 
 const NavbarComp = () => {
-  /*state to show the 1 dropdown menu on mouse hover*/ 
+  /*state to show the 1 dropdown menu on mouse hover*/
+  const history = useHistory()
   const [show, setShow] = useState(false);
   const showDropdown = (e)=>{
     setShow(!show);
@@ -173,7 +175,8 @@ const hideDropdown4 = e => {
             <LinkContainer to="/contacte" className="dropdown-color">
             <Nav.Link>CONTACTE</Nav.Link>
             </LinkContainer>
-            <Form className="d-flex">
+            <Form onSubmit={()=>{history.push(`/search/${document.querySelector('.mr-2').value}`)}} className="d-flex">
+              
               <FormControl
                 type="search"
                 placeholder="Buscar"
@@ -181,7 +184,9 @@ const hideDropdown4 = e => {
                 id="search-form"
                 aria-label="Search"
               />
-              <Button className="search-btn"><i className="fas fa-search"></i></Button>
+              <Button type="submit" className="search-btn">
+                  <i className="fas fa-search"></i>
+              </Button>
             </Form>
           </Nav>
         </Navbar.Collapse>
