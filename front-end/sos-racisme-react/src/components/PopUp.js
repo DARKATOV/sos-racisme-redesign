@@ -56,21 +56,19 @@ function PopUp() {
 
 
       <div className="pop-up-container">
-        <Link to ="/forms/contacte">
         <ContactUsBtn open={() => setIsOpenContact(true)} className="pop-up-btn"/>
-        </Link>
-        <Link to ="/participa">
+
         <ParticipatesBtn open={() => setIsOpenParticipates(true)} className="pop-up-btn"/>
-        </Link>
-        <Link to ="/fes-un-donatiu">
+
+
         <CollaborateBtn open={() => setIsOpenCollaborate(true)} className="pop-up-btn"/>
-        </Link>
-        <Link to="/associat">
+
+
         {/* <AssociatBtn open={() => setIsOpenAssociat(true)} className="pop-up-btn"/> */}
-        </Link>
-        <Link to="/butlleti-electronic">
+
+
         <ButlletiBtn open={() => setIsOpenButlleti(true)} className="pop-up-btn"/>
-        </Link>
+
         <MenuPopupBtn open={() => setIsOpenMenuBtn(true)}>Menu</MenuPopupBtn>
       </div>
     </div>

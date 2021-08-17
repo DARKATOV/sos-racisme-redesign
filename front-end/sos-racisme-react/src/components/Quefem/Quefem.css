@@ -1,3 +1,14 @@
+.historic-de-campanyes-tittle {
+    background-image: url("../../images/IMG_20190323_183400-1500x400.jpeg");
+    background-color: #cccccc;
+    background-size: cover;
+    top: 50%;
+    left: 50%;
+    text-align: center;
+    padding: 10%;
+    color: white;
+}
+
 .tittle-quefem {
     text-align: center;
     margin-top: 30px;
@@ -5,16 +16,16 @@
 }
 .images-quefem-container {
     display: flex;
-    justify-content: space-between;
+    justify-content: space-around;
     flex-wrap: wrap;
     align-items: center;
     margin: auto;
     width: 80%;
-    margin-bottom: 40px;
 }
 .images-quefem-content {
     position: relative;
     width: 350px;
+    margin: 15px;
 }
 .text-overlay-quefem {
     position: absolute; 
@@ -40,11 +51,74 @@
 .images-quefem-content:hover .text-overlay-quefem {
     opacity: 1;
 }
-.divider-line {
+
+.quefem-informacio-container {
+    background-color:rgb(190, 190, 190);
+}
+
+.tittle-quefem-informacio {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 40px;
+    padding-top: 3%;
+}
+.images-quefem-informacio-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    align-items: center;
     margin: auto;
-    background-color: #d8174b;
-    height: 5px;
-    width: 80%;
-    margin-top: 40px;
+    width: 100%;
+}
+.images-quefem-informacio-content {
+    position: relative;
+    width: 450px;
+    height: 450px;
+    text-align: left;
     margin-bottom: 100px;
+    border: rgba(0, 0, 0, 0.123) solid 1px;
+    border-radius: 5px;
+    background-color: white;
+    padding: 3%;
+}
+.text-quefem-informacio {
+    margin-top: 10%;
+    margin-bottom: 2%;
+}
+
+.quefem-informacio-pic {
+    position: relative;
+    width: 100%;
+    display: block;
+}
+
+.images-quefem-informacio-content:hover {
+    border: rgba(0, 0, 0, 0.123) 1px;
+    transition: 0.5s;
+    box-shadow: 2px 2px 10px #d8174b;
+}
+
+.images-quefem-informacio-content:hover h5 {
+    color: #d8174b;
+}
+.banner-SAID-container {
+    background-image: url("../../images/IMG_20190323_183400-1500x400.jpeg");
+    background-size: cover;
+    background-color: #cccccc;
+    text-align: center;
+    color: white;
+    margin-top: 5%;
+    margin-bottom: 0;
+}
+.banner-SAID-text {
+    padding:3%
+}
+
+.banner-SAID-text h1{
+    color: white;
+    text-decoration: none;
+}
+.banner-SAID-text h1:hover {
+    color: #d8174b;
+    text-decoration: none;
 }
