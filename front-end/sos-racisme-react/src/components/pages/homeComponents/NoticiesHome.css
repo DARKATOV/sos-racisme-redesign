@@ -9,22 +9,17 @@ padding-bottom: 40px;
     padding: 40px 30px;
 }
 
-
 .news-container {
     display: flex;
     justify-content: space-between;
     flex-wrap: wrap;
     width: 80%;
     margin: auto;
-    
-    /* border: 1px solid red; */
 }
 
 .card-component {
     width: 300px;
-    background-color: white;
-    
-    
+    background-color: white; 
 }
 
 .card-component:hover {
@@ -38,7 +33,6 @@ padding-bottom: 40px;
     overflow: hidden;
 }
 
-
 .card-image{
     width: 105%;
     height: auto;
@@ -51,7 +45,6 @@ padding-bottom: 40px;
 
 .card-component p {
     padding: 0px 10px 0px 10px;
-
 }
 
 .news-botton {
@@ -60,10 +53,7 @@ padding-bottom: 40px;
     border: none;
     color: white;
     padding: 5px 15px;
-    /* opacity: 0.6; */
     transition: 0.3s;
     text-align: center;
     text-decoration: none;
-    
-
 }

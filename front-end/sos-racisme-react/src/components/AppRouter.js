@@ -24,7 +24,7 @@ import {
 
 import NavbarComp from './NavbarComp';
 import Footer from './Footer'
-import Header from './Header';
+// import Header from './Header';
 import Historia from './campanyes/Historia/Historia';
 import Transparencia from './Transparencia/Transparencia';
 import PerfilRacial from './Identificacio policials/PerfilRacial';
@@ -52,7 +52,7 @@ import AssociatBtn from './Associa´t Modal/AssociatBtn';
 const AppRouter = () => {
     return (
         <Router>
-            <Header />
+            {/* <Header /> */}
             <NavbarComp />
             
             <Switch>
@@ -62,7 +62,7 @@ const AppRouter = () => {
             <Route exact path="/historic-de-campanyes" component={Quefem}/>
             <Route exact path="/informat/noticies" component={Noticies}/>
             <Route exact path="/participa" component={Participa}/>
-            <Route exact path="/contacte" component={Contacte}/>
+            {/* <Route exact path="/contacte" component={Contacte}/> */}
 
             <Route exact path="/que-es-sos-racism/historia" component={Historia}/>
             <Route exact path="/que-es-sos-racism/objectiu-visio-i-valors" component={Vision}/>

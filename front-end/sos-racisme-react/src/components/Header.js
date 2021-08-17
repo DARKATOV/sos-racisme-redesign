@@ -1,13 +1,9 @@
 import React from 'react';
 import './css/Header.css';
-// import SAID from './pages/SAID';
 // import Subscriute from './pages/Subscriute';
 import logo from '../racisme-logo-EDIT.png'
 
 import {
-  // BrowserRouter as Router,
-  // Switch,
-  // Route,
   Link
 } from "react-router-dom";
 
