@@ -1,7 +1,6 @@
 import React from 'react';
 import './Publicacions.css';
 import { useState } from 'react';
-import {useTransition, animated} from 'react-spring';
 import logo from '../../../images/newspaper.svg'
 const data1 = [
     {
@@ -100,11 +99,6 @@ const data1 = [
 const Publicacions = () => {
     let page = 1;
     let max = 10;
-    const [items, SetItems] = useState([]);
-    // const transition = useTransition(items, {
-
-    // })
-    
     return (
         <div className="publications">
         <div className="newsTitle">
