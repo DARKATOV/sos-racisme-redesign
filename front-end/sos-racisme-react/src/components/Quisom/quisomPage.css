@@ -80,7 +80,14 @@
 .founder-name {
     color: #d8174b;
 }
-.founder p, h6 {
-    margin: 2px 2px;
+.f-description {
+    padding: 0px 0px;
+    margin-bottom: 0px;
 }
+
+.f-email {
+    padding: 0px 0px;
+    margin-bottom: 0px;
+}
+
 
