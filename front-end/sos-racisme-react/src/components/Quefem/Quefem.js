@@ -1,5 +1,6 @@
 import React from 'react';
 import './Quefem.css';
+import { Link } from 'react-router-dom';
 
 const FakeData = [
     {
@@ -55,6 +56,10 @@ const FakeData = [
 
 const Quefem = () => {
     return (
+      <div>
+        <div className="historic-de-campanyes-tittle">
+          <h1>Això és el que hem fet</h1>
+        </div>
         <div>
             <h1 className="tittle-quefem">Històric de campanyes</h1>
                 <div className="images-quefem-container">
@@ -69,8 +74,31 @@ const Quefem = () => {
                     )
                 })}
                 </div>
-            <div className="divider-line"></div>
+                <div className="divider-line"></div>
+                <div className="banner-SAID-container">
+                  <div className="banner-SAID-text">
+                    <h2>Vols denunciar una agressió o discriminació racista?</h2>
+                    <Link to="forms/said">  
+                    <h1>Contacta amb el SAiD!</h1>
+                    </Link>
+                  </div>
+                </div>
         </div>
+        <div className="quefem-informacio-container">
+            <h1 className="tittle-quefem-informacio">Informació relacionada amb campanyes anteriors</h1>
+                <div className="images-quefem-informacio-container">
+                    {FakeData.map((item, index) => {
+                    return (
+                    <div key={index} className="images-quefem-informacio-content">
+                        <h5 className="image-quefem-informacio-tittle">{item.tittle}</h5>
+                        <img src={item.imgUrl} alt="imag" className="quefem-informacio-pic" ></img>
+                        <p className="text-quefem-informacio">{item.text}</p>
+                    </div>
+                    )
+                })}
+                </div>
+        </div>
+      </div>
     )
 }
 

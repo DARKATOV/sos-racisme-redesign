@@ -27,12 +27,12 @@ import Footer from './Footer'
 import Header from './Header';
 import Historia from './campanyes/Historia/Historia';
 import Transparencia from './Transparencia/Transparencia';
-import PerfilRacial from './campanyes/PerfilRacial/PerfilRacial';
+import PerfilRacial from './Identificacio policials/PerfilRacial';
 import Odi from './campanyes/Odi/Odi';
 import Aixoesracisme from './campanyes/Aixoesracisme/Aixoesracisme';
 import Formacio from './campanyes/Formacio/Formacio';
 import Agenda from './campanyes/Agenda/Agenda';
-import InfanciaMigrant from './campanyes/InfanciaMigrant/InfanciaMigrant';
+import InfanciaMigrant from './Infancia migrant/InfanciaMigrant';
 import Posicionaments from './informat/Posicionaments/Posicionaments';
 import Reflexions from './informat/Reflexions/Reflexions';
 import Publicacions from './informat/Publicacions/Publicacions';
@@ -89,10 +89,6 @@ const AppRouter = () => {
 
             </Switch>
             
-            <Route exact path="/forms/contacte" component={ContactUsBtn}/>
-            <Route exact path="/forms/participates" component={ParticipatesBtn}/>
-            <Route exact path="/fes-un-donatiu" component={CollaborateBtn}/>
-            <Route exact path="/associat" component={AssociatBtn}/>
             <PopUp />
             <Footer />
         </Router>
