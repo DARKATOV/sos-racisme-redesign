@@ -11,8 +11,9 @@ const Historia = () => {
              però l’objectiu inicial continua vigent i l’organització es manté fidel als seus principis.
             </h2>
             </div>
-
             <h1>Historia</h1>
+
+
         </div>
         
     )

@@ -28,7 +28,7 @@ const Quisom = () => {
             </div>
 
             <div className="divider-line"></div>
-            <h2>Com ens organitzem</h2>
+            <h2 className="qui-som-h2">Com ens organitzem</h2>
             <div className="paragraph-container">
             <p className="paragraph-2">
             El màxim òrgan de decisió és l’Assemblea de SOS Racisme, formada per tots els socis i sòcies. 
@@ -45,7 +45,7 @@ const Quisom = () => {
                     <div>
                         <ul className="founders-list">
                             <li className="founder">
-                            <h6>{founder.name}</h6>
+                            <h6 className="founder-name">{founder.name}</h6>
                             <p>{founder.text}</p>
                             <p><strong>{founder.email}</strong></p>
                             </li>

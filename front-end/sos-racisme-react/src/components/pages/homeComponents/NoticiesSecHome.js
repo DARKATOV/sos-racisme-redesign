@@ -57,11 +57,7 @@ const NoticiesSecHome = () => {
                 })}
 
             </div>
-            {/* <div className="see-more-news">
-        <Link to="/">
-        <button className="more-camp-btn">Veure més noticies</button>
-        </Link>  
-      </div> */}
+            
         </div>
     )
 }

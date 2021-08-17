@@ -24,15 +24,15 @@ import {
 
 import NavbarComp from './NavbarComp';
 import Footer from './Footer'
-import Header from './Header';
+// import Header from './Header';
 import Historia from './campanyes/Historia/Historia';
 import Transparencia from './Transparencia/Transparencia';
-import PerfilRacial from './campanyes/PerfilRacial/PerfilRacial';
+import PerfilRacial from './Identificacio policials/PerfilRacial';
 import Odi from './campanyes/Odi/Odi';
 import Aixoesracisme from './campanyes/Aixoesracisme/Aixoesracisme';
 import Formacio from './campanyes/Formacio/Formacio';
 import Agenda from './campanyes/Agenda/Agenda';
-import InfanciaMigrant from './campanyes/InfanciaMigrant/InfanciaMigrant';
+import InfanciaMigrant from './Infancia migrant/InfanciaMigrant';
 import Posicionaments from './informat/Posicionaments/Posicionaments';
 import Reflexions from './informat/Reflexions/Reflexions';
 import Publicacions from './informat/Publicacions/Publicacions';
@@ -53,7 +53,7 @@ import SearchBtn from './Search';
 const AppRouter = () => {
     return (
         <Router>
-            <Header />
+            {/* <Header /> */}
             <NavbarComp />
             
             <Switch>
@@ -63,7 +63,7 @@ const AppRouter = () => {
             <Route exact path="/historic-de-campanyes" component={Quefem}/>
             <Route exact path="/informat/noticies" component={Noticies}/>
             <Route exact path="/participa" component={Participa}/>
-            <Route exact path="/contacte" component={Contacte}/>
+            {/* <Route exact path="/contacte" component={Contacte}/> */}
 
             <Route exact path="/que-es-sos-racism/historia" component={Historia}/>
             <Route exact path="/que-es-sos-racism/objectiu-visio-i-valors" component={Vision}/>
@@ -91,10 +91,6 @@ const AppRouter = () => {
 
             </Switch>
             
-            <Route exact path="/forms/contacte" component={ContactUsBtn}/>
-            <Route exact path="/forms/participates" component={ParticipatesBtn}/>
-            <Route exact path="/fes-un-donatiu" component={CollaborateBtn}/>
-            <Route exact path="/associat" component={AssociatBtn}/>
             <PopUp />
             <Footer />
         </Router>
