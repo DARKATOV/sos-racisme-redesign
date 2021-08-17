@@ -4,11 +4,9 @@ const pool = require('../dataBase/db');
 const campaingsCtr = require('../controllers/campaigns');
 const { route } = require('./information');
 
-router.get('/', (request, response)=>{
-    response.send("working");
-});
-
-
+// router.get('/', (request, response)=>{
+//     response.send("working");
+// });
 
 router.get('/child_migration_articles', campaingsCtr.get_item);
 

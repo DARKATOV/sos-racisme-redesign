@@ -4,12 +4,8 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 import "./css/NavbarComp.css";
 import { LinkContainer } from "react-router-bootstrap"
 import logo from '../racisme-logo-EDIT-WHITE.png'
-<<<<<<< HEAD
 import { Link, NavLink, useHistory } from 'react-router-dom';
-
-=======
 import Header from './Header';
->>>>>>> e83a52229ae03eb258771644999fd15d9c4f2792
 
 const NavbarComp = () => {
   /*state to show the 1 dropdown menu on mouse hover*/

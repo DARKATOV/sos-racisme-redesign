@@ -1,0 +1,96 @@
+information
+the section information has 6 pages
+
+page news
+/información/news?id=_
+/información/news/:amount 
+[{id:1, fecha:'2021-07-30 20:52:24', image:'url/iamge.jpg', headline:'headline facha', paragraph:'texto guapo' },...N]
+
+page multimedia
+/información/multimedia?id=_
+/información/multimedia/:amount
+[{id:1, fecha:'2021-07-30 20:52:24', video:'url/video', headline:'headline facha', paragraph:'texto guapo' },...N]
+
+page publications > reports
+/información/info_reports?id=_
+/información/info_reports/:amount
+[{id:1, fecha:'2021-07-30 20:52:24', image:'url/iamge.jpg', headline:'headline facha', paragraph:'texto guapo' },...N]
+
+page publications > other publications
+/información/info_other_publications?id=_
+/información/info_other_publications/:amount
+[{id:1, fecha:'2021-07-30 20:52:24', image:'url/iamge.jpg', headline:'headline facha', paragraph:'texto guapo' },...N]
+
+page publications > memories
+/información/info_memories?id=_
+/información/info_memories/:amount
+[{id:1, fecha:'2021-07-30 20:52:24', image:'url/iamge.jpg', headline:'headline facha', paragraph:'texto guapo' },...N]
+
+/información/info_real_stories?id=_
+/información/info_real_stories/:amount
+[{id:1, fecha:'2021-07-30 20:52:24', image:'url/iamge.jpg', headline:'headline facha', paragraph:'texto guapo' },...N]
+
+
+/información/info
+this will bring 3 from all that start with /info_
+
+
+campaigns
+the section campaigns has 6 pages
+
+page child_migration
+/campaigns/child_migration_articles?id=_
+/campaigns/child_migration_articles/:amount
+[{id:1, fecha:'2021-07-30 20:52:24', image:'url/iamge.jpg', headline:'headline facha', paragraph:'texto guapo' },...N]
+
+/campaigns/child_migration_news?id=_
+/campaigns/child_migration_news/:amount
+[{id:1, fecha:'2021-07-30 20:52:24', image:'url/iamge.jpg', headline:'headline facha', paragraph:'texto guapo' },...N]
+
+
+page racial_profiling
+/campaigns/racial_profiling_news?id=_
+/campaigns/racial_profiling_news/:amount
+[{id:1, fecha:'2021-07-30 20:52:24', image:'url/iamge.jpg', headline:'headline facha', paragraph:'texto guapo' },...N]
+
+/campaigns/racial_profiling_stories?id=_
+/campaigns/racial_profiling_stories/:amount
+[{id:1, fecha:'2021-07-30 20:52:24', video:'url/video', headline:'headline facha', paragraph:'texto guapo' },...N]
+
+
+page racial_hatred
+/campaigns/racial_hatred_news?id=_
+/campaigns/racial_hatred_news/:amount
+[{id:1, fecha:'2021-07-30 20:52:24', image:'url/iamge.jpg', headline:'headline facha', paragraph:'texto guapo' },...N]
+
+/campaigns/racial_hatred_stories?id=_
+/campaigns/racial_hatred_stories/:amount
+[{id:1, fecha:'2021-07-30 20:52:24', video:'url/video', headline:'headline facha', paragraph:'texto guapo' },...N]
+
+
+page #this is racism
+/campaigns/this_is_racism_actions?id=_
+/campaigns/this_is_racism_actions/:amount
+[{id:1, fecha:'2021-07-30 20:52:24', image:'url/image.jpg', headline:'headline facha', paragraph:'texto guapo' },...N]
+
+/campaigns/this_is_racism_reflexions?id=_
+/campaigns/this_is_racism_reflexions/:amount
+[{id:1, fecha:'2021-07-30 20:52:24', image:'url/iamge.jpg', headline:'headline facha', paragraph:'texto guapo' },...N]
+
+/campaigns/this_is_racism_videos?id=_
+/campaigns/this_is_racism_videos/:amount
+[{id:1, fecha:'2021-07-30 20:52:24', video:'url/video', headline:'headline facha', paragraph:'texto guapo' },...N]
+
+page formation
+/campaigns/training_courses?id=_
+/campaigns/training_courses/:amount
+[{id:1, fecha:'2021-07-30 20:52:24', pdf:'url/pdf.pdf', headline:'headline facha', information:'texto guapo' },...N]
+
+page schedule
+/campaigns/schedule_activities?id=_
+/campaigns/schedule_activities/:amount
+[{id:1, fecha:'2021-07-30 20:52:24', image:'url/image.jpg', headline:'headline facha', paragraph:'texto guapo', schedule_for: '2020-12-30' },...N]
+
+/search
+
+/search/keyword
