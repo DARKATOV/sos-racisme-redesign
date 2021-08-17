@@ -1,0 +1,53 @@
+.participa-bg-container {
+    background-image: url("http://www.sosracisme.org/wp-content/uploads/2021/02/Cap%C3%A7alera-web-1500x400-2.png");
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 350px;
+    margin-bottom: 40px;
+}
+
+.participa-h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #d8174b;
+}
+
+.participa-content {
+    margin: auto;
+    width: 80%;
+    /* border: 1px solid red; */
+}
+
+.participa-content h2 {
+    color: #d8174b;
+}
+
+.second-sec {
+    margin-top: 60px;
+    display: flex;
+    justify-content: space-between;
+     /* border: 1px solid red; */
+}
+.p-sec-activism{
+    /* background-color: rgb(249, 250, 174); */
+    width: 48%;
+    padding: 10px 20px 10px 20px;
+
+}
+
+.participa-content p, li {
+    color: rgb(23, 23, 23);
+
+}
+.form-section {
+    background-color: rgb(190, 190, 190);
+    padding: 50px 50px;
+}
+
+.form-participates {
+    width: 600px;
+    height: 650px;
+    background-color: #d8174b;
+    
+}

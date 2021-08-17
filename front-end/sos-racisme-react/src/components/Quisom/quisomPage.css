@@ -1,7 +1,6 @@
-/* .quisom-page-container {
-    width: 100%;
-    border: 1px solid red;
-} */
+.quisom-page-container p {
+   color: rgb(23, 23, 23);
+}
 
 /*background and text section*/
 .background-container {
