@@ -10,21 +10,18 @@
     position: relative;
     grid-template-columns: repeat(auto-fill, minmax(50%, 1fr));
     grid-template-rows: minmax(100px, 300px);
-    grid-auto-flow: dense;
-    
+    grid-auto-flow: dense; 
 }
 
 .masonry-box .m-card-content  {
     position: relative;
     text-align: center;
-    color: white;
-    /* margin: 2px; */   
+    color: white; 
 }
 
 .masonry-box .m-card-content:nth-child(1)  {
     grid-column: span 1;
     grid-row: span 2;
-    
 }
 
 .masonry-img {
@@ -70,7 +67,6 @@
 }
 
 
-
 @media (max-width: 991px) {
     .masonry-box {
         
@@ -78,5 +74,9 @@
         grid-template-rows: minmax(auto, auto);
         grid-gap: 5px;
     }
+    .text-content h2 {
+        font-size: 18px;
+    }
+
     
 }

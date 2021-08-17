@@ -24,7 +24,7 @@ import {
 
 import NavbarComp from './NavbarComp';
 import Footer from './Footer'
-import Header from './Header';
+// import Header from './Header';
 import Historia from './campanyes/Historia/Historia';
 import Transparencia from './Transparencia/Transparencia';
 import PerfilRacial from './Identificacio policials/PerfilRacial';
@@ -52,7 +52,7 @@ import AssociatBtn from './Associa´t Modal/AssociatBtn';
 const AppRouter = () => {
     return (
         <Router>
-            <Header />
+            {/* <Header /> */}
             <NavbarComp />
             
             <Switch>

@@ -6,13 +6,11 @@
 
 .tittle {
     text-align: center;
-    /* margin-top: 60px; */
     margin-bottom: 30px;
 }
 .qui-som-home-sec p {
     text-align: center;
 }
-
 
 .divider-line {
     margin: auto;
@@ -26,7 +24,6 @@
 .read-more-container {
     margin: auto;
     width: 100px;
-    /* border: 1px solid red; */
 }
 
 .react-r-link {
@@ -37,5 +34,4 @@
 }
 .react-r-link:hover {
     color: #000000;
-    
 }

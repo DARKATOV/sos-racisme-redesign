@@ -1,8 +1,8 @@
 export const SliderData = [
     {
         image: 'http://www.sosracisme.org/wp-content/uploads/2016/05/Raquel_Rappini-4-1500x400.jpg',
-        text: "Una societat racista no és democràtica",
-        btn: "FORMAT"
+        text: "Per les institucions, el racisme és invisible",
+        btn: "DENUNCIA"
     },
     {
         image: 'http://www.sosracisme.org/wp-content/uploads/2021/02/Cap%C3%A7alera-web-1500x400-2.png',

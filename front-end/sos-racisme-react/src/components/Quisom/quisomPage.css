@@ -43,8 +43,6 @@
     width: 700px;
     line-height: 2;
 }
-
-
 .divider-line {
     margin: auto;
     background-color: #d8174b;
@@ -85,3 +83,4 @@
 .founder p, h6 {
     margin: 2px 2px;
 }
+

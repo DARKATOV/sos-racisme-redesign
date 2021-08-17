@@ -12,8 +12,6 @@
     margin: auto;
     width: 80%;
     margin-bottom: 40px;
-    /* border: 1px solid red; */
-    /* margin-bottom: 2rem; */
 }
 
 .images-content {
@@ -21,8 +19,7 @@
     width: 350px;
     height: 240px;
     margin-bottom: 5px;
-    background-color: rosybrown;
-    
+    background-color: rosybrown; 
 }
 
 .campanye-pic {
@@ -31,10 +28,6 @@
     height: 100%;
     object-fit: cover;
     object-position: 0% 100%;
-    /* display: block; */
-    
-    /* border: 1px solid red; */
-
 }
 
 .text-overlay {
@@ -56,18 +49,12 @@
     opacity: 1;
 }
 
-/* .images-content:hover {
-    
-    opacity: 0.6;
-} */
-
 .more-info-btn {
     display: flex;
     justify-content: center;
 }
 
 .more-information {
-    
     background-color: #d8174b;
     border: none;
     color: white;
@@ -76,13 +63,11 @@
     transition: 0.3s;
     text-align: center;
     text-decoration: none;
-    /* font-size: 16px; */
     margin-bottom: 40px;
 }
 .more-information:hover {
     background-color: black;
 }
-
 
 .divider-line {
     margin: auto;
