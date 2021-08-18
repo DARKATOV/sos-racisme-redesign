@@ -3,33 +3,6 @@ import "./InfanciaMigrant.css";
 import { Link } from 'react-router-dom';
 import dinamicRequest  from "../request/dinamicRequest";
 
-// const FakeData = [
-//     {
-//         imgUrl: "http://www.sosracisme.org/wp-content/uploads/2020/05/4-1-1024x576.png",
-//         tittle: "Campanyes: #AixòésRacisme",
-//         text: "simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s",
-//         link: "http://www.sosracisme.org/campanyes/aixoesracisme"
-//       },
-//       {
-//         imgUrl: "http://www.sosracisme.org/wp-content/uploads/2020/05/3-1-1024x576.png",
-//         tittle: "Campanyes: Delictes i discurs d’odi racista",
-//         text: "simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s",
-//         link: "http://www.sosracisme.org/campanyes/odi-i-discriminacio"
-//       },
-//       {
-//         imgUrl: "http://www.sosracisme.org/wp-content/uploads/2020/05/2-2-1024x576.png",
-//         tittle: "Campanyes: Identificacions policials per perfil racial",
-//         text: "simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s",
-//         link: "http://www.sosracisme.org/campanyes/identificacions-per-perfil-etnic"
-//       }, 
-//       {
-//           imgUrl: "http://www.sosracisme.org/wp-content/uploads/2020/05/4-1-1024x576.png",
-//           tittle: "Campanyes: #AixòésRacisme",
-//           text: "simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s",
-//           link: "http://www.sosracisme.org/campanyes/aixoesracisme"
-//         }
-// ]
-
 
 const InfanciaMigrant = () => {
     const url = "/information/news/4"
@@ -65,7 +38,7 @@ const InfanciaMigrant = () => {
             <div className="btn-container">
                 <a href="http://sosracisme.org/infanciamigrant/" target="_blank">
                 <button className="webdoc-btn">
-                    Vès al webdoc
+                <i class="fas fa-film"></i> Vès al webdoc
                 </button>
                 </a>
             </div>

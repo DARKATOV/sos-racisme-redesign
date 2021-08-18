@@ -90,7 +90,7 @@ const Quefem = () => {
                     {FakeData.map((item, index) => {
                     return (
                     <div key={index} className="images-quefem-informacio-content">
-                        <h5 className="image-quefem-informacio-tittle">{item.tittle}</h5>
+                        <h5>{item.tittle}</h5>
                         <img src={item.imgUrl} alt="imag" className="quefem-informacio-pic" ></img>
                         <p className="text-quefem-informacio">{item.text}</p>
                     </div>

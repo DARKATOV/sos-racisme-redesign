@@ -23,3 +23,99 @@
     font-size: 1.3em;
     font-weight: lighter;
 }
+
+.noticies-campañas-container {
+    display: flex;
+    flex-direction: row;
+}
+
+
+/* NOTICIES */
+
+.tittle-perfil-racial-noticies {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 40px;
+    padding-top: 3%;
+}
+.images-perfil-racial-noticies-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-left: 10%;
+    width: 70%;
+}
+.images-perfil-racial-noticies {
+    position: relative;
+    width: 400px;
+    height: 400px;
+    text-align: left;
+    margin-bottom: 100px;
+    border: rgba(0, 0, 0, 0.123) solid 1px;
+    border-radius: 5px;
+    background-color: white;
+    padding: 3%;
+}
+.text-perfil-racial-noticies {
+    margin-top: 5%;
+    margin-bottom: 2%;
+}
+
+.perfil-racial-noticies-pic {
+    position: relative;
+    width: 100%;
+    display: block;
+}
+
+.images-perfil-racial-noticies:hover {
+    border: rgba(0, 0, 0, 0.123) 1px;
+    transition: 0.5s;
+    box-shadow: 2px 2px 10px #d8174b;
+}
+
+.images-perfil-racial-noticies:hover h5 {
+    color: #d8174b;
+}
+
+/* CAMPAÑAS */
+.campañas-container {
+    margin-top: 5%;
+    width: 50%;
+    margin-right: 5%;
+}
+
+/*  VIDEOS  */
+.perfil-racial-video-container h1 {
+    text-align: center;
+}
+.perfil-racial-video-card {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    align-items: center;
+    margin: auto;
+    width: 100%;
+    align-items:flex-start;
+    padding: 100px;
+}
+.perfil-racial-video-content {
+    width: 400px;
+    background-color: white;
+}
+.perfil-racial-video-content iframe {
+    width: 400px;
+    height: 300px;
+}
+/* CAMPAÑA BOTTOM */
+.campaña-bottom-container h1{
+    text-align: center; 
+}
+.campaña-bottom-container img {
+    position: relative;
+    left: 28%;
+}
+.campaña-bottom-container p {
+    padding-left: 15%;
+    padding-right: 15%;
+}

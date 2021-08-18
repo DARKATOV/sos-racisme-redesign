@@ -12,7 +12,7 @@ const Quisom = () => {
             Treballem per eradicar la discriminació racista en totes les seves manifestacions i tots els àmbits de la societat, 
             atenent a les persones, canviant consciències i incidint políticament.
             </h2>
-            </div>
+        </div>
             <div className="first-p-container">
                 <img src="http://www.sosracisme.org/wp-content/uploads/2020/08/Organigrama.png" alt="slider" className="slider-quisom"></img>
             <p className="paragraph-1">
@@ -46,8 +46,8 @@ const Quisom = () => {
                         <ul className="founders-list">
                             <li className="founder">
                             <h6 className="founder-name">{founder.name}</h6>
-                            <p>{founder.text}</p>
-                            <p><strong>{founder.email}</strong></p>
+                            <p className="f-description">{founder.text}</p>
+                            <p className="f-email"><strong>{founder.email}</strong></p>
                             </li>
                         </ul>
                     </div>
