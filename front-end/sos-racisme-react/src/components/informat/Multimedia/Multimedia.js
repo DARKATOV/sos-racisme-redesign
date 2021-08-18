@@ -2,6 +2,7 @@ import React from 'react';
 import './Multimedia.css';
 import { useState } from 'react';
 import {useTransition, animated} from 'react-spring';
+
 const data1 = [
     {
         date: "may 25th 2020",
