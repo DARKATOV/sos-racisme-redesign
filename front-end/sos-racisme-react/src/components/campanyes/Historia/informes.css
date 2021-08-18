@@ -1,0 +1,17 @@
+informes-map1{
+    width: 100%;
+}
+.informes-map2 {
+    position: relative; 
+    padding-bottom: 150%;
+    padding-top: 0; 
+    height: 0;
+}
+.informes-map{
+    width:800px;
+    height:1600px;
+    position: absolute; 
+    top: 0; left: 150px; 
+    width: 70%; 
+    height: 70%; 
+}
