@@ -1,6 +1,7 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import './Quefem.css';
 import { Link } from 'react-router-dom';
+import dinamicRequest  from "../request/dinamicRequest";
 
 const FakeData = [
     {
@@ -55,6 +56,13 @@ const FakeData = [
 ];
 
 const Quefem = () => {
+  const url = "/information/news/6";
+  useEffect(() => {
+    dinamicRequest(url)
+    .then(info => setData(info))
+}, []);
+  const [data, setData] = useState(null);
+
     return (
       <div>
         <div className="historic-de-campanyes-tittle">
@@ -92,7 +100,7 @@ const Quefem = () => {
                     <div key={index} className="images-quefem-informacio-content">
                         <h5>{item.tittle}</h5>
                         <img src={item.imgUrl} alt="imag" className="quefem-informacio-pic" ></img>
-                        <p className="text-quefem-informacio">{item.text}</p>
+                        <p className="text-quefem-informacio">{`${item.text.substring(0, 95)}...`}</p>
                     </div>
                     )
                 })}

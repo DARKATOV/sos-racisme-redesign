@@ -26,7 +26,7 @@ router.get('/racial_profiling_stories/:amount', campaingsCtr.get_items);
 
 router.get('/racial_hatred_news', campaingsCtr.get_item);
 
-router.get('racial_hatred_news/:amount', campaingsCtr.get_items);
+router.get('/racial_hatred_news/:amount', campaingsCtr.get_items);
 
 router.get('/racial_hatred_stories', campaingsCtr.get_item);
 

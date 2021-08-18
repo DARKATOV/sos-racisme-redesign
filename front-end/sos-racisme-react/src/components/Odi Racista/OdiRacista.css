@@ -1,0 +1,141 @@
+.odi-racista-tittle-container {
+    background-color: black;
+}
+.odi-racista-tittle-container h1 {
+    color: #d8174b;
+    text-align: center;
+    font-size: 3em;
+    font-weight: lighter;
+    padding: 2%;
+}
+.odi-racista-tittle-container p {
+    color: white;
+    font-size: 1.3em;
+    font-weight: lighter;
+    padding-left: 4%;
+    padding-right: 4%;
+}
+.odi-racista-tittle-container ol {
+    padding-left: 10%;
+    padding-bottom: 3%;
+}
+.odi-racista-tittle-container ol li {
+    color: white;
+    font-size: 1.3em;
+    font-weight: lighter;
+}
+
+
+.odi-racista-noticies-materials-container {
+    display: flex;
+    flex-direction: row;
+    align-content: stretch;
+}
+@media screen and (max-width: 635px) {
+    .odi-racista-noticies-materials-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .materials-container {
+        width: 100%;
+    }
+    .odi-racista-video-content iframe {
+        width: 350px;
+        height: 300px;
+    }
+}
+
+.tittle-odi-racista-noticies {
+    text-align: center;
+    margin-top: 0;
+    padding-top: 3%;
+    padding-bottom: 3%;
+}
+.images-odi-racista-noticies-container {
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-left: 10%;
+    width: 70%;
+    align-content: stretch;
+}
+.images-odi-racista-noticies {
+    position: relative;
+    width: 400px;
+    height: auto;
+    text-align: left;
+    margin-bottom: 100px;
+    border: rgba(0, 0, 0, 0.123) solid 1px;
+    border-radius: 5px;
+    background-color: white;
+    padding: 3%;
+}
+.text-odi-racista-noticies {
+    margin-top: 5%;
+    margin-bottom: 2%;
+}
+.odi-racista-noticies-pic {
+    position: relative;
+    width: 100%;
+    display: block;
+    height: 200px;
+    object-fit:cover;
+    object-position:50% 50%;
+}
+.images-odi-racista-noticies:hover {
+    border: rgba(0, 0, 0, 0.123) 1px;
+    transition: 0.5s;
+    box-shadow: 2px 2px 10px #d8174b;
+}
+.images-odi-racista-noticies:hover h5{
+    color: #d8174b;
+}
+
+
+.materials-container {
+    margin-top: 5%;
+    width: 25%;
+    margin-right: 5%;
+}
+.materials-container h2 {
+    text-align: center;
+}
+
+
+.odi-raciasta-video-container h1 {
+    text-align: center;
+}
+.odi-racista-video-card {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    align-items: center;
+    width: 90%;
+    align-items:flex-start;
+    padding: 100px;
+}
+.ori-racista-video-content {
+    width: 400px;
+    background-color: white;
+}
+.odi-racista-video-content iframe {
+    width: 450px;
+    height: 300px;
+}
+
+.arxiu-container {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+.arxiu-container img {
+    width: 50%;
+}
+.arxiu-container p {
+    width: 50%;
+    margin-bottom: 4%;
+}
