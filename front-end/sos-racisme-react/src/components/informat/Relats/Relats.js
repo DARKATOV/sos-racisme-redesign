@@ -27,7 +27,7 @@ const Relats = () => {
             <article className="publications-card">
                 <header className="publications-card-header">
                     <p>{i.fecha.substring(0,10)}</p>
-                    <h2>{i.headline}</h2>
+                    <h2>{i.headline.substring(0,45)}...</h2>
                     <p>{`${i.paragraph.substring(0, 95)}...`}</p>
                 </header>
                 <div className="publications-card-link">
@@ -49,7 +49,7 @@ const Relats = () => {
             <article className="publications-spreaded-card">
                 <header className="publications-card-header">
                     <p>{i.fecha.substring(0,10)}</p>
-                    <h2>{i.headline}</h2>
+                    <h2>{i.headline.substring(0,45)}...</h2>
                     <p>{`${i.paragraph.substring(0, 95)}...`}</p>
                 </header>
                 <div className="publications-card-link">

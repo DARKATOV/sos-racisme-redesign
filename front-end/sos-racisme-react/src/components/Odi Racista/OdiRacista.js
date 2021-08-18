@@ -66,7 +66,7 @@ const OdiRacista = () => {
                             {dataMultimedia == null ? <h1>Cargando...</h1> : <div className="odi-racista-video-card">{dataMultimedia.map((item, index) => {
                                 return (
                                     <div key={index} className="odi-racista-video-content">
-                                        <iframe src={item.image}className="odi-racista-video"></iframe>
+                                        <iframe title="un video c;" src={item.image}className="odi-racista-video"></iframe>
                                         <h5>{item.headline}</h5>
                                         <p>{item.paragraph}</p>
                                     </div>

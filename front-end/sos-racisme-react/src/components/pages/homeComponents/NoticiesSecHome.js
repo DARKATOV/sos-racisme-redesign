@@ -24,13 +24,13 @@ const FakeData = [
       button: "Read more"
 
     },
-    {
-      imgUrl: "http://www.sosracisme.org/wp-content/uploads/2020/04/justicia-1024x575.jpg",
-      tittle: "El fin de la multa por irregularidad migratoria",
-      text: "Article d’opinió per Karlos Castilla, membre del Consell de SOS Racisme, publicat a eldiario.es  el 4 de juny del 2021. En días pasados se dio a conocer una sentencia del […]",
-      button: "Read more"
+    // {
+    //   imgUrl: "http://www.sosracisme.org/wp-content/uploads/2020/04/justicia-1024x575.jpg",
+    //   tittle: "El fin de la multa por irregularidad migratoria",
+    //   text: "Article d’opinió per Karlos Castilla, membre del Consell de SOS Racisme, publicat a eldiario.es  el 4 de juny del 2021. En días pasados se dio a conocer una sentencia del […]",
+    //   button: "Read more"
 
-    }
+    // }
     
   ]
 

@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import dinamicRequest  from "../../request/dinamicRequest";
 import {useTransition, animated} from 'react-spring';
+<<<<<<< HEAD
 
 const data1 = [
     {
@@ -28,6 +29,8 @@ const data1 = [
         paragrph: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
     }
 ]
+=======
+>>>>>>> 6df6a813ffa31e1184a875f3ed1e2f6103c62785
 
 
 const Multimedia = () => {
@@ -55,7 +58,7 @@ const Multimedia = () => {
             <article className="publications-card">
                 <header className="publications-card-header">
                     <p>{i.fecha.substring(0,10)}</p>
-                    <h2>{i.headline}</h2>
+                    <h2>{i.headline.substring(0,45)}...</h2>
                     <p>{`${i.paragraph.substring(0, 95)}...`}</p>
                 </header>
                 <div className="publications-card-link">
@@ -77,7 +80,7 @@ const Multimedia = () => {
             <article className="publications-spreaded-card">
                 <header className="publications-card-header">
                     <p>{i.fecha.substring(0,10)}</p>
-                    <h2>{i.headline}</h2>
+                    <h2>{i.headline.substring(0,45)}...</h2>
                     <p>{`${i.paragraph.substring(0, 95)}...`}</p>
                 </header>
                 <div className="publications-card-link">
