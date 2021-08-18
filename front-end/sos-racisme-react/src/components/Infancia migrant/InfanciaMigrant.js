@@ -60,7 +60,7 @@ const InfanciaMigrant = () => {
                         {/* <a className="infancia-migrant-link" href={item.link}> */}
                         <img src={item.image} alt="image" className="infancia-migrant-img"></img>
                         <h5>{item.headline}</h5>
-                        <p>{item.paragraph}</p>
+                        <p>{`${item.paragraph.substring(0, 95)}...`}</p>
                         {/* </a> */}
                     </div>
                     )

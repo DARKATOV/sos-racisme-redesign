@@ -89,7 +89,11 @@
     
 }
 .infancia-migrant-content img {
-    width: 297px;
+    width: 100%;
+    height: 200px;
+    display: block;
+    object-fit: cover;
+    object-position:60% 40%;
 }
 .infancia-migrant-content h5, p{
     padding: 2%;

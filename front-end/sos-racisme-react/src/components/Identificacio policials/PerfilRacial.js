@@ -28,9 +28,10 @@ import dinamicRequest  from "../request/dinamicRequest";
 //       }
 // ];
 
+
 const PerfilRacial = () => {
     const url = "/information/news/6";
-    const urlMultimedia = "/information/multimedia/6"
+    const urlMultimedia = "/information/multimedia/6";
     const [data, setData] = useState(null);
     const [dataMultimedia, setDataMultimedia] = useState(null);
 
@@ -57,7 +58,7 @@ const PerfilRacial = () => {
                 </div>
             </div>
             <div className="noticies-campañas-container">
-                <div className="noticies-perfil-racial-container">
+                <div>
                     <h1 className="tittle-perfil-racial-noticies">Notícies</h1>
                     {data == null ? <h1>Cargando...</h1> :
                     <div className="images-perfil-racial-noticies-container">
@@ -66,10 +67,10 @@ const PerfilRacial = () => {
                                 <div key={index} className="images-perfil-racial-noticies">
                                     <h5>{item.headline}</h5>
                                     <img src={item.image} alt="imag" className="perfil-racial-noticies-pic" ></img>
-                                    <p className="text-perfil-racial-noticies">{item.paragraph}</p>
+                                    <p className="text-perfil-racial-noticies">{`${item.paragraph.substring(0, 95)}...`}</p>
                                 </div>
                             )
-                        })};
+                        })}
                     </div>}
                 </div>
                 <div className="campañas-container">
