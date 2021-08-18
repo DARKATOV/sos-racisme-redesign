@@ -8,6 +8,7 @@
     z-index: 1000;
     border-radius: 3%;
     text-align: center;
+    
   }
   .modal-form {
     display: flex;
@@ -42,6 +43,7 @@
     bottom: 0;
     background-color: rgba(0, 0, 0, 0.513);
     z-index: 1000;
+    
   }
   #close-button {
     position: absolute;

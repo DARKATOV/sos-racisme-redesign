@@ -123,12 +123,12 @@ const hideDropdown4 = e => {
               <LinkContainer to="/informat/noticies">
               <NavDropdown.Item>Notícies</NavDropdown.Item>
               </LinkContainer>
-              <LinkContainer to="/informat/posicionaments">
+              {/* <LinkContainer to="/informat/posicionaments">
               <NavDropdown.Item>Posicionaments</NavDropdown.Item>
               </LinkContainer>
               <LinkContainer to="/informat/reflexions">
               <NavDropdown.Item>Reflexions</NavDropdown.Item>
-              </LinkContainer>
+              </LinkContainer> */}
               <NavDropdown.Divider />
               <LinkContainer to="/informat/publicacions">
               <NavDropdown.Item>Publicacions:</NavDropdown.Item>

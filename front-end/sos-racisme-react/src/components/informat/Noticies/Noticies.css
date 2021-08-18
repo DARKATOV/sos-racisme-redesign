@@ -1,5 +1,4 @@
-
-body , html{
+/* body , html{
     font-family: 'Lato', sans-serif;
 }
 
@@ -14,7 +13,7 @@ body , html{
     flex-direction: column;
     font-size: 2.5rem;
 }
-.noticies{
+.publications{
     padding-right: 5%;
     padding-left: 5%;
     display: flex;
@@ -39,3 +38,140 @@ body , html{
     width: 30%;
     
 }
+#newsLogo{
+    width: 100px;
+    box-shadow: -0.5rem  0.5rem  rgba(37, 35, 35, 0.5);
+    border-radius: 25%;
+}
+
+
+.publications{
+    padding: 0;
+    margin: 0;
+    background-color: #ffffff;
+    color: white;
+}
+.newsTitle{
+    color: rgb(23, 23, 23);
+}
+.publications-card{
+    display: flex;
+    position:relative;
+    flex-direction: column;
+    height: 350px;
+    width: 400px;
+    min-width: 250px;
+    padding: 1.5rem;
+    border-radius: 16px;
+    /* background: #1d141d; */
+    background: #171717;
+    box-shadow: 0rem 0.5rem 1rem #000;
+
+    transition: .2s;
+}
+
+.publications-card-list{
+    display: flex;
+    padding: 3rem;
+    overflow-x: scroll;
+    justify-content: space-between;
+}
+
+.publications-card-list::-webkit-scrollbar{
+    width: 10px;
+    height: 10px;
+}
+
+.publications-card-list::-webkit-scrollbar-thumb{
+    background: #201c29;
+    border-radius: 10px;
+    box-shadow: inset 2px 2px 2px hsla(0, 0%, 100%, .25), inset -2px -2px 2px rgba(0, 0, 0, .25);
+}
+
+.publications-card::-webkit-scrollbar-track{
+    background: linear-gradient(90deg, #201c29, 201c29, 1px, 17141d 0, #17141d);
+}
+.publications-card:hover{
+    transform: translateY(-1rem);
+}
+.publications-card:hover~.publications-card{
+    transform: translateX(130px);
+}
+.publications-card:not(:first-child){
+    margin-left: -130px;
+}
+.publications-card-link{
+    position: relative;
+    display: flex;
+    grid-template-columns: 75px 1fr;
+    align-items: center;
+    margin: -1rem 0 0;
+}
+.publications-link-image img{
+    width: 100px;
+    height: 100px;
+    border-radius: 0%;
+    filter: grayscale(0%);
+    display: block;
+    overflow: hidden;
+    margin: 16px 10px;
+}
+
+.publications-half-circle{
+    position: absolute;
+    bottom: -1rem;
+    left: 0;
+    width: 120px;
+    height: 108px;
+    fill: none;
+    stroke: #e52e71;
+    stroke-width: 8;
+    stroke-linecap: round;
+    pointer-events: none;
+}
+.publications-more-info{
+    font-style: normal;
+    font-weight: 700;
+    color: #7a7a8c;
+}
+.publications-card-header h2:hover{
+    background: linear-gradient(90deg, #991b1b, #f82875);
+    text-shadow: none;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.publications-spreaded-card{
+    color: #000;
+    margin: 1.25%;
+    display: flex;
+    position:relative;
+    flex-direction: column;
+    height: 350px;
+    width: 400px;
+    min-width: 250px;
+    padding: 1.5rem;
+    border-radius: 16px;
+    /* background: #171717; */
+    /* background: #1d141d; */
+    background: #ffffff;
+    box-shadow: 0rem 0.5rem 1rem #000;
+
+    transition: .2s;
+}
+.publications-spreaded-cards{
+    padding: 2.5%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    background: #171717;
+}
+.publications-spreaded-card:hover{
+    transform: translateY(-1rem);
+}
+.publications-next-before-page{
+    background: #171717;
+    display: flex;
+    justify-content: center;
+} */

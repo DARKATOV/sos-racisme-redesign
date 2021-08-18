@@ -24,7 +24,8 @@ const Reflexions = () => {
                     {y: 100, delay:600},
 
                 ]);
-            }}>{items.length? 'un-mount': 'mount' }</button>
+            }}>
+            {items.length? 'un-mount': 'mount' }</button>
             <div className="refe_container">
                 {transition((style, item)=>
                 item ? <animated.div style={style} className="refe_item" /> : ''

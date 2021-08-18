@@ -1,5 +1,7 @@
 import React from 'react';
 import logo from '../../../images/newspaper.svg'
+import { useState, useEffect } from 'react';
+import dinamicRequest  from "../../request/dinamicRequest";
 const data1 = [
     {
         image: "test.png",
@@ -68,8 +70,17 @@ const data1 = [
     } 
 ]
 const Posicionaments = () => {
+    const url = "/information/news/16"
+    const [data, setData] = useState(null);
+ 
+    useEffect(() => {
+        dinamicRequest(url)
+        .then(info => setData(info))
+    }, []);
+
     let page = 1;
     let max = 10;
+    console.log(data)
     return (
         <div className="publications">
         <div className="newsTitle">
@@ -77,18 +88,19 @@ const Posicionaments = () => {
             <h1><strong>NOTICIES</strong></h1>
         </div>
         <div className="divider-line"/>
-        <section className="publications-card-list">
-            {data1.slice(0, 6).map((i)=>
+        {data? <>
+            <section className="publications-card-list">
+            {data.slice(0, 5).map((i)=>
             <article className="publications-card">
                 <header className="publications-card-header">
-                    <p>{i.date}</p>
+                    <p>{i.fecha.substring(0,10)}</p>
                     <h2>{i.headline}</h2>
-                    <p>{`${i.paragrph.substring(0, 95)}...`}</p>
+                    <p>{`${i.paragraph.substring(0, 95)}...`}</p>
                 </header>
                 <div className="publications-card-link">
-                    <a href="#" className="publications-link-image" >
-                    <img alt="a publication" src={`../${i.image}`}></img>
-                    </a>
+                    <div className="publications-link-image" >
+                    <img alt="a publication" src={`${i.image}`}></img>
+                    </div>
                     
                     <div>
                         <div className="publications-more-info">Do you want to see more?</div>
@@ -99,18 +111,18 @@ const Posicionaments = () => {
             )}
         </section>
         <section className="publications-spreaded-cards">
-            {data1.slice(6, data1.length).map((i)=>
+            {data.slice(5, data.length).map((i)=>
             <>
             <article className="publications-spreaded-card">
                 <header className="publications-card-header">
-                    <p>{i.date}</p>
+                    <p>{i.fecha.substring(0,10)}</p>
                     <h2>{i.headline}</h2>
-                    <p>{`${i.paragrph.substring(0, 95)}...`}</p>
+                    <p>{`${i.paragraph.substring(0, 95)}...`}</p>
                 </header>
                 <div className="publications-card-link">
-                    <a href="#" className="publications-link-image" >
-                    <img alt="a publication" src={`../${i.image}`}></img>
-                    </a>
+                    <div href="#" className="publications-link-image" >
+                    <img alt="a publication" src={`${i.image}`}></img>
+                    </div>
                     
                     <div>
                         <div className="publications-more-info">Do you want to see more?</div>
@@ -121,6 +133,8 @@ const Posicionaments = () => {
             </>
         )}
         </section>
+        </>:<h2>cargando...</h2>}
+        
         <div className="publications-next-before-page">
         {page === 2? '': <button onClick={(()=>{
             document.querySelector(".publications-spreaded-cards").scrollIntoView();
@@ -128,7 +142,8 @@ const Posicionaments = () => {
         {page === max? '':<button onClick={()=>{
             document.querySelector(".publications-spreaded-cards").scrollIntoView();
         }}>next</button> }
-        </div>  
+        </div>
+        
         </div>
     )
 }

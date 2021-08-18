@@ -1,5 +1,6 @@
 import React, {useState, useEffect} from "react";
 import ReactDom from "react-dom";
+import {useTransition, animated} from 'react-spring';
 
 
 const initialState = {
@@ -10,6 +11,11 @@ const initialState = {
 
 const ButlletiModal = ({open, children, onClose, onSubmit, }) => {
     const [butlletiData, setButlletiData] = useState(initialState);
+    const transition = useTransition(open,{
+        from:{x:-1000, y:1000, opacity:5, transition:20},
+        enter:{x:0, y:0, opacity:1},
+        leave:{x:0, y:0, opacity:0 },
+    });
 
     const handlerInput = (e) => {
         setButlletiData({
@@ -28,8 +34,9 @@ const ButlletiModal = ({open, children, onClose, onSubmit, }) => {
     if (!open) {
         return null;
     };
-    return ReactDom.createPortal(
-        <div className="overlay-styles">
+    return ReactDom.createPortal(<>
+        {transition((style, item)=>
+            item?<animated.div style={style} className="overlay-styles">
             <div className="butlleti-modal">
                 <h4>Subscriu-te al butlletí <br/> SOS Activa’t</h4>
                 <form 
@@ -71,7 +78,8 @@ const ButlletiModal = ({open, children, onClose, onSubmit, }) => {
             <button id="close-button" onClick={onClose}>X</button>
             {children}
             </div>
-        </div> ,
+        </animated.div>:'')}
+         </>,
         document.getElementById("portal")
 
     );

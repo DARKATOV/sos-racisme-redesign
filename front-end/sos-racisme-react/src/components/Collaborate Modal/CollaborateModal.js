@@ -1,5 +1,6 @@
 import React, {useState} from "react";
 import ReactDom from "react-dom";
+import {useTransition, animated} from 'react-spring';
 
 const initialState = {
     radioInput: "",
@@ -12,6 +13,11 @@ const initialState = {
 
 const CollaborateModal = ({open, children, onClose, onSubmit}) => {
     const [collaborateData, setCollaborateData] = useState(initialState);
+    const transition = useTransition(open,{
+        from:{x:-1000, y:1000, opacity:5, transition:20},
+        enter:{x:0, y:0, opacity:1},
+        leave:{x:0, y:0, opacity:0 },
+    });
 
     const handlerInput = (e) => {
         setCollaborateData({
@@ -30,8 +36,9 @@ const CollaborateModal = ({open, children, onClose, onSubmit}) => {
     if (!open) {
         return null;
     };
-    return ReactDom.createPortal(
-        <div className="overlay-styles">
+    return ReactDom.createPortal(<>
+    {transition((style, item)=>
+        item?<animated.div style={style} className="overlay-styles">
             <div className="collaborate-modal">
 
                 <h1>Fes el teu donatiu fàcilment per internet</h1>
@@ -141,7 +148,7 @@ const CollaborateModal = ({open, children, onClose, onSubmit}) => {
             <button id="close-button" onClick={onClose}>X</button>
             {children}
             </div>
-        </div> ,
+        </animated.div>:'')}</> ,
         document.getElementById("portal")
     );
 };

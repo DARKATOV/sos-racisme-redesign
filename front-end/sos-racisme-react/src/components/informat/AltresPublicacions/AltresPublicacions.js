@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import dinamicRequest  from "../../request/dinamicRequest";
 
 const AltresPublicacions = () => {
-    const url = "/information/news/4"
+    const url = "/information/news/16"
     const [data, setData] = useState(null);
  
     useEffect(() => {
@@ -10,11 +10,72 @@ const AltresPublicacions = () => {
         .then(info => setData(info))
     }, []);
 
-  console.log(data)
+    let page = 1;
+    let max = 10;
+    console.log(data)
     return (
-        <div>
-        {data == null ? <h1>Cargando...</h1> : <h1>{data[1].image}</h1>}
-        <h1>Altres Publicacions</h1>
+        <div className="publications">
+        <div className="newsTitle">
+            {/* <img id="newsLogo" alt="newspaper" src={logo}/> */}
+            <h1><strong>ALTERS PUBLICACIONS</strong></h1>
+        </div>
+        <div className="divider-line"/>
+        {data? <>
+            <section className="publications-card-list">
+            {data.slice(0, 5).map((i)=>
+            <article className="publications-card">
+                <header className="publications-card-header">
+                    <p>{i.fecha.substring(0,10)}</p>
+                    <h2>{i.headline}</h2>
+                    <p>{`${i.paragraph.substring(0, 95)}...`}</p>
+                </header>
+                <div className="publications-card-link">
+                    <div className="publications-link-image" >
+                    <img alt="a publication" src={`${i.image}`}></img>
+                    </div>
+                    
+                    <div>
+                        <div className="publications-more-info">Do you want to see more?</div>
+                        click here
+                    </div>
+                </div>
+            </article>
+            )}
+        </section>
+        <section className="publications-spreaded-cards">
+            {data.slice(5, data.length).map((i)=>
+            <>
+            <article className="publications-spreaded-card">
+                <header className="publications-card-header">
+                    <p>{i.fecha.substring(0,10)}</p>
+                    <h2>{i.headline}</h2>
+                    <p>{`${i.paragraph.substring(0, 95)}...`}</p>
+                </header>
+                <div className="publications-card-link">
+                    <div href="#" className="publications-link-image" >
+                    <img alt="a publication" src={`${i.image}`}></img>
+                    </div>
+                    
+                    <div>
+                        <div className="publications-more-info">Do you want to see more?</div>
+                        click here
+                    </div>
+                </div>
+            </article>
+            </>
+        )}
+        </section>
+        </>:<h2>cargando...</h2>}
+        
+        <div className="publications-next-before-page">
+        {page === 2? '': <button onClick={(()=>{
+            document.querySelector(".publications-spreaded-cards").scrollIntoView();
+        })}>before</button>}
+        {page === max? '':<button onClick={()=>{
+            document.querySelector(".publications-spreaded-cards").scrollIntoView();
+        }}>next</button> }
+        </div>
+        
         </div>
     )
 }

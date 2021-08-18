@@ -1,51 +1,76 @@
 import React from 'react';
- import { useParams } from 'react-router';
- import { useState } from 'react';
+import { useParams } from 'react-router';
+// import './Publicacions.css';
+import { useState, useEffect } from 'react';
+// import logo from '../../../images/newspaper.svg'
+import dinamicRequest  from "./request/dinamicRequest";
 
-const Search = async ()=>{
-    // const {keyWord} =useParams();
-    // const response = await fetch(`http://localhost:4000/search/${keyWord}`);
-    //     const dataP = await response.json();
-    // // const dataP = async ()=>{
-    // //     return dataPromise;
-    // //   }
-    // const [data1, setData] = useState([])
+const Search = () => {
     
-    // dataP.then((valor)=>{
-    //     setData(valor)
-    //     console.log(data1)
-    // })
-    // return(
-    //     <>
-    //     <section className="publications-spreaded-cards">
-    //         {data1.length > 0? <>{data1.slice(6, data1.length).map((i)=>
-    //         <>
-    //         <article className="publications-spreaded-card">
-    //             <header className="publications-card-header">
-    //                 <p>{i.date}</p>
-    //                 <h2>{i.headline}</h2>
-    //                 <p>{`${i.paragrph.substring(0, 95)}...`}</p>
-    //             </header>
-    //             <div className="publications-card-link">
-    //                 <a href="#" className="publications-link-image" >
-    //                 <img alt="a publication" src={`../${i.image}`}></img>
-    //                 </a>
+    const {keyWord} =useParams();
+    const [url, setUrl] = useState('')
+    const [data, setData] = useState(null);
+ 
+    useEffect(() => {
+        setUrl(`/search/${keyWord}`)
+        dinamicRequest(url)
+        .then(info => setData(info))
+    }, [url, keyWord]);
+
+    let page = 1;
+    let max = 10;
+    console.log(data)
+    return (
+        <div className="publications">
+        <div className="newsTitle">
+            {/* <img id="newsLogo" alt="newspaper" src={logo}/> */}
+            {/* <h1><strong>NOTICIES</strong></h1> */}
+        </div>
+        <div className="divider-line"/>
+        {data? <>
+        <section className="publications-spreaded-cards">
+            {data.map((i)=>
+            i.map((j)=>
+                <>
+            <article  className="publications-spreaded-card">
+                <header className="publications-card-header">
+                    <p>{j.fecha.substring(0, 10)}</p>
+                    <h2>{j.headline.substring(0, 90)}...</h2>
+                    <p>{`${j.paragraph.substring(0, 90)}...`}</p>
+                </header>
+                <div className="publications-card-link">
+                    <a href="#" className="publications-link-image" >
+                        {j.image? <img alt="a publication" src={`${j.image}`}></img> : <iframe title="video" src={j.video}> </iframe> }
                     
-    //                 <div>
-    //                     <div className="publications-more-info">Do you want to see more?</div>
-    //                     click here
-    //                 </div>
-    //             </div>
-    //         </article>
-    //         </>
-    //     )} </> : <h2>no information found</h2>}
-            
-    //     </section>
-    //     </>
-    // )
-    return(
-        <h1>Search</h1>
+                    </a>
+                    
+                    <div>
+                        <div className="publications-more-info">Do you want to see more?</div>
+                        click here
+                    </div>
+                </div>
+            </article>
+            </>
+            )
+        )}
+        </section>
+        </>:<h2>cargando...</h2>}
+        
+        <div className="publications-next-before-page">
+        {page === 2? '': <button onClick={(()=>{
+            document.querySelector(".publications-spreaded-cards").scrollIntoView();
+        })}>before</button>}
+        {page === max? '':<button onClick={()=>{
+            document.querySelector(".publications-spreaded-cards").scrollIntoView();
+        }}>next</button> }
+        </div>
+        
+        </div>
     )
 }
 
+
+
 export default Search;
+
+

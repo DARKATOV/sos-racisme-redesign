@@ -1,111 +1,21 @@
-import React, { useState } from 'react';
-import './Noticies.css';
+import React from 'react';
+// import './Publicacions.css';
 import logo from '../../../images/newspaper.svg'
-const data1 = [
-    {
-        image: "test.png",
-        headline: "testing",
-        paragrph: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-    },
-    {
-        image: "test.png",
-        headline: "testing",
-        paragrph: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-    },
-    {
-        image: "test.png",
-        headline: "testing",
-        paragrph: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-    },
-    {
-        image: "test.png",
-        headline: "testing",
-        paragrph: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-    },
-    {
-        image: "test.png",
-        headline: "testing",
-        paragrph: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-    },
-    {
-        image: "test.png",
-        headline: "testing",
-        paragrph: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-    },
-    {
-        image: "test.png",
-        headline: "testing",
-        paragrph: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-    },
-    {
-        image: "test.png",
-        headline: "testing",
-        paragrph: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-    },
-    {
-        image: "test.png",
-        headline: "testing",
-        paragrph: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-    },
-    {
-        image: "test.png",
-        headline: "testing",
-        paragrph: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-    },
-    {
-        image: "test.png",
-        headline: "testing",
-        paragrph: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-    },
-    {
-        image: "test.png",
-        headline: "testing",
-        paragrph: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-    },
-    {
-        image: "test.png",
-        headline: "testing",
-        paragrph: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-    },
-    {
-        image: "test.png",
-        headline: "testing",
-        paragrph: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-    },
-    {
-        image: "test.png",
-        headline: "testing",
-        paragrph: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-    },
-    {
-        image: "test.png",
-        headline: "testing",
-        paragrph: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-    },
-    {
-        image: "test.png",
-        headline: "testing",
-        paragrph: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-    },
-    {
-        image: "test.png",
-        headline: "testing",
-        paragrph: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-    },
-    {
-        image: "test.png",
-        headline: "testing",
-        paragrph: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-    }
-]
+import { useState, useEffect } from 'react';
+import dinamicRequest  from "../../request/dinamicRequest";
 
 const Noticies = () => {
-    // const [data, setData]=useState([]);
-    // fetch(`http://localhost:4000/information/news/10`)
-    // .then(response => response.json())
-    // .then(info => setData(info))
+    const url = "/information/news/16"
+    const [data, setData] = useState(null);
+ 
+    useEffect(() => {
+        dinamicRequest(url)
+        .then(info => setData(info))
+    }, []);
+
     let page = 1;
     let max = 10;
+    console.log(data)
     return (
         <div className="publications">
         <div className="newsTitle">
@@ -113,18 +23,19 @@ const Noticies = () => {
             <h1><strong>NOTICIES</strong></h1>
         </div>
         <div className="divider-line"/>
-        <section className="publications-card-list">
-            {data1.slice(0, 6).map((i)=>
+        {data? <>
+            <section className="publications-card-list">
+            {data.slice(0, 5).map((i)=>
             <article className="publications-card">
                 <header className="publications-card-header">
-                    <p>{i.date}</p>
+                    <p>{i.fecha.substring(0,10)}</p>
                     <h2>{i.headline}</h2>
-                    <p>{`${i.paragrph.substring(0, 95)}...`}</p>
+                    <p>{`${i.paragraph.substring(0, 95)}...`}</p>
                 </header>
                 <div className="publications-card-link">
-                    <a href="#" className="publications-link-image" >
-                    <img alt="a publication" src={`../${i.image}`}></img>
-                    </a>
+                    <div className="publications-link-image" >
+                    <img alt="a publication" src={`${i.image}`}></img>
+                    </div>
                     
                     <div>
                         <div className="publications-more-info">Do you want to see more?</div>
@@ -135,18 +46,18 @@ const Noticies = () => {
             )}
         </section>
         <section className="publications-spreaded-cards">
-            {data1.slice(6, data1.length).map((i)=>
+            {data.slice(5, data.length).map((i)=>
             <>
             <article className="publications-spreaded-card">
                 <header className="publications-card-header">
-                    <p>{i.date}</p>
+                    <p>{i.fecha.substring(0,10)}</p>
                     <h2>{i.headline}</h2>
-                    <p>{`${i.paragrph.substring(0, 95)}...`}</p>
+                    <p>{`${i.paragraph.substring(0, 95)}...`}</p>
                 </header>
                 <div className="publications-card-link">
-                    <a href="#" className="publications-link-image" >
-                    <img alt="a publication" src={`../${i.image}`}></img>
-                    </a>
+                    <div href="#" className="publications-link-image" >
+                    <img alt="a publication" src={`${i.image}`}></img>
+                    </div>
                     
                     <div>
                         <div className="publications-more-info">Do you want to see more?</div>
@@ -157,6 +68,8 @@ const Noticies = () => {
             </>
         )}
         </section>
+        </>:<h2>cargando...</h2>}
+        
         <div className="publications-next-before-page">
         {page === 2? '': <button onClick={(()=>{
             document.querySelector(".publications-spreaded-cards").scrollIntoView();
@@ -164,7 +77,8 @@ const Noticies = () => {
         {page === max? '':<button onClick={()=>{
             document.querySelector(".publications-spreaded-cards").scrollIntoView();
         }}>next</button> }
-        </div>  
+        </div>
+        
         </div>
     )
 }
