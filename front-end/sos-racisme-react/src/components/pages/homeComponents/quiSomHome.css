@@ -6,10 +6,13 @@
 
 .tittle {
     text-align: center;
-    margin-bottom: 30px;
+    margin-bottom: 10px;
 }
 .qui-som-home-sec p {
     text-align: center;
+    margin-top: 0px;
+    font-size: 1.1rem;
+    color: rgb(23, 23, 23);
 }
 
 .divider-line {

@@ -56,6 +56,7 @@ console.log(data)
                         <img className="card-image" src={item.image} alt="news-img"></img>
                         </div>
                         <h4 className="card-tittle">{item.headline}</h4>
+                        <p>{item.fecha}</p>
                         <p>{item.paragraph}</p>
                         {/* <button className="news-botton">{item.button}</button> */}
                         </div>
@@ -63,7 +64,7 @@ console.log(data)
                     )
                 })}</div>}
                     <div>
-                      <p className="see-more-link-n">Veure més</p>
+                      <h5 className="see-more-link-n">Veure més</h5>
                     </div>
         </div>
     )
