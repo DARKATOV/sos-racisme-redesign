@@ -8,7 +8,7 @@ const Accordion = () => {
 
 
     return (
-        <div>
+        <div className="accordion-container">
             <div className="accordion">
                 <div className="accordion-item">
                     <div
