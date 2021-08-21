@@ -1,8 +1,8 @@
 import React from 'react';
-import './informes.css';
+import './historiaIframe.css';
 
 
-const Informes = () => {
+const HistoriaIframe = () => {
 
     return (
         <>
@@ -15,7 +15,7 @@ const Informes = () => {
             src="https://view.genial.ly/60f020003473da0ddb8afa66"
             type="text/html"
             allowscriptaccess="always"
-            allowfullscreen="true"
+            allowFullScreen={true}
             scrolling="yes"
             allownetworking="all"
           ></iframe>
@@ -25,4 +25,4 @@ const Informes = () => {
     )
 } 
 
-export default Informes;
+export default HistoriaIframe;
