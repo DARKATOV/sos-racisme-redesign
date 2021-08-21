@@ -14,7 +14,7 @@ const Quisom = () => {
             </h2>
         </div>
             <div className="first-p-container">
-                <img src="http://www.sosracisme.org/wp-content/uploads/2020/08/Organigrama.png" alt="slider" className="slider-quisom"></img>
+                <img src="http://localhost:3000/static/media/racisme-logo-EDIT.7102206d.png" alt="slider" className="slider-quisom"></img>
             <p className="paragraph-1">
                 SOS Racisme Catalunya va néixer el 1989 de la implicació de la ciutadania 
                 en la lluita per la igualtat de drets i oportunitats de totes les persones que
@@ -28,7 +28,8 @@ const Quisom = () => {
             </div>
 
             <div className="divider-line"></div>
-            <h2 className="qui-som-h2">Com ens organitzem</h2>
+            <h1 className="qui-som-h2">Com ens organitzem</h1>
+            
             <div className="paragraph-container">
             <p className="paragraph-2">
             El màxim òrgan de decisió és l’Assemblea de SOS Racisme, formada per tots els socis i sòcies. 
@@ -54,12 +55,16 @@ const Quisom = () => {
                 )
             })}
             </div>
-
+            <div className="last-section-q">
+                <div className="last-sec-text">
             <p className="paragraph-2">
-            L’entitat compta amb un Consell Assessor, òrgan de caràcter consultiu, format per professionals rellevants de diferents àmbits: periodístic, jurídic, social, universitari, etc.
-            L’equip tècnic desenvolupa i executa les activitats i campanyes determinades al Consell, amb un model més horitzontal de coordinació de quatre persones, responsables de les diferents àrees de l’entitat.
-            La base social està formada per activistes que col·laboren o impulsen projectes diferents. Un cop al mes es celebra un reunió entre activistes, Consell i Direcció per fer seguiment i determinar les línies polítiques de l’entitat.
+            L’entitat compta amb un <strong>Consell Assessor, òrgan de caràcter consultiu</strong>, format per professionals rellevants de diferents àmbits: periodístic, jurídic, social, universitari, etc.<br></br>
+            <strong>L’equip tècnic</strong> desenvolupa i executa les activitats i campanyes determinades al Consell, amb un model més horitzontal de coordinació de quatre persones, responsables de les diferents àrees de l’entitat.<br></br>
+            <strong>La base social</strong> està formada per activistes que col·laboren o impulsen projectes diferents. Un cop al mes es celebra un reunió entre activistes, Consell i Direcció per fer seguiment i determinar les línies polítiques de l’entitat.
             </p>
+                </div>
+                
+            </div>
         </div>
     )
 }

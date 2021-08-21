@@ -1,6 +1,6 @@
 import React from 'react';
 import './historia.css'
-import Informes from './Informes';
+import HistoriaIframe from './HistoriaIframe';
 
 const Historia = () => {
     return (
@@ -31,7 +31,7 @@ const Historia = () => {
                 En aquesta pàgina trobareu bocins d’aquesta història que estem construïnt des del 1989.
                 </p>
             </div>
-            <Informes />
+        <HistoriaIframe />
             
         </div>
         

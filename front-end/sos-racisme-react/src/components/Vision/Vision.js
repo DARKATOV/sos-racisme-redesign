@@ -1,4 +1,6 @@
 import React from 'react';
+import Accordion from './Accordion';
+import AccordionTwo from './AccordionTwo';
 import './visionPage.css';
 
 const Vision = () => {
@@ -111,6 +113,28 @@ const Vision = () => {
                 </p>
                 </div>
                 </div>
+                <div className="v-racisme-inst-sec">
+                <h1 className="v-h2-color">Contra el racisme social</h1>
+                <p>
+                El racisme es reprodueix dins la societat però mai es redueix a una discriminació o agressió individual. 
+                El racisme entre grups socials només és un símptoma del racisme institucional vigent.
+                 L’anomenat racisme social s’usa per a descriure la segregació racista que té lloc a 
+                 l’esfera quotidiana.<br></br>
+                El racisme d’Estat n’és la primera causa instigadora: si s’empara la vulneració de drets,
+                el racisme social roman impune. No podem concebre’ls separats, perquè no són més que dues
+                cares d’un mateix problema.<br></br>
+                La manera més efectiva de combatre el racisme social consisteix, precisament,
+                 a enfrontar-se a la manca de l’Estat social i l’existència de desigualtats cada 
+                 vegada més marcades. Cal seguir denunciant la pobresa i l’exclusió social, com 
+                  a realitats estructurals, que mai no han tingut en la immigració la seva raó de ser.
+                </p>
+                </div>
+
+
+            </div>
+            <div className="accordions-section">
+            <Accordion />
+            <AccordionTwo />
             </div>
         </div>
 
