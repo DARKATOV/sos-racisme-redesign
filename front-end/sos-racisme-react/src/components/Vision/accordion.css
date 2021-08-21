@@ -1,15 +1,13 @@
 
-.accordion {
+/* .accordion {
     width: 500px;
+} */
+.accordion-container {
+    margin-bottom: 0;
 }
-
 .accordion-item{
-    width: 500px;
-    
-    /* border: 1px solid red; */
+    width: 600px;
 }
-
-
 
 .accordion-title {
     background-color: #d8174b;
@@ -17,7 +15,7 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    width: 500px;
+    width: 600px;
     padding: 15px 30px 15px 30px
 }
 
