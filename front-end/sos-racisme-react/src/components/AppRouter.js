@@ -79,6 +79,7 @@ const AppRouter = () => {
             <Route exact path="/informat/publicacions/altres-publicacions" component={AltresPublicacions}/>
             <Route exact path="/multimedia" component={Multimedia}/>
             <Route exact path="/butlleti-electronic" component={Butlleti}/>
+            <Route exact path="/contacte" component={Contacte} />
             <Route exact path="/search/:keyWord" component={SearchBtn}/>
 
 

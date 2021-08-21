@@ -1,0 +1,19 @@
+.contact-page{
+    display: grid;
+    justify-items: center;
+    text-align: center;
+    font-size: 1.3em;
+    font-weight: lighter;
+}
+.contacte-map{
+    border:0;
+    width:90%;
+    height:20rem;
+}
+.contact-first-part{
+    
+    
+}
+.contact-first-part h1, h2{
+    color:#D8174b;
+}

@@ -31,12 +31,12 @@ const InfanciaMigrant = () => {
             <div className="infancia-perillosa-container">
                 <div className="infancia-perillosa-text-container"> 
                     <h1>D'infància en perill a infància perillosa</h1>
-                    <p>“D’infància en perill a infància perillosa” és un projecte periodístic que ha estat possible gràcies a una de les beques <a href="http://beca-devreporter.lafede.cat/" target="_blank">DevReporter</a> que atorga <a href="https://www.lafede.cat/ca/" target="_blank">LaFede.cat</a>. El projecte cerca desconstruir l’imaginari visual i narratiu racista que acompanya el relat dels “menors no acompanyats” als mitjans de comunicació, per a construir una altra narrativa mediàtica, política i social. A través d’un treball amb profunditat, basat en entrevistes als agents i responsables del sistema migratori i de protecció de la infància i l’adolescència (la policia, el cos judicial, l’advocacia, la classe política, el funcionariat i treballadors i treballadores del sistema de protecció), s’aprofundeix en les causes polítiques i socials que dibuixen el (des)ordre actual de l’entramat polític, administratiu-institucional i social que envolta la vida de la infància i l’adolescència migrant. La seva voluntat és la de revelar el racisme institucional que travessa els itineraris dels nois que migren sols.</p>
+                    <p>“D’infància en perill a infància perillosa” és un projecte periodístic que ha estat possible gràcies a una de les beques <a href="http://beca-devreporter.lafede.cat/" rel="noreferrer" target="_blank">DevReporter</a> que atorga <a href="https://www.lafede.cat/ca/" rel="noreferrer" target="_blank">LaFede.cat</a>. El projecte cerca desconstruir l’imaginari visual i narratiu racista que acompanya el relat dels “menors no acompanyats” als mitjans de comunicació, per a construir una altra narrativa mediàtica, política i social. A través d’un treball amb profunditat, basat en entrevistes als agents i responsables del sistema migratori i de protecció de la infància i l’adolescència (la policia, el cos judicial, l’advocacia, la classe política, el funcionariat i treballadors i treballadores del sistema de protecció), s’aprofundeix en les causes polítiques i socials que dibuixen el (des)ordre actual de l’entramat polític, administratiu-institucional i social que envolta la vida de la infància i l’adolescència migrant. La seva voluntat és la de revelar el racisme institucional que travessa els itineraris dels nois que migren sols.</p>
                     <p>SINOPSI: El 2019, almenys mitja dotzena d’adolescents estrangers han mort a Espanya. Molts d’ells han estat agredits als centres on estan institucionalitzats. Desembarquen en un sistema polític, administratiu i social que es defineix com d’acollida, però que respon a una lògica migratòria que desemboca en la desprotecció i el maltractament de la infància i l’adolescència. Aquest és el retrat d’un entramat institucional que abandona els drets de la infància als interessos de la seva política de govern.</p>
                 </div>
             </div>
             <div className="btn-container">
-                <a href="http://sosracisme.org/infanciamigrant/" target="_blank">
+                <a href="http://sosracisme.org/infanciamigrant/" rel="noreferrer" target="_blank">
                 <button className="webdoc-btn">
                 <i class="fas fa-film"></i> Vès al webdoc
                 </button>
@@ -58,7 +58,7 @@ const InfanciaMigrant = () => {
                     return (
                     <div key={index} className="infancia-migrant-content">
                         {/* <a className="infancia-migrant-link" href={item.link}> */}
-                        <img src={item.image} alt="image" className="infancia-migrant-img"></img>
+                        <img src={item.image} alt="imagen didn't come ;c" className="infancia-migrant-img"></img>
                         <h5>{item.headline}</h5>
                         <p>{`${item.paragraph.substring(0, 95)}...`}</p>
                         {/* </a> */}

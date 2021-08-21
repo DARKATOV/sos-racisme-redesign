@@ -4,7 +4,7 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 import "./css/NavbarComp.css";
 import { LinkContainer } from "react-router-bootstrap"
 import logo from '../racisme-logo-EDIT-WHITE.png'
-import { Link, NavLink, useHistory } from 'react-router-dom';
+import { useHistory } from 'react-router-dom';
 import Header from './Header';
 
 const NavbarComp = () => {

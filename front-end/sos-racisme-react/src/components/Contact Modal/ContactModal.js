@@ -1,4 +1,4 @@
-import React, {useState, useEffect} from "react";
+import React, {useState} from "react";
 import ReactDom from "react-dom";
 import {useTransition, animated} from 'react-spring';
 
@@ -75,7 +75,7 @@ const ContactModal = ({open, children, onClose, onSubmit}) => {
                         value={messageData.message}
                         required/> <br/>
                 </label>
-                <p>A l'enviar aquest formulari, <br/> acceptes la <a href="http://www.sosracisme.org/politica-de-privacitat-i-tractament-de-dades" target="_blank">Política de Privacitat.</a></p>
+                <p>A l'enviar aquest formulari, <br/> acceptes la <a href="http://www.sosracisme.org/politica-de-privacitat-i-tractament-de-dades" rel="noreferrer" target="_blank">Política de Privacitat.</a></p>
                 <button
                     id="submit-btn"
                     type="submit" 

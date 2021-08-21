@@ -119,7 +119,7 @@ const PerfilRacial = () => {
                 {dataMultimedia == null ? <h1>Cargando...</h1> : <div className="perfil-racial-video-card">{dataMultimedia.map((item, index) => {
                     return (
                     <div key={index} className="perfil-racial-video-content">
-                        <iframe src={item.video}className="perfil-racial-video"></iframe>
+                        <iframe title="video c:" src={item.video}className="perfil-racial-video"></iframe>
                         <h5>{item.headline}</h5>
                         <p>{item.paragraph}</p>
                     </div>
@@ -129,7 +129,7 @@ const PerfilRacial = () => {
                 <div className="divider-line"></div>
                 <div className="campaña-bottom-container">
                     <h1>Campanya</h1>
-                    <img src="http://www.sosracisme.org/wp-content/uploads/2017/11/claim-prova-A-cat.png"></img>
+                    <img alt="imagen didn't come ;C" src="http://www.sosracisme.org/wp-content/uploads/2017/11/claim-prova-A-cat.png"></img>
                     <p>Pareu de parar-me és una campanya col·lectiva, impulsada per SOS Racisme Catalunya, que rep el suport econòmic d’Open Society Foundations (OSF). El seu objectiu és, d’entrada, visibilitzar i desnormalitzar les identificacions per perfil ètnic. Més endavant, el teixit de suport construït entre col·lectius, ha de permetre incidir políticament per tal d’aconseguir una modificació dels protocols d’actuació policial que regulen les identificacions. <br/><br/>
 
                     Més informació: Pareudepararme.org</p>
