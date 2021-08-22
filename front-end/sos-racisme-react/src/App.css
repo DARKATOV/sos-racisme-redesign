@@ -30,10 +30,10 @@ body::-webkit-scrollbar-track{
 }
 
 body {
+    padding-top: 136px;
     margin: 0;
     width: 100vw;
     min-height: 100vh;
-    /* border: 2px solid red; */
     overflow-x: hidden;
     font-family: 'Roboto', sans-serif;
 
@@ -41,4 +41,11 @@ body {
 
 h1 {
     font-family: 'Ubuntu', sans-serif;
+}
+
+@media all and (max-width: 992px) {
+    /*fill the navbar gap in smaller screens*/
+    body {
+        padding-top: 90px;
+    }
 }
