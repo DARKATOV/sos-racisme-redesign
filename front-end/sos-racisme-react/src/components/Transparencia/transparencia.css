@@ -1,8 +1,4 @@
-/* .vision-page p{
-    color: rgb(23, 23, 23);
-    font-size: 0.9em;
-    line-height: 1.2em;
-    } */
+
     .transp-bg-container {
         background-image: url("http://www.sosracisme.org/wp-content/uploads/2014/12/03.jpg");
         background-size: cover;
@@ -25,11 +21,11 @@
     .h1-memories-sec {
         text-align: center;
         color: #d8174b;
+        margin-bottom: 3rem;
     }
     /*memories section*/
     .memorias-section{
         display: flex;
-        flex-wrap: wrap;
         justify-content: space-around;
         width: 80%;
         margin:auto;
@@ -41,6 +37,12 @@
         color: white;
         margin-bottom: 10px;
     }
+
+    .memory-comp:hover {
+        color: #d8174b;
+        box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
+    }
+    
 
     .img-container {
         width: 100%;
@@ -84,4 +86,20 @@ padding: 5px 10px 5px 10px;
 .text-cont-card-1 p{
     color: black;
 
+}
+
+@media all and (max-width: 768px) {
+    .transp-main-text h4 {
+        font-size: 0.9rem;
+    }
+    
+  }
+
+  @media all and (max-width: 1024px) {
+      
+    .memorias-section{
+        display: flex;
+        flex-wrap:wrap;
+        
+    }
 }
