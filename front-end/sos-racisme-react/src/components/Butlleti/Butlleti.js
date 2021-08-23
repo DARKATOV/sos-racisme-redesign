@@ -2,7 +2,7 @@ import React from 'react';
 
 const Butlleti = () => {
     return (
-        <h1>butlleti</h1>
+        <h1>Butlletí digital d’acció antiracista</h1>
     )
 }
 

@@ -2,36 +2,36 @@ information
 the section information has 6 pages
 
 page news
-/información/news?id=_
-/información/news/:amount 
+/information/news?id=_
+/information/news/:amheount 
 [{id:1, fecha:'2021-07-30 20:52:24', image:'url/iamge.jpg', headline:'headline facha', paragraph:'texto guapo' },...N]
 
 page multimedia
-/información/multimedia?id=_
-/información/multimedia/:amount
+/information/multimedia?id=_
+/information/multimedia/:amount
 [{id:1, fecha:'2021-07-30 20:52:24', video:'url/video', headline:'headline facha', paragraph:'texto guapo' },...N]
 
 page publications > reports
-/información/info_reports?id=_
-/información/info_reports/:amount
+/information/info_reports?id=_
+/information/info_reports/:amount
 [{id:1, fecha:'2021-07-30 20:52:24', image:'url/iamge.jpg', headline:'headline facha', paragraph:'texto guapo' },...N]
 
 page publications > other publications
-/información/info_other_publications?id=_
-/información/info_other_publications/:amount
+/information/info_other_publications?id=_
+/information/info_other_publications/:amount
 [{id:1, fecha:'2021-07-30 20:52:24', image:'url/iamge.jpg', headline:'headline facha', paragraph:'texto guapo' },...N]
 
 page publications > memories
-/información/info_memories?id=_
-/información/info_memories/:amount
+/information/info_memories?id=_
+/information/info_memories/:amount
 [{id:1, fecha:'2021-07-30 20:52:24', image:'url/iamge.jpg', headline:'headline facha', paragraph:'texto guapo' },...N]
 
-/información/info_real_stories?id=_
-/información/info_real_stories/:amount
+/information/info_real_stories?id=_
+/information/info_real_stories/:amount
 [{id:1, fecha:'2021-07-30 20:52:24', image:'url/iamge.jpg', headline:'headline facha', paragraph:'texto guapo' },...N]
 
 
-/información/info
+/information/info
 this will bring 3 from all that start with /info_
 
 
