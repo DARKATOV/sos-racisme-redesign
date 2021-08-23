@@ -1,5 +1,7 @@
 .vision-page p{
 color: rgb(23, 23, 23);
+font-size: 0.9em;
+line-height: 1.2em;
 }
 .vision-bg-container {
     background-image: url("http://www.sosracisme.org/wp-content/uploads/2016/07/26538174046_3c47c185af_c.jpg");
@@ -57,7 +59,7 @@ color: rgb(23, 23, 23);
 }
 
 .v-section-3-bg {
-    background-color: rgb(179, 179, 179);
+    /* background-color: rgb(179, 179, 179); */
     margin-bottom: 0;
 }
 .v-section-3-content{
@@ -67,7 +69,25 @@ color: rgb(23, 23, 23);
     margin: auto;
     
 }
-.image-v-sec{
-    width: 400px;
-    height: auto;
+.v-racisme-inst-sec {
+    width: 80%;
+    margin: auto;
 }
+
+.accordions-section {
+    display: flex;
+    justify-content: space-between;
+    height: 700px;
+    width: 80%;
+    margin: auto;
+    
+}
+
+@media all and (max-width: 1024px) {
+    .accordions-section {
+        display: flex;
+        flex-wrap: wrap;
+        
+    }
+    
+  }

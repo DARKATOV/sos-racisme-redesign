@@ -1,9 +1,9 @@
 
   .header1 {
   background-color: rgb(255, 255, 255);
-  height: 90px;
-  padding-top: 10px;
-  padding-bottom: 10px;
+  height: 80px;
+  padding-top: 7px;
+  padding-bottom: 7px;
   display: flex;
   justify-content: space-around;
   width: 100%;
@@ -38,13 +38,10 @@
 .SAID-btn:hover {background-color: black;}
 
 
-  @media all and (max-width: 540px) {
+  @media all and (max-width: 990px) {
     
     .header1 {
     display: none;
-    
-    
-     
      
     }
   }

@@ -1,0 +1,26 @@
+
+/* .accordion {
+    width: 500px;
+} */
+.accordion-container {
+    margin-bottom: 0;
+}
+.accordion-item{
+    width: 600px;
+}
+
+.accordion-title {
+    background-color: #d8174b;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 600px;
+    padding: 15px 30px 15px 30px
+}
+
+.accordion-content {
+    /* background-color: rgb(141, 141, 141); */
+    padding: 20px 20px 10px 20px;
+
+}

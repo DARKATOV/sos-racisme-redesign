@@ -48,7 +48,7 @@ const hideDropdown4 = e => {
     <Header />
     <Navbar className="color-nav" variant="dark" expand="lg">
       <Container className="nav-container">
-        <Navbar.Brand href="/" className="d-block d-sm-none">
+        <Navbar.Brand href="/" className="d-block d-lg-none">
           <img id="logo-mob" alt="sos-logo" src={logo}></img>
         </Navbar.Brand>
         <Navbar.Toggle aria-controls="basic-navbar-nav" />
@@ -175,6 +175,9 @@ const hideDropdown4 = e => {
             <LinkContainer to="/contacte" className="dropdown-color">
             <Nav.Link>CONTACTE</Nav.Link>
             </LinkContainer>
+            <Link to="/forms/said" style={{ textDecoration: 'none' }}>
+              <button id="SAID-btn-mobile" className="d-block d-lg-none">SERVEI D’ATENCIÓ I DENÚNCIA (SAID)</button> 
+              </Link>
             <Form onSubmit={()=>{history.push(`/search/${document.querySelector('.mr-2').value}`)}} className="d-flex">
               
               <FormControl

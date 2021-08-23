@@ -12,10 +12,10 @@ const Footer = () => {
             
             <div className="footer-social">
                 <p>Segueix-nos!</p>
-                <ul>
-                    <li><i className="fab fa-twitter"></i></li>
-                    <li><i className="fab fa-instagram"></i></li>
-                    <li><i className="fab fa-facebook-f"></i></li>
+                <ul className="footer-icons-list">
+                    <li><i class="fab fa-twitter"></i></li>
+                    <li><i class="fab fa-instagram"></i></li>
+                    <li><i class="fab fa-facebook-f"></i></li>
                 </ul>
             </div>
             
