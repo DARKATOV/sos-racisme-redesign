@@ -1,7 +1,11 @@
-/* .header-and-navbar {
+.header-and-navbar {
   position: fixed;
   top: 0;
-} */
+  left: 0;
+  z-index: 999;
+  /* z-index: 9999; */
+  width: 100%;
+}
 
 #logo-mob {
     display: inline-block;
@@ -13,11 +17,11 @@
   }
 
 
-.nav-container {
+/* .nav-container {
   padding-top: 15px;
   padding-bottom: 15px;
-  /* border: 1px solid red; */
-}
+  
+} */
   .color-nav {
       background-color: rgb(23, 23, 23);
       
@@ -63,15 +67,18 @@
   box-shadow: none;
 }
 
-/*to get the navbar changing the color when colapse*/
-/* @media all and (max-width: 768px) {
-    
-  .color-nav {
-    background-color: rgb(124, 124, 124);
+
+#SAID-btn-mobile {
+  background-color: #d8174b;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  opacity: 1;
+  transition: 0.3s;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 0.9em;
 }
-.navbar-dark .navbar-toggler {
-  color: rgb(23, 23, 23);
-  
-}
-  
-} */
+
+#SAID-btn-mobile:hover {background-color: black;}
