@@ -64,6 +64,8 @@
 
 .m-card-content:hover .text-content {
     opacity: 1;
+    color: #f1f1f1;
+    
 }
 
 
