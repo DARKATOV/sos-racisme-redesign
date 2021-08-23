@@ -14,6 +14,7 @@
     font-weight: lighter;
     padding-left: 4%;
     padding-right: 4%;
+    text-align: left;
 }
 .odi-racista-tittle-container ol {
     padding-left: 10%;
@@ -34,14 +35,27 @@
 @media screen and (max-width: 635px) {
     .odi-racista-noticies-materials-container {
         flex-direction: column;
-        align-items: center;
+        margin-left: 119px;
     }
     .materials-container {
         width: 100%;
     }
-    .odi-racista-video-content iframe {
-        width: 350px;
-        height: 300px;
+    .materials-container ul {
+        padding: 0px;
+    }
+    .materials-container ul li {
+        text-align: left;
+        padding: 0px;
+        width: 250%;
+    }
+    .odi-racista-noticies-materials-container .odi-racista-video-content iframe {
+        width: 320px;
+        height: 200px;
+    }
+    .odi-racista-noticies-materials-container .ori-racista-video-content {
+        width: 320px;
+        background-color: white;
+        text-align: center;
     }
 }
 
@@ -54,12 +68,11 @@
 .images-odi-racista-noticies-container {
     display: flex;
     justify-content: space-around;
-    flex-direction: row;
     flex-wrap: wrap;
     align-items: center;
-    margin-left: 10%;
-    width: 70%;
-    align-content: stretch;
+    margin: auto;
+    width: 100%;
+    margin-top: 3%;
 }
 .images-odi-racista-noticies {
     position: relative;
@@ -124,6 +137,7 @@
     width: 450px;
     height: 300px;
 }
+
 
 .arxiu-container {
     display: flex;

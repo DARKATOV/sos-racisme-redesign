@@ -14,6 +14,7 @@
     color: white;
     font-size: 1.3em;
     font-weight: lighter;
+    text-align: left;
 }
 .tittle-text-container-perfil ol {
     padding-left: 4%;
@@ -37,6 +38,7 @@
     text-align: center;
     margin-top: 0;
     padding-top: 3%;
+    padding-bottom: 3%;
 }
 .images-perfil-racial-noticies-container {
     display: flex;
@@ -52,7 +54,7 @@
 .images-perfil-racial-noticies {
     position: relative;
     width: 400px;
-    height: 450px;
+    height: auto;
     text-align: left;
     margin-bottom: 100px;
     border: rgba(0, 0, 0, 0.123) solid 1px;
@@ -87,18 +89,8 @@
 /* CAMPAÑAS */
 .campañas-container {
     margin-top: 5%;
-    width: 50%;
+    width: 25%;
     margin-right: 5%;
-}
-@media (max-width: 633px) {
-    .noticies-campañas-container {
-      flex-direction: column;
-      align-items: center;
-    }
-    .campañas-container {
-        margin: auto;
-        padding: auto;
-    }
 }
 
 /*  VIDEOS  */
@@ -137,8 +129,19 @@
     padding-right: 15%;
 }
 
-@media (max-width: 640px) {
-    .pop-up-container {
+@media (max-width: 633px) {
+    .noticies-campañas-container {
       flex-direction: column;
+      align-items: center;
+    }
+    .campañas-container {
+        margin: auto;
+        padding: auto;
+    }
+    .pop-up-container {
+        flex-direction: column;
+      }
+    .images-perfil-racial-noticies-container {
+        width: 320px;
     }
 }

@@ -21,7 +21,7 @@ app.use("/information", information); /*middle ware*/
 
 app.use("/forms", forms); /*middle ware*/
 
-app.use('/campaings', campaigns);
+app.use('/campaigns', campaigns);
 
 app.use('/search', search);
 

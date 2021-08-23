@@ -27,7 +27,7 @@ const SAID = () => {
     return (
         <div>
             <div id="SAID-title">
-                <h1>Vols denunciar una agressió o discriminació racista?
+                <h1>Vols denunciar una agressió o discriminació racista?<br/>
                 Contacta amb el SAiD!</h1>
 
                 <h3>El Servei d’Atenció i Denúncia (SAiD) ofereix atenció gratuïta i especialitzada a persones que han patit una agressió, discriminació o violència racista de qualsevol tipus.<br/><br/>
