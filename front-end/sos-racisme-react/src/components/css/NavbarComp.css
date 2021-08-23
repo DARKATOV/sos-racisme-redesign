@@ -82,17 +82,3 @@
 }
 
 #SAID-btn-mobile:hover {background-color: black;}
-
-
-/*to get the navbar changing the color when colapse*/
-/* @media all and (max-width: 768px) {
-    
-  .color-nav {
-    background-color: rgb(124, 124, 124);
-}
-.navbar-dark .navbar-toggler {
-  color: rgb(23, 23, 23);
-  
-}
-  
-} */
