@@ -35,9 +35,6 @@ h1 {
     font-family: 'Ubuntu', sans-serif;
 }
 
-::-webkit-scrollbar-track {
-    background: #dd0707;
-  }
 
 /* ::-webkit-scrollbar-thumb{
     background: #201c29 ;

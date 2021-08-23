@@ -14,6 +14,7 @@ const Noticies = () => {
         .then(info => setData(info))
     }, [url]);
     return (
+        <>
         <div className="publications">
         <div className="newsTitle">
             <img id="newsLogo" alt="newspaper" src={logo}/>
@@ -73,6 +74,7 @@ const Noticies = () => {
         </>:<h2>cargando...</h2>}
         
         </div>
+        </>
     )
 }
 
