@@ -168,7 +168,7 @@ const hideDropdown4 = e => {
               <LinkContainer to="/associat">
               <NavDropdown.Item>Associa't</NavDropdown.Item>
               </LinkContainer>
-              <LinkContainer to="/fes-un-donatiu">
+              <LinkContainer to="/col-labora">
               <NavDropdown.Item>col·labora</NavDropdown.Item>
               </LinkContainer>
             </NavDropdown>

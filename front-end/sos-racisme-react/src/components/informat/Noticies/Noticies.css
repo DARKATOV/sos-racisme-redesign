@@ -63,7 +63,7 @@
     min-width: 250px;
     padding: 1.5rem;
     border-radius: 16px;
-    /* background: #1d141d; */
+    background: #1d141d;
     background: #171717;
     box-shadow: 0rem 0.5rem 1rem #000;
 
@@ -153,8 +153,8 @@
     min-width: 250px;
     padding: 1.5rem;
     border-radius: 16px;
-    /* background: #171717; */
-    /* background: #1d141d; */
+    /* background: #171717;
+    /* background: #1d141d;
     background: #ffffff;
     box-shadow: 0rem 0.5rem 1rem #000;
 

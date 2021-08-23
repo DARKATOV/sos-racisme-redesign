@@ -6,9 +6,11 @@ import Quisom from './Quisom/Quisom'
 import Quefem from './Quefem/Quefem';
 import Noticies from './informat/Noticies/Noticies';
 import Participa from './Participa/Participa';
+import Associat from './Associat/Associat';
 import Contacte from './Contacte/Contacte';
 import Vision from './Vision/Vision';
 import PopUp from "../components/PopUp";
+import Collabora from './Collabora/Collabora';
 
 //import Home from '../components/pages/Home';
 
@@ -80,7 +82,9 @@ const AppRouter = () => {
             <Route exact path="/multimedia" component={Multimedia}/>
             <Route exact path="/butlleti-electronic" component={Butlleti}/>
             <Route exact path="/contacte" component={Contacte} />
+            <Route exact path="/associat" component={Associat} />
             <Route exact path="/search/:keyWord" component={SearchBtn}/>
+            <Route exact path="/col-labora" component={Collabora}/>
 
 
             <Route exact path="/forms/said" component={SAID}/>
