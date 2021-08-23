@@ -65,9 +65,6 @@ const Quefem = () => {
 
     return (
       <div>
-        <div className="historic-de-campanyes-tittle">
-          <h1>Això és el que hem fet</h1>
-        </div>
         <div>
             <h1 className="tittle-quefem">Històric de campanyes</h1>
                 <div className="images-quefem-container">
@@ -86,8 +83,8 @@ const Quefem = () => {
                 <div className="banner-SAID-container">
                   <div className="banner-SAID-text">
                     <h2>Vols denunciar una agressió o discriminació racista?</h2>
-                    <Link to="forms/said">  
-                    <h1>Contacta amb el SAiD!</h1>
+                    <Link to="forms/said" style={{ textDecoration: 'none' }}>  
+                    <h1><i className="fas fa-bullhorn"></i>Contacta amb el SAiD!</h1>
                     </Link>
                   </div>
                 </div>

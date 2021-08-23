@@ -5,13 +5,14 @@ import dinamicRequest  from "../request/dinamicRequest";
 
 
 const InfanciaMigrant = () => {
-    const url = "/information/news/4"
+    const url = "/campaigns/child_migration_articles/4";
     const [data, setData] = useState(null);
 
     useEffect(() => {
         dinamicRequest(url)
         .then(info => setData(info))
     }, []);
+
     return (
         <div>
             <div className="tittle-container">
@@ -46,7 +47,7 @@ const InfanciaMigrant = () => {
             <div className="banner-SAID-container">
                   <div className="banner-SAID-text">
                     <h2>Vols denunciar una agressió o discriminació racista?</h2>
-                    <Link to="forms/said">  
+                    <Link to="forms/said" style={{ textDecoration: 'none' }}>  
                     <h1><i className="fas fa-bullhorn"></i> Contacta amb el SAiD!</h1>
                     </Link>
                   </div>
@@ -57,11 +58,12 @@ const InfanciaMigrant = () => {
                 {data == null ? <h1>Cargando...</h1> : <div className="infancia-migrant-card">{data.map((item, index) => {
                     return (
                     <div key={index} className="infancia-migrant-content">
+
                         {/* <a className="infancia-migrant-link" href={item.link}> */}
                         <img src={item.image} alt="imagen didn't come ;c" className="infancia-migrant-img"></img>
+
                         <h5>{item.headline}</h5>
                         <p>{`${item.paragraph.substring(0, 95)}...`}</p>
-                        {/* </a> */}
                     </div>
                     )
                 })}</div>}

@@ -2,36 +2,9 @@ import React, { useState, useEffect } from 'react';
 import "./PerfilRacial.css";
 import dinamicRequest  from "../request/dinamicRequest";
 
-
-// const FakeData = [
-//     {
-//       imgUrl: "http://www.sosracisme.org/wp-content/uploads/2020/05/4-1-1024x576.png",
-//       tittle: "Campanyes: #AixòésRacisme",
-//       text: "simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s"
-//     },
-//     {
-//       imgUrl: "http://www.sosracisme.org/wp-content/uploads/2020/05/3-1-1024x576.png",
-//       tittle: "Campanyes: Delictes i discurs d’odi racista",
-//       text: "simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s"
-  
-//     },
-//     {
-//       imgUrl: "http://www.sosracisme.org/wp-content/uploads/2020/05/2-2-1024x576.png",
-//       tittle: "Campanyes: Identificacions policials per perfil racial",
-//       text: "simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s"
-  
-//     }, 
-//     {
-//         imgUrl: "http://www.sosracisme.org/wp-content/uploads/2020/05/4-1-1024x576.png",
-//         tittle: "Campanyes: #AixòésRacisme",
-//         text: "simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s"
-//       }
-// ];
-
-
 const PerfilRacial = () => {
-    const url = "/information/news/6";
-    const urlMultimedia = "/information/multimedia/6";
+    const url = "/campaigns/racial_profiling_news/6";
+    const urlMultimedia = "/campaigns/racial_profiling_stories/6";
     const [data, setData] = useState(null);
     const [dataMultimedia, setDataMultimedia] = useState(null);
 
@@ -115,7 +88,6 @@ const PerfilRacial = () => {
             <div className="divider-line"></div>
             <div className="perfil-racial-video-container">
                 <h1>Experiències i coneixements</h1>
-                <div>
                 {dataMultimedia == null ? <h1>Cargando...</h1> : <div className="perfil-racial-video-card">{dataMultimedia.map((item, index) => {
                     return (
                     <div key={index} className="perfil-racial-video-content">
@@ -125,7 +97,6 @@ const PerfilRacial = () => {
                     </div>
                     )
                 })}</div>}
-                </div>
                 <div className="divider-line"></div>
                 <div className="campaña-bottom-container">
                     <h1>Campanya</h1>

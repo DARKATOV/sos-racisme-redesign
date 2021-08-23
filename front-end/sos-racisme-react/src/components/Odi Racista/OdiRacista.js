@@ -3,8 +3,8 @@ import './OdiRacista.css';
 import dinamicRequest  from "../request/dinamicRequest";
 
 const OdiRacista = () => {
-    const urlMultimedia = "/campaings/racial_hatred_stories/4";
-    const url = `/campaings/racial_hatred_news/12}`
+    const urlMultimedia = "/campaigns/racial_hatred_stories/4";
+    const url = `/campaigns/racial_hatred_news/12`;
     const [dataMultimedia, setDataMultimedia] = useState(null);
     const [data, setData] = useState(null);
 
