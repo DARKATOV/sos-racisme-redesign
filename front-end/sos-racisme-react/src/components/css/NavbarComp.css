@@ -2,7 +2,8 @@
   position: fixed;
   top: 0;
   left: 0;
-  z-index: 9999;
+  z-index: 999;
+  /* z-index: 9999; */
   width: 100%;
 }
 
@@ -65,6 +66,23 @@
   outline: none;
   box-shadow: none;
 }
+
+
+#SAID-btn-mobile {
+  background-color: #d8174b;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  opacity: 1;
+  transition: 0.3s;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 0.9em;
+}
+
+#SAID-btn-mobile:hover {background-color: black;}
+
 
 /*to get the navbar changing the color when colapse*/
 /* @media all and (max-width: 768px) {
