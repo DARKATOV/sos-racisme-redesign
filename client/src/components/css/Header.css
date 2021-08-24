@@ -1,0 +1,47 @@
+
+  .header1 {
+  background-color: rgb(255, 255, 255);
+  height: 80px;
+  padding-top: 7px;
+  padding-bottom: 7px;
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+  }
+  
+  .nav-btn-container {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin-right: 20px;
+    width: 30%;
+  }
+  
+  #logo {
+    height: 100%;
+    margin-left: 30px;
+  }
+
+  .SAID-btn {
+      background-color: #d8174b;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      opacity: 1;
+      transition: 0.3s;
+      text-align: center;
+      text-decoration: none;
+      border-radius: 5px;
+      font-size: 0.9em;
+  }
+
+.SAID-btn:hover {background-color: black;}
+
+
+  @media all and (max-width: 990px) {
+    
+    .header1 {
+    display: none;
+     
+    }
+  }

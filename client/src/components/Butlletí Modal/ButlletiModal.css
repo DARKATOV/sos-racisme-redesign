@@ -1,0 +1,73 @@
+.butlleti-modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+    padding: 7%;
+    z-index: 1000;
+    border-radius: 3%;
+    text-align: center;
+  }
+  .modal-form {
+    display: flex;
+    flex-direction: column;
+    font-size: larger;
+    align-items: center;
+  }
+  .butlleti-modal label {
+    padding-top: 4%;
+    text-align: left;
+    color: #d8174b;
+  }
+  .butlleti-modal h4 {
+    color: #f27932;
+    font-weight: lighter;
+    font-size: 2.5em;
+  }
+  .modal-form label input {
+    margin-bottom: 10%;
+    width: 18em;
+    height: 30px;
+    font-size: 1em;
+  }
+  #close-button {
+    position: absolute;
+    top: 10%;
+    right: 10%;
+    background-color: white;
+    border: white;
+    padding: 2%;
+  }
+  #close-button:hover {
+    background-color: #d8174b;
+    color: white;
+    padding: 2%;
+    border-radius: 5px;
+  }
+  input:valid {
+    border: 2px solid black;
+  }
+
+  p {
+    color: gray;
+    text-align: left;
+  }
+  
+  #submit-btn {
+    margin-top: 10%;
+    padding: 2%;
+    background-color: #d8174b;
+    color: #ffffff;
+    border-radius: 10px;
+    border-color: #d8174b;
+    width: 18em;
+    font-size: 1em;
+  }
+  #submit-btn:hover {
+    padding: 2%;
+    background-color: #d8174ace;
+    color: #ffffff;
+    border-radius: 10px;
+    border-color: #d8174ace;
+  }

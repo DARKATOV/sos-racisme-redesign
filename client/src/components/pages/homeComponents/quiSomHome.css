@@ -1,0 +1,40 @@
+.quisom-icon {
+    text-align: center;
+    font-size: 3em;
+    margin-top: 40px;
+}
+
+.tittle {
+    text-align: center;
+    margin-bottom: 10px;
+}
+.qui-som-home-sec p {
+    text-align: center;
+    margin-top: 0px;
+    font-size: 1.1rem;
+    color: rgb(23, 23, 23);
+}
+
+.divider-line {
+    margin: auto;
+    background-color: #d8174b;
+    height: 5px;
+    width: 80%;
+    margin-top: 40px;
+    margin-bottom: 80px;
+}
+
+.read-more-container {
+    margin: auto;
+    width: 100px;
+}
+
+.react-r-link {
+    color: #d8174b;
+    text-decoration: none;
+    font-weight: bold;
+    
+}
+.react-r-link:hover {
+    color: #000000;
+}

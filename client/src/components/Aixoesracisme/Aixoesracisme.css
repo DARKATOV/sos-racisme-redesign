@@ -1,0 +1,111 @@
+.tittle-aixoesracisme-container {
+   background-color: black;
+   padding: 2%;
+}
+.tittle-aixoesracisme-container h1 {
+    text-align: center;
+    color: #d8174b;
+    text-align: center;
+    font-size: 3em;
+    font-weight: lighter;
+}
+.tittle-aixoesracisme-container p {
+    color: white;
+    font-size: 1.3em;
+    font-weight: lighter;
+    text-align: left;
+}
+.tittle-aixoesracisme-container ol {
+    padding-left: 4%;
+}
+.tittle-aixoesracisme-container ol li {
+    color: white;
+    font-size: 1.3em;
+    font-weight: lighter;
+}
+
+
+.aixoesracisme-actions-container h1 {
+    padding-top: 3%;
+    text-align: center;
+}
+.aixoesracisme-actions-card {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    align-items: center;
+    margin: auto;
+    width: 100%;
+    margin-top: 3%;
+}
+.aixoesracisme-actions-content {
+    width: 300px;
+    background-color: white;
+    height: 400px;
+    box-shadow: 0 12px 16px rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+}
+.aixoesracisme-actions-content:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 16px rgba(0, 0, 0, 0.2);
+}
+.aixoesracisme-actions-content h5, p{
+    padding: 3%;
+    text-align: center;
+}
+.aixoesracisme-actions-img {
+    width: 100%;
+    height: 200px;
+    display: block;
+    object-fit: cover;
+    object-position: 60% 40%;
+}
+
+.aixoesracisme-video-container h1 {
+    text-align: center;
+}
+.aixoesracisme-video-card {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    margin: auto;
+    width: 100%;
+}
+.aixoesracisme-video-content {
+    width: 450px;
+    background-color: white;
+    padding: 2%;
+}
+.aixoesracisme-video-content > h5 {
+    text-align: center;
+    width: 450px;
+}
+.aixoesracisme-video-content > p {
+    text-align: center;
+    width: 450px;
+}
+.aixoesracisme-video-content iframe {
+    width: 450px;
+    height: 300px;
+}
+
+@media screen and (max-width: 635px) {
+    .aixoesracisme-video-content {
+        width: 320px;
+        background-color: white;
+    }
+    .aixoesracisme-video-content iframe {
+        width: 320px;
+        height: 200px;
+    }
+    .tittle-aixoesracisme-container h1 {
+        font-size: 2em;
+    }
+    .aixoesracisme-video-content > h5 {
+        width: 320px;
+    }
+    .aixoesracisme-video-content > p {
+        width: 320px;
+    }
+}

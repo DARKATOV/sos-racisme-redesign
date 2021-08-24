@@ -1,0 +1,48 @@
+.SAID-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding: 5%;
+}
+.SAID-container div {
+    padding: 3%;
+}
+.SAID-container div:last-child {
+    background-color: rgba(236, 229, 229, 0.486);
+    text-align: center;
+}
+.SAID-container div:last-child h1 {
+    color: #d8174b;
+    font-weight: bold;
+}
+.SAID-container div:last-child h2 {
+    color: #d8174b;
+}
+.SAID-container div:last-child h3 {
+    color: black;
+    font-weight: bold;
+    font-size: 3em;
+}
+.SAID-container div:last-child p {
+    color: #d8174b;
+}
+.SAID-container div:last-child form label {
+    text-align: left;
+}
+
+#SAID-title {
+    background-color: black;
+    text-align: left;
+    padding: 5%;
+}
+#SAID-title h1{
+    color: #d8174b;
+    text-align: left;
+    font-size: 3em;
+}
+
+#SAID-title h3{
+    text-align: left;
+    color: #ffffff;
+    font-weight: lighter;
+}
