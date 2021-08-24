@@ -25,6 +25,15 @@ const corsOptions = {
 
 app.use(express.json());
 
+if (process.env.NODE_ENV === 'production') {
+  // Serve any static files
+  app.use(express.static(path.join(__dirname, 'client/build')));
+// Handle React routing, return all requests to React app
+  app.get('*', function(req, res) {
+    res.sendFile(path.join(__dirname, 'client/build', 'index.html'));
+  });
+}
+
 app.get('/', (req, res) => {
     res.send('this is home, good luck to us')
 });
@@ -37,14 +46,7 @@ app.use('/campaigns', campaigns);
 
 app.use('/search', search);
 
-if (process.env.NODE_ENV === 'production') {
-  // Serve any static files
-  app.use(express.static(path.join(__dirname, 'client/build')));
-// Handle React routing, return all requests to React app
-  app.get('*', function(req, res) {
-    res.sendFile(path.join(__dirname, 'client/build', 'index.html'));
-  });
-}
+
 const PORT = process.env.PORT || 4000;
 app.listen(PORT, () => console.log("Server is up and running :D"))
 
