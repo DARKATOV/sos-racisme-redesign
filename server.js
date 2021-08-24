@@ -49,3 +49,12 @@ const PORT = process.env.PORT || 4000;
 app.listen(PORT, () => console.log("Server is up and running :D"))
 
 
+
+
+
+
+// PGUSER=postgres
+// PGHOST=localhost
+// PGDATABASE=SOS-racisme
+// PGPASSWORD=1234
+// PGPORT=5432
