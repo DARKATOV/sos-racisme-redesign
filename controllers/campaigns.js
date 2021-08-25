@@ -1,5 +1,5 @@
 const express = require('express');
-const pool = require('../dataBase/db');
+const pool = require('../db');
 
 const get_item = (request, response) => {
   const table = request.url.slice(1, request.url.indexOf("?id="));
