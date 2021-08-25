@@ -34,6 +34,7 @@ if (process.env.NODE_ENV === 'production') {
   });
 }
 
+app.use(cors(corsOptions))
 app.use('/', express.static('./public'));
 //app.get('/', (req, res) => {
   //  res.send('this is home, good luck to us')
