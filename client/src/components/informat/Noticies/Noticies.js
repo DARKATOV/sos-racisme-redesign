@@ -12,6 +12,7 @@ const Noticies = () => {
         console.log(url)
         dinamicRequest(url)
         .then(info => setData(info))
+        .cath(error => console.error(error))
     }, [url]);
     return (
         <>
