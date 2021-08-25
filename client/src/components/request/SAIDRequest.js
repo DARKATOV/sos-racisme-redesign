@@ -1,5 +1,5 @@
 const SAIDRequest = (params) => {
-    fetch(`http://localhost:4000/forms/said`, {
+    fetch(`https://sos-racisme-api.herokuapp.com/forms/said`, {
       method: "POST",
       body: JSON.stringify(params),
       headers: {
