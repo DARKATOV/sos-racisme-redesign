@@ -1,5 +1,5 @@
 const asociateRequest = (params) => {
-    fetch(`http://localhost:4000/forms/asociate`, {
+    fetch(`https://sos-racisme-api.herokuapp.com/forms/asociate`, {
       method: "POST",
       body: JSON.stringify(params),
       headers: {
