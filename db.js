@@ -1,8 +1,11 @@
-require('dotenv').config();
+//require('dotenv').config();
 const {Pool}= require('pg');
 
 const pool = new Pool({
-    conectionString: process.env.DATABASE_URL
+     connectionString: process.env.DATABASE_URL,
+  ssl: {
+    rejectUnauthorized: false
+  }
 });
 
 //user: process.env.PGUSER,
