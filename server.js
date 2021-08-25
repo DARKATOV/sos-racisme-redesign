@@ -34,9 +34,10 @@ if (process.env.NODE_ENV === 'production') {
   });
 }
 
-app.get('/', (req, res) => {
-    res.send('this is home, good luck to us')
-});
+app.use('/', express.static('./public'));
+//app.get('/', (req, res) => {
+  //  res.send('this is home, good luck to us')
+//});
 
 app.use("/information", information); /*middle ware*/
 
