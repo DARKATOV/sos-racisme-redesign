@@ -1,5 +1,5 @@
 const colaboraRequest = (params) => {
-    fetch(`http://localhost:4000/forms/collaborate`, {
+    fetch(`https://sos-racisme-api.herokuapp.com/forms/collaborate`, {
       method: "POST",
       body: JSON.stringify(params),
       headers: {
