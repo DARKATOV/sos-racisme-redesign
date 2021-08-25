@@ -1,4 +1,4 @@
-const pool = require("../dataBase/db");
+const pool = require("../db");
 
 async function collaborateAdd (body) {
     const textQuery = `insert into collaborators (radio_input, name_and_surname, person_id, city, email, phone_number) 
