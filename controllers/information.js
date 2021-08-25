@@ -27,6 +27,7 @@ const get_item = (request, response) => {
 const get_items = (request, response) => {
   const amount = parseInt(request.params.amount);
   const table = request.url.slice(1, request.url.indexOf(`/${amount}`));
+  console.log("lo voy a intentar c;");
   if (amount && amount > 0) {
     pool.query(
       `select * from ${table} order by fecha desc limit ${amount}`,
