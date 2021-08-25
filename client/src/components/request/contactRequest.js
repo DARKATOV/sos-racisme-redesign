@@ -1,5 +1,5 @@
 const contactRequest = (params) => {
-        fetch(`http://localhost:4000/forms/contacte`, {
+        fetch(`https://sos-racisme-api.herokuapp.com/forms/contacte`, {
           method: "POST",
           body: JSON.stringify(params),
           headers: {
