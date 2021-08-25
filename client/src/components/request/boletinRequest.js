@@ -1,5 +1,5 @@
 const boletinRequest = (params) => {
-    fetch(`http://localhost:4000/forms/boletin`, {
+    fetch(`https://sos-racisme-api.herokuapp.com/forms/boletin`, {
       method: "POST",
       body: JSON.stringify(params),
       headers: {
