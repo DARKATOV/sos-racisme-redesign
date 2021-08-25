@@ -8,7 +8,7 @@ const search = require('./routes/Search');
 const campaigns = require('./routes/campaigns');
 const cors = require('cors');
 
-const whitelist = ['http://localhost:3000', 'http://localhost:8080', 'https://sos-racisme-app.herokuapp.com/']
+const whitelist = ['http://localhost:3000', 'http://localhost:8080', 'https://sos-racisme-app.herokuapp.com/', 'http://localhost:4000', 'http://localhost:5000', 'http://localhost:3000']
 
 const corsOptions = {
   origin: function (origin, callback) {
