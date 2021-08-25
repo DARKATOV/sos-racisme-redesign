@@ -1,5 +1,5 @@
 const participaRequest = (params) => {
-    fetch(`http://localhost:4000/forms/participates`, {
+    fetch(`https://sos-racisme-api.herokuapp.com/forms/participates`, {
       method: "POST",
       body: JSON.stringify(params),
       headers: {
