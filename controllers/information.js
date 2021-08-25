@@ -1,4 +1,4 @@
-const pool = require("../dataBase/db");
+const pool = require("../db");
 const express = require("express");
 
 const get_item = (request, response) => {
