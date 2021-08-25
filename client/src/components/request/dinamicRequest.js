@@ -1,5 +1,5 @@
 const dinamicRequest = async (url) => {
-        const response = await fetch(`http://localhost:4000${url}`);
+        const response = await fetch(`{url}`);
         const dataPromise = await response.json();
         return dataPromise;
       }
