@@ -1,0 +1,151 @@
+import React from 'react';
+import logo from '../../../images/newspaper.svg'
+import { useState, useEffect } from 'react';
+import dinamicRequest  from "../../request/dinamicRequest";
+const data1 = [
+    {
+        image: import.meta.env.BASE_URL + "test.png",
+        headline: "testing",
+        paragrph: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+    },
+    {
+        image: import.meta.env.BASE_URL + "test.png",
+        headline: "testing",
+        paragrph: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+    },
+    {
+        image: import.meta.env.BASE_URL + "test.png",
+        headline: "testing",
+        paragrph: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+    },
+    {
+        image: import.meta.env.BASE_URL + "test.png",
+        headline: "testing",
+        paragrph: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+    },
+    {
+        image: import.meta.env.BASE_URL + "test.png",
+        headline: "testing",
+        paragrph: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+    },
+    {
+        image: import.meta.env.BASE_URL + "test.png",
+        headline: "testing",
+        paragrph: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+    },
+    {
+        image: import.meta.env.BASE_URL + "test.png",
+        headline: "testing",
+        paragrph: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+    },
+    {
+        image: import.meta.env.BASE_URL + "test.png",
+        headline: "testing",
+        paragrph: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+    },
+    {
+        image: import.meta.env.BASE_URL + "test.png",
+        headline: "testing",
+        paragrph: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+    },
+    {
+        image: import.meta.env.BASE_URL + "test.png",
+        headline: "testing",
+        paragrph: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+    },
+    {
+        image: import.meta.env.BASE_URL + "test.png",
+        headline: "testing",
+        paragrph: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+    },
+    {
+        image: import.meta.env.BASE_URL + "test.png",
+        headline: "testing",
+        paragrph: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+    },
+    {
+        image: import.meta.env.BASE_URL + "test.png",
+        headline: "testing",
+        paragrph: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+    } 
+]
+const Posicionaments = () => {
+    const url = "/information/news/16"
+    const [data, setData] = useState(null);
+ 
+    useEffect(() => {
+        dinamicRequest(url)
+        .then(info => setData(info))
+    }, []);
+
+    let page = 1;
+    let max = 10;
+    console.log(data)
+    return (
+        <div className="publications">
+        <div className="newsTitle">
+            <img id="newsLogo" alt="newspaper" src={logo}/>
+            <h1><strong>NOTICIES</strong></h1>
+        </div>
+        <div className="divider-line"/>
+        {data? <>
+            <section className="publications-card-list">
+            {data.slice(0, 5).map((i)=>
+            <article className="publications-card">
+                <header className="publications-card-header">
+                    <p>{i.fecha.substring(0,10)}</p>
+                    <h2>{i.headline}</h2>
+                    <p>{`${i.paragraph.substring(0, 95)}...`}</p>
+                </header>
+                <div className="publications-card-link">
+                    <div className="publications-link-image" >
+                    <img alt="a publication" src={`${i.image}`}></img>
+                    </div>
+                    
+                    <div>
+                        <div className="publications-more-info">Do you want to see more?</div>
+                        click here
+                    </div>
+                </div>
+            </article>
+            )}
+        </section>
+        <section className="publications-spreaded-cards">
+            {data.slice(5, data.length).map((i)=>
+            <>
+            <article className="publications-spreaded-card">
+                <header className="publications-card-header">
+                    <p>{i.fecha.substring(0,10)}</p>
+                    <h2>{i.headline}</h2>
+                    <p>{`${i.paragraph.substring(0, 95)}...`}</p>
+                </header>
+                <div className="publications-card-link">
+                    <div href="#" className="publications-link-image" >
+                    <img alt="a publication" src={`${i.image}`}></img>
+                    </div>
+                    
+                    <div>
+                        <div className="publications-more-info">Do you want to see more?</div>
+                        click here
+                    </div>
+                </div>
+            </article>
+            </>
+        )}
+        </section>
+        </>:<h2>cargando...</h2>}
+        
+        <div className="publications-next-before-page">
+        {page === 2? '': <button onClick={(()=>{
+            document.querySelector(".publications-spreaded-cards").scrollIntoView();
+        })}>before</button>}
+        {page === max? '':<button onClick={()=>{
+            document.querySelector(".publications-spreaded-cards").scrollIntoView();
+        }}>next</button> }
+        </div>
+        
+        </div>
+    )
+}
+
+export default Posicionaments;

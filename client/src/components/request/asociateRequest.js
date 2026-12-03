@@ -1,12 +1,6 @@
-const asociateRequest = (params) => {
-    fetch(`https://sos-racisme-api.herokuapp.com/forms/asociate`, {
-      method: "POST",
-      body: JSON.stringify(params),
-      headers: {
-        "content-type": "application/json"
-      }})
-      .then(res => res.json())
-      .catch((e) => console.error(e));
-};
+import { demoSubmit } from './staticApi';
+
+// Modo demo: no se envían datos a ningún servidor.
+const asociateRequest = () => demoSubmit('asociate');
 
 export default asociateRequest;

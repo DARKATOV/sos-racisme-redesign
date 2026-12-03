@@ -1,0 +1,68 @@
+.demo-banner {
+  position: sticky;
+  top: 0;
+  z-index: 2000;
+  background: #fff3cd;
+  color: #4a3b00;
+  border-bottom: 2px solid #e0b100;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  padding: 8px 16px;
+  text-align: center;
+}
+
+.demo-banner a {
+  color: #4a3b00;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.demo-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  transform: translateX(-50%);
+  z-index: 3000;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  max-width: min(560px, calc(100vw - 32px));
+  background: #1f1f1f;
+  color: #fff;
+  border-left: 4px solid #f4524d;
+  border-radius: 6px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+  padding: 14px 16px;
+}
+
+.demo-toast p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.demo-toast a {
+  color: #f79468;
+}
+
+.demo-toast button {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.said-demo-notice {
+  background: #fff3cd;
+  color: #4a3b00;
+  border: 2px solid #e0b100;
+  border-radius: 6px;
+  padding: 12px 16px;
+  margin: 16px 0;
+}
+
+.said-demo-notice a {
+  color: #4a3b00;
+  font-weight: 700;
+}

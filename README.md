@@ -1,81 +1,46 @@
-# SOS-Racisme
+# SOS Racisme · Website redesign proposal
 
-guide to using github in this project and some rules for good practices
+> **Concept project, not the official website.** This is a bootcamp final project (2021): a team proposal to redesign the website of [SOS Racisme Catalunya](https://www.sosracisme.org). It is not run by the organization or affiliated with it. Forms are disabled in this demo and send no data. For real enquiries or to report racism, use [sosracisme.org](https://www.sosracisme.org).
 
-first of all clone the project with:
+**Live demo:** https://darkatov.github.io/SOS-Racisme-final/
 
-$ git clone https://github.com/JaiderMateo/SOS-Racisme.git
+## What it is
 
+A multi-page React site in Catalan that reorganizes the organization's content:
 
-now get the last version of the code (probably if you just cloned the code you already have a updated version):
+- **El racisme / Qui som:** history, mission and values, transparency (with a funding chart)
+- **Què fem:** campaigns (racial profiling, hate crimes, #AixòÉsRacisme, migrant childhood), training, agenda
+- **Informa't:** news, reports, annual reports, real stories, other publications, multimedia
+- **Actua:** participate, become a member, collaborate, newsletter
+- **SAiD:** information about the support and reporting service, plus site-wide search
 
-$ git pull origin develop
+## Stack
 
+| | 2021 (original) | 2026 (this update) |
+|---|---|---|
+| Frontend | Create React App 4, React 17, React Router 5 | **Vite 6, React 19, React Router 7** |
+| UI | React Bootstrap, react-spring, Chart.js | React Bootstrap 2.10, @react-spring/web 10, Chart.js 4 |
+| Data | Express + PostgreSQL API on Heroku | Static JSON generated from the original SQL seed |
+| Hosting | Heroku | **GitHub Pages** via GitHub Actions |
 
-to see all the branches use:
+The original Heroku API went offline when Heroku ended its free plan in 2022. The content now comes from `client/src/data/content.json`, generated from `dataBase/dbForms.sql`. `client/src/components/request/staticApi.js` keeps the same routes and response shapes, so the components work unchanged. The original Express backend (`server.js`, `routes/`, `controllers/`) stays in the repo for reference.
 
-$ git show-branch
+## Run locally
 
-or
+```bash
+cd client
+npm install
+npm run dev      # http://localhost:5173
+npm run build    # output in client/build
+```
 
-$ git branch 
+Every push builds the site in GitHub Actions (`.github/workflows/deploy-pages.yml`); pushes to `main` also deploy it to GitHub Pages.
 
-(you are working on the one next to the asterisk)
+## Team
 
+- [Jaider Mateo Soto](https://github.com/JaiderMateo)
+- [Elir25](https://github.com/Elir25)
+- [Adrián Sivira](https://github.com/adriansiv)
+- [Antonio Pérez (DARKATOV)](https://github.com/DARKATOV)
 
-
-identify your brach (it has this formart: dev-yourName) and work in this branch, *only in this branch*
-
-
-$ git checkout dev-yourName
-
-
-
-if you work and you want to see post it on the remote repository you can use:
-
-$ git pull origin dev-yourName
-
-$ git add *
-
-$ git commit -m "message"
-
-$ git push origin dev-yourName
-
-
-
-finally if you already code your tasks and you want to post them so everybody can see them use:
-
-
-$ git add *
-
-$ git commit -m "message about the tasks you have done"
-
-$ git checkout main
-
-$ git merge dev-yourName
-
-$ git pull origin develop
-
-$ git add * 
-
-$ git commit -m "message to save the update verison"
-
-$ git push origin develop
-
-$ git chechout dev-yourName
-
-
-if you are asking why that much commands is because you have to do the command from main branch and then
-come back to your branch for your future contributions
-
-
-
-RULES ABOUT CODING
-- not too long lines of code
-- a good identation
-- globals comments about a component, endpoint, long functions, etc
-- meanful names variables
-- not push if it doesn't work or doesn't work very well
-- keep good practices
-
-holaa
+Content, texts and images belong to SOS Racisme Catalunya and are used here only to illustrate the proposal.
