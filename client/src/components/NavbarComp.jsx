@@ -6,6 +6,7 @@ import { LinkContainer } from "react-router-bootstrap"
 import logo from '../racisme-logo-EDIT-WHITE.png'
 import { useNavigate, Link } from 'react-router-dom';
 import Header from './Header';
+import DemoBanner from './DemoBanner';
 
 const NavbarComp = () => {
   /*state to show the 1 dropdown menu on mouse hover*/
@@ -46,6 +47,7 @@ const hideDropdown4 = e => {
 
   return (
     <div className="header-and-navbar">
+    <DemoBanner />
     <Header />
     <Navbar className="color-nav" variant="dark" expand="lg">
       <Container className="nav-container">

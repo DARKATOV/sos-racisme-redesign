@@ -47,7 +47,7 @@ const Slider = ({ slides }) => {
             key={index}
           >
             {index === current && (
-              <img src={import.meta.env.BASE_URL + item.image} alt="banner" className="imageItem" />
+              <img src={item.image.startsWith("http") ? item.image : import.meta.env.BASE_URL + item.image} alt="banner" className="imageItem" />
             )}
           </div>
         );

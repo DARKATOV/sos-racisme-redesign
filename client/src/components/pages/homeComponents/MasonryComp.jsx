@@ -7,13 +7,13 @@ const MasonryComp = () => {
     return (
         <div className="masonry-section">
             <div className="masonry-box">
-            {SliderData.map((item) => {
+            {SliderData.map((item, index) => {
                 return (
-                    <div className="m-card-content">
+                    <div className="m-card-content" key={index}>
                         <img src={item.image} alt="masonry-img" className="masonry-img"></img>
                         <div className="text-content">
                         <h2>{item.text}</h2>
-                        <Link to="/">
+                        <Link to={item.to}>
                         <button>{item.btn}</button>
                         </Link>
                         </div>

@@ -21,7 +21,6 @@ import {
     Route,
   } from "react-router-dom";
 import ScrollToTop from './ScrollToTop';
-import DemoBanner from './DemoBanner';
 import DemoToast from './DemoToast';
 
 import NavbarComp from './NavbarComp';
@@ -54,7 +53,6 @@ const AppRouter = () => {
     return (
         <Router basename={import.meta.env.BASE_URL.replace(/\/$/, "") || "/"}>
             <ScrollToTop />
-            <DemoBanner />
             {/* <Header /> */}
             <NavbarComp />
             
