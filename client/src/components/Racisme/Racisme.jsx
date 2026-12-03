@@ -16,7 +16,7 @@ const Racisme = () => {
             <p className="h2">
             El racisme és una estructura de poder que produeix dominació i desigualtat, des d’una posició que es construeix com a blanca i superior. El racisme és estructural, institucional, i per tant, també quotidià.
             </p>
-                <img src="https://elracisme.sosracisme.org/media/filer_public/88/b8/88b883b8-6741-4dd6-953e-4426c4ff96b9/thumbnail_motion.png" alt="slider" className="slider-quisom"></img>
+                <img src="https://images.unsplash.com/photo-1591625852203-5527f81387b6?auto=format&fit=crop&w=800&q=75" alt="slider" className="slider-quisom"></img>
             </div>
             <div className="contenedorVideo">
                 <ReactPlayer

@@ -85,7 +85,7 @@ const Associat = () => {
                     <img
                         width="100%"
                         alt="no cargó la imagen >:U"
-                        src="https://www.sosracisme.org/wp-content/uploads/2020/06/Twitter-B%C3%A0nner-paraules-clauFEM-NOS-FORTES-2.png"
+                        src="https://images.unsplash.com/photo-1591625852203-5527f81387b6?auto=format&fit=crop&w=800&q=75"
                     ></img>
                 </div>
 

@@ -36,6 +36,14 @@ npm run build    # output in client/build
 
 Every push builds the site in GitHub Actions (`.github/workflows/deploy-pages.yml`); pushes to `main` also deploy it to GitHub Pages.
 
+## Photo credits
+
+Many images that the site loaded from sosracisme.org (2014–2021) are no longer online. They were replaced with free photos from [Unsplash](https://unsplash.com), used under the [Unsplash License](https://unsplash.com/license):
+
+- [James Eades](https://unsplash.com/photos/W5UJZF4lnIU) · [Priscilla Du Preez](https://unsplash.com/photos/KNf9AeHpI9o) · [Jon Tyson](https://unsplash.com/photos/Y1TAEMoWUb4) · [Arthur Edelmans](https://unsplash.com/photos/hD0MBIwUTFA) · [Markus Spiske](https://unsplash.com/photos/-PGpi-oKW8I)
+- [Faith Eselé](https://unsplash.com/photos/kaqp-myjHOU) · [Viviana Rishe](https://unsplash.com/photos/jxCNJUyjhTs) · [Simone Fischer](https://unsplash.com/photos/kc2JGWQymRs) ([2](https://unsplash.com/photos/Rh1FYpKcYLs)) · [Clay Banks](https://unsplash.com/photos/iz_L6KnDAys)
+- [Katie Moum](https://unsplash.com/photos/7XGtYefMXiQ) · [Ricardo Gomez Angel](https://unsplash.com/photos/cw_CxgiymqY) · [Manny Becerra](https://unsplash.com/photos/PfS22eGPzzo) · [Maria Teneva](https://unsplash.com/photos/uHDbnG-Avpc)
+
 ## Team
 
 Originally built in [JaiderMateo/SOS-Racisme](https://github.com/JaiderMateo/SOS-Racisme). This repository keeps the full team history.

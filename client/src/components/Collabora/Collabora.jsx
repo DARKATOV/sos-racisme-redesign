@@ -219,7 +219,7 @@ const Collabora = () => {
           <img
           className="collabora-first-block"
           alt="la imagen no cargó ;("
-          src="https://www.sosracisme.org/wp-content/uploads/2020/06/Instagram-Post-deducci%C3%B3-fiscal.png"
+          src="https://images.unsplash.com/photo-1591622572517-7b98a9fedd43?auto=format&fit=crop&w=800&q=75"
         ></img>
         </div>
 

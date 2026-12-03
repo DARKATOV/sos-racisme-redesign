@@ -88,6 +88,10 @@ const Footer = () => {
                     <a href="https://github.com/DARKATOV" target="_blank" rel="noreferrer">Antonio Pérez (DARKATOV)</a>.
                     Actualitzada el 2026 a React 19 + Vite.
                 </p>
+                <p>
+                    Algunes fotografies són d'<a href="https://unsplash.com" target="_blank" rel="noreferrer">Unsplash</a>, amb llicència lliure (
+                    <a href="https://github.com/DARKATOV/sos-racisme-redesign#photo-credits" target="_blank" rel="noreferrer">crèdits</a>).
+                </p>
             </div>
         </footer>
         
