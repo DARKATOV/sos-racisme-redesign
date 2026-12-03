@@ -2,7 +2,7 @@
 
 > **Concept project, not the official website.** This is a bootcamp final project (2021): a team proposal to redesign the website of [SOS Racisme Catalunya](https://www.sosracisme.org). It is not run by the organization or affiliated with it. Forms are disabled in this demo and send no data. For real enquiries or to report racism, use [sosracisme.org](https://www.sosracisme.org).
 
-**Live demo:** https://darkatov.github.io/SOS-Racisme-final/
+**Live demo:** https://darkatov.github.io/sos-racisme-redesign/
 
 ## What it is
 
@@ -37,6 +37,9 @@ npm run build    # output in client/build
 Every push builds the site in GitHub Actions (`.github/workflows/deploy-pages.yml`); pushes to `main` also deploy it to GitHub Pages.
 
 ## Team
+
+Originally built in [JaiderMateo/SOS-Racisme](https://github.com/JaiderMateo/SOS-Racisme). This repository keeps the full team history.
+
 
 - [Jaider Mateo Soto](https://github.com/JaiderMateo)
 - [Elir25](https://github.com/Elir25)
